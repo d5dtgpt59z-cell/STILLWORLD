@@ -22647,6 +22647,130 @@
   "outputs/STILLWORLD-Battle-System/assets/pip.png": [
    106179,
    "54337e4967b12fbbc9e61902dc2bc23d77988d4274a2a3ae6e4a6a5868d2573f"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/README.md": [
+   9405,
+   "2bc1d0758aa9e1a8b5ca73c1b3fd9e9b7ef8f444b3611bdef6af9d3d52dc4e11"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/assets.js": [
+   2164,
+   "813062a9c4aac134093927aa48f7cc183ac958c503b4012baaa8daa22c6a4d0b"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/game.js": [
+   21700,
+   "e7e390954fbdd3557eb6b8c96bcb1914bd526ea9a66fd5b26c6f87cf711ff767"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/journey.js": [
+   14855,
+   "8fc98e0709b67ed03343a675f528140287ab863f75826bfface306387eb10f23"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/notes/Relay.png": [
+   609428,
+   "227944d7e77337c36881cdecd9ee9865d86691ca524207c8ec21a1b79fe396db"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/roaming.js": [
+   2484,
+   "1f9041266e8dfcdc22ee2cec9286bbac0b7793e4dc774762a85acde8661793b2"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/scenes.js": [
+   9017,
+   "c0b7839e5e23bf64df62e63e446c36c5be1c02a829d53af95eca623778780ea2"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/tests/practice.py": [
+   5393,
+   "5272a52a37eb9a1a6ed02e123ced26da415ea9972323617067d24497b29b4618"
+  ],
+  "archive/revisions/work/enemy/before-archive/STILLWORLD-First-Light/towns.js": [
+   16580,
+   "b6e3c834879f89f4f287cfababb5a12c69f66dba52c67a5f737657bad9760ea7"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/README.md": [
+   15217,
+   "6446eb76b5902ae04a342aff80f9e071013a7babfc6fb1f264f990076bde6bf4"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/build-battles.cjs": [
+   2728,
+   "f540aadb0ef81ff11f96fc066a9ce569406ac0c151fc0c20b87e025a1782aae9"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/combat/battle.js": [
+   13572,
+   "2cc3c8a903e4d685a52bc38e9b066186aa2094c590bc3064fdf014bd09487369"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/combat/hud.js": [
+   14252,
+   "15db422547ec10932d4878535833a5f092b8b3c2317e1c33a36b5ccefe554f1a"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/combat/practice.js": [
+   5155,
+   "41c6b180a0bf8d55582ed9b6d574cdbf4ef5843899562c671e8af88d373bd3a1"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/game.js": [
+   23521,
+   "90428fcf42342f05f1d8a70017777085b093eb63855c2e71651b7050debadbf5"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/index.html": [
+   3370,
+   "195acb07f919a9bb0ad3b1696ae38e440baf1727b01fa67d22d905b1788f0cbe"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/notes/Relay.png": [
+   621426,
+   "348dff376c144408a7e6f693ba9c7afd30d448dea52011c5f6db83d3fa8a4609"
+  ],
+  "archive/revisions/work/guide/before/STILLWORLD-First-Light/notes/checks/practice.json": [
+   5118,
+   "4d6581ca44fb7dd7f9e2441cd560afe66701c650ded48997ba07d95068989e84"
+  ],
+  "archive/revisions/work/motion/before/STILLWORLD-The-Seventh-Minute/STILLWORLD-First-Light/README.md": [
+   7524,
+   "7ff21bebf0b863938f46408e7ba8b0698e3dcebb66b072f791f3185a262e8a8e"
+  ],
+  "archive/revisions/work/motion/before/STILLWORLD-The-Seventh-Minute/STILLWORLD-First-Light/notes/Relay.png": [
+   609979,
+   "2409d05306cb9758260a2ab1b3b78874b1e81c5b54703c9755a6d54f8a693690"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/README.md": [
+   11121,
+   "cdb28f9871e5bfde7042d2c790164908e3fd3960b0edc05ab03be56006c43ceb"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/combat/effects.js": [
+   20499,
+   "f4090a44eb786f623838aef822b5cc2bd65429a5cd2881631f260de57e59532f"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/combat/scene.js": [
+   12604,
+   "4e254f4d7bb10f99b1082c4f4762b139ccd0ed8edb1be01c9ef8d36db1dad3b7"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/combat/sound.js": [
+   23520,
+   "219de3247d1f4d7b96d0e6ebbb1f8c37499d896f0abb07e41af56832b9e558bb"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/index.html": [
+   3126,
+   "b15d244a836f8a96740966375f29918500d3774be2ef0f241a46e42b6024a23d"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/notes/Relay.png": [
+   790059,
+   "9ebfaf892519af29043048a4675b6811487c7ad759861cdfa298f43d107061d3"
+  ],
+  "archive/revisions/work/next/before/STILLWORLD-First-Light/notes/checks/practice.json": [
+   5118,
+   "74f3e0cae29ecb67cca9bc8b105eb44e2752b55ce32d52e6abd2badb116bc1d9"
+  ],
+  "archive/revisions/work/towns/previous/STILLWORLD-Compact-Source/STILLWORLD-Compact/README.md": [
+   1971,
+   "f4903cd1b8b19461803cf7442b90b14e3284ee35aa23368b2ca32deaaba97fa1"
+  ],
+  "archive/revisions/work/towns/previous/STILLWORLD-Compact-Source/STILLWORLD-Compact/index.html": [
+   7033,
+   "a5e5187fe3c08cfd31c62bdd378af7f89d53b8b0cde6c6770c2e0228d3c08eda"
+  ],
+  "archive/revisions/work/vfx/before/STILLWORLD-The-Seventh-Minute/STILLWORLD-First-Light/README.md": [
+   5406,
+   "afc4b80bfd1e7527afefb6378ab7f95d633ce0f9f17e4eb16326c668c80f5d14"
+  ],
+  "archive/revisions/work/vfx/before/STILLWORLD-The-Seventh-Minute/STILLWORLD-First-Light/notes/Relay.png": [
+   721467,
+   "1d153505fa1eca765ddf448ddf09896c4a0f28344f5260990b1b7f0e225a16ca"
   ]
  },
  "connected-10": {

@@ -1,0 +1,64 @@
+# STILLWORLD · The Seventh Minute
+
+**Chapter one · Magnusoft · Desktop · 16 December 2026**
+
+Venn used to race the bell from the ridge to the bridge. Tonight he can see the bridge. He can see the road. Where his hometown should be, there are only a few empty squares of stone.
+
+## Play
+
+Open the standalone **STILLWORLD-First-Light.html** in a desktop browser and press **E**. In the source archive, extract everything and open **STILLWORLD-First-Light/index.html**. Both editions play offline. For a continuing game, use the same file and browser. The journal indicates whether checkpoints can survive a reload. In private sessions or if storage is blocked they can disappear when you close the tab.
+
+| Key | Use |
+| --- | --- |
+| W A S D | Walk, select a command, or choose a target |
+| Shift | Run |
+| E, Enter or Space | Talk, check an object, confirm, or continue |
+| X | Skip a film, go back where available, cancel targeting or undo the last puzzle step |
+| H or Esc | Pause and see your next objective |
+| Y / J | World atlas / field notes |
+| − / + | Choose Wide, Near or Close while walking |
+| F / M | Full screen / sound |
+| T | Wait or Active battle timing |
+| Tab | Cycle through ready party members |
+| 1 / 2 / 3 / 4 | Attack / character skill / Guard / Tonic |
+| R while paused | Return to the title with the last checkpoint |
+
+At the ridge, use **A** and **D** to examine the map. After leaving the ridge, follow the turquoise marker. When a monster appears on the post road or the mill road, approach it and press **E** to fight. You can walk past. At Bell Bridge and the Copper Lift, approaching an alerted enemy starts the battle automatically. You have room to slip by on the left. After a defeat, use **R** to retry or **Q** to withdraw.
+
+## The party
+
+Venn’s **Counter** blocks one single-target attack and strikes back. Sable’s **Survey** exposes a foe for three hits. Pip’s **Redirect** sends back a single-target attack. Set Counter, Survey the Bell Keeper and have Pip Redirect the first blow to see a relay. Guard against party-wide attacks. A Tonic can bring back a fallen party member.
+
+The game starts in Wait mode. Once a hero is ready, the other gauges wait for a decision. Active mode keeps the gauges running while you choose. Each encounter begins with the full party and fresh supplies.
+
+## What’s in the chapter
+
+The route connects the ridge, western roads, Lantern Bay, the Tide Room, Redpost, Bell Bridge, Cinderwick and the Copper Lift. One decision changes who carries Venn’s letter and how the final scene plays. Five optional road encounters draw from three species and several positions. Starting a new game rolls a new route population. A checkpoint remembers the roll and the cleared encounters.
+
+The three voiced scenes play at the start, at the first lighthouse playback and on the second knock at the lift. Their scripts and scores run in the game. Press **X** to skip. With the system reduced-motion preference active, the game uses the original text-led sequences. Dialogue elsewhere is text with portraits and sound cues.
+
+## Art and camera
+
+The [world atlas](assets/map.png) is the overview. Walking uses a separate [1,672 × 941 western district](assets/district.png), shown at one source pixel per game pixel in Near view. Close goes to 1.25× on these roads. The western roads and [1,923 × 818 battle clearing](assets/meadow.png) were created with ImageGen for this chapter. The [district prompt](notes/Western-Roads.txt) and [arena prompt](notes/Meadow.txt) identify the references. Character art, other environments and the hand-drawn bitmap type come from the STILLWORLD project. The films reuse the game art with programmed actors, lighting, effects, camera moves and drawn details.
+
+[Road](notes/West-Road.png) · [Harbor](notes/Harbor.png) · [Tide Room](notes/Tide-Room.png) · [Visible encounter](notes/Encounter.png) · [Relay](notes/Relay.png)
+
+## Build and check
+
+The standalone game requires Node to build. No build step is needed to play the extracted source edition. The browser tests use Python 3.11, Playwright and the corresponding browser binaries. Run these commands inside this folder.
+
+```sh
+node build.cjs
+node tests/engine.cjs
+node tests/mine.cjs
+node tests/extra.cjs
+node tests/balance.cjs
+python3 tests/run.py --out ../review/party --wild --browsers chromium webkit firefox
+python3 tests/run.py --out ../review/quiet --bypass --alternate --browsers chromium webkit firefox
+python3 tests/saves.py --out ../review/saves --browsers chromium webkit firefox
+python3 tests/run.py --out ../review/paced --wild --paced 160 --no-shots
+```
+
+The [check reports](notes/checks) cover keyboard navigation, film playback and skips, battles, the other letter choice, settings, checkpoint recovery and an automated timing estimate. The timed run follows a known route with one roadside win and both fixed fights. It models reading at 160 words per minute, playing the three films at their authored lengths and allowing for command choices. First-time exploration, puzzle solving and retries will change the duration. The 416 balance simulations compare scripted decisions across timing modes and frame rates. They cannot predict human win rates.
+
+See the adjacent [story film notes](../STILLWORLD-Cutscenes/README.md) for voice credits and the [trailer notes](../STILLWORLD-Trailer/README.md) for music and editing details.
