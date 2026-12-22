@@ -1,0 +1,69 @@
+{
+  "id": "wire",
+  "title": "Another Minute",
+  "frames": 1080,
+  "duration": 18,
+  "subtitles": [
+    [
+      251,
+      323,
+      "Pip",
+      "One knock."
+    ],
+    [
+      323,
+      416,
+      "Venn",
+      "Another minute."
+    ],
+    [
+      416,
+      525,
+      "Sable",
+      "Venn. Look at the map."
+    ],
+    [
+      584,
+      741,
+      "Sable",
+      "There’s a second light. Downstairs, by the blue door."
+    ],
+    [
+      741,
+      819,
+      "Venn",
+      "That’s the kitchen."
+    ],
+    [
+      819,
+      899,
+      "Pip",
+      "Can you see him?"
+    ],
+    [
+      899,
+      1074,
+      "Venn",
+      "No. But he always left that lamp on for me."
+    ]
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "18.000000",
+      "nb_frames": "1080"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "18.000000",
+      "nb_frames": "845"
+    }
+  ],
+  "sha256": "35974ec2c56a11e656e436a5c4fce3c5b542674ce1e560eaf30cd01c3c61d220"
+}

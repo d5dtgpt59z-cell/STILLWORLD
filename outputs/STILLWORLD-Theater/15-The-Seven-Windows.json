@@ -1,0 +1,68 @@
+{
+  "id": "threshold",
+  "total": 288,
+  "fps": 24,
+  "title": "The Seven Windows",
+  "shots": [
+    [
+      "Beyond the gate",
+      68
+    ],
+    [
+      "Intake of breath",
+      40
+    ],
+    [
+      "A light at every door",
+      96
+    ],
+    [
+      "The weight of the wings",
+      84
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "threshold"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.5594347715377808,
+    "rms": 0.07983113029333648
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "34": "7f389dd4cc3481c9884363ab3618387ce5d39f56b46f2c26330865c954783303",
+    "67": "69f4b2fd40d652729b842312460d6c129c342f1fb54b950963c26cfd2d744178",
+    "68": "d9467bc03180c0df3cc386295024e049f94b7ff7bb8e4d76f4e512a2f8018de5",
+    "88": "1cd9becf98f3b324075f4e904bf92013cd53eac49e1f57ce9a95ab6aee0c37e1",
+    "107": "1c38b023f046ea149d74a4bded306c7085d084dea15316c1ec153be90f3bedb1",
+    "108": "b1c12243c99f89e184c89e4b9edcef1b84b1c9423d055521756b22b7bfed107e",
+    "156": "a767d3b2f911e477b747357dc7427c34cafa3d369c4d91444a002195ca7098c9",
+    "203": "13d10c8e23c2a829df24bfb581135a33bf9dbad9b540c3ed914d90209ffa5809",
+    "204": "e87721c55c17efccf4b48210a0062c9cb48b6cb8c2a289503972363352f2a1ae",
+    "246": "c55d87c6daadcd5d0c1b8a8c6d841ef6c064ea209d11f67a7e3c9afee5e7bb79",
+    "287": "da8c252760035fce369a0e5e7c8efda7472862fff676902aecd965f584a07e16"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "6d347fd04c3521b73e05230d1f0fab1d021e635240e3e4be5f3a2f37c6176e3d"
+}

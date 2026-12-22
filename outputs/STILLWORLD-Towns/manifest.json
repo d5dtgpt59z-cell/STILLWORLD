@@ -1,0 +1,231 @@
+{
+  "title": "STILLWORLD · Surviving places",
+  "purpose": "Desktop field backgrounds for sprite placement",
+  "art": "ImageGen",
+  "eras": {
+    "before": "The Living World",
+    "after": "World of Destruction"
+  },
+  "locations": [
+    {
+      "id": "cinderwick",
+      "name": "Cinderwick",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/cinderwick-before.png",
+        "width": 1659,
+        "height": 948,
+        "atlasNote": "A windmill runs the mine lift. The first warning is a dog beside a warm dinner, perfectly still.",
+        "prompt": "source/cinderwick-before.txt",
+        "sha256": "70c5477025e290c002f8deb394301e8592a22408ce36692f169cc29de69020dc"
+      },
+      "after": {
+        "png": "screens/cinderwick-after.png",
+        "width": 1659,
+        "height": 948,
+        "atlasNote": "The mill has stopped. Miners turn the lift by hand to reach the buried battlefield.",
+        "prompt": "source/cinderwick-after.txt",
+        "sha256": "a0a32e35fc32f3db4fa111911d284c297699ff96ba201005761a6d3aa36821f7",
+        "reference": "screens/cinderwick-before.png"
+      }
+    },
+    {
+      "id": "lantern-bay",
+      "name": "Lantern Bay",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/lantern-bay-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Pilots set their watches by the lighthouse. Orrik repairs the mechanism every winter.",
+        "prompt": "source/lantern-bay-before.txt",
+        "sha256": "7f08018fd03a540dce9adf912ed9cac7409805db2136f7c1ee74ee7276d78f0d"
+      },
+      "after": {
+        "png": "screens/lantern-bay-after.png",
+        "width": 1671,
+        "height": 941,
+        "atlasNote": "The beacon is the only reliable bearing. Its keepers run a relief ferry to Rillport.",
+        "prompt": "source/lantern-bay-after.txt",
+        "sha256": "bab8290c1ca426c567837d0e733e8828b59653645ea7d58c5bd724c186907225",
+        "reference": "screens/lantern-bay-before.png"
+      }
+    },
+    {
+      "id": "underbough",
+      "name": "Underbough",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/underbough-before.png",
+        "width": 1659,
+        "height": 948,
+        "atlasNote": "Morrow’s people float a lamp for every funeral. The grove keeps a living record of the names.",
+        "prompt": "source/underbough-before.txt",
+        "sha256": "c363081b3109cd3778ddd50ebbf72156885eab60b60368d2e872c52aef79f1b0"
+      },
+      "after": {
+        "png": "screens/underbough-after.png",
+        "width": 1659,
+        "height": 948,
+        "atlasNote": "Lamps drift upstream toward a flooded root tunnel. Its far end opens above the mine tracks.",
+        "prompt": "source/underbough-after.txt",
+        "sha256": "3a40fd9e70cf5bce9db97b7edc4b74e44dfb9f98f3a51ae56374748525ae7aac",
+        "reference": "screens/underbough-before.png"
+      }
+    },
+    {
+      "id": "rillport",
+      "name": "Rillport",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/rillport-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Garden courtyards, a packet boat and a fish market. The last road south ends at the piers.",
+        "prompt": "source/rillport-before.txt",
+        "sha256": "b08a8935fe78a4b397231344dbda8699b59776347c3dcd334f2f9a4a8ecd7129"
+      },
+      "after": {
+        "png": "screens/rillport-after.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "The harbor is an island. The post boat is now the only way to the broken Spindle.",
+        "prompt": "source/rillport-after.txt",
+        "sha256": "d4d2c4b04063a4f9a9ec7edc19f10a1d3da861cfbf3e7bafb8f9f27c71084c78",
+        "reference": "screens/rillport-before.png"
+      }
+    },
+    {
+      "id": "redpost",
+      "name": "Redpost",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/redpost-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Pip sorts letters at the west gate. The night pouch changes hands at the first bridge arch.",
+        "prompt": "source/redpost-before.txt",
+        "sha256": "a9ab9f6230113b51334350e4f1ef58f1a84d777acf81fb7a796ddaeced184e3d"
+      },
+      "after": {
+        "png": "screens/redpost-after.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "The gate is intact. Pip wakes beside a bag of undelivered mail and starts the west round alone.",
+        "prompt": "source/redpost-after.txt",
+        "sha256": "8eb3e70efeed4ba38ed64ad371bc4d17cbd61a6d8418b79950444dd4a0701e58",
+        "reference": "screens/redpost-before.png"
+      }
+    },
+    {
+      "id": "cantor-abbey",
+      "name": "Cantor Abbey",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/cantor-abbey-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Vesper tunes the organ to the falls. The novices learn to tell a flood by ear.",
+        "prompt": "source/cantor-abbey-before.txt",
+        "sha256": "f34b4f5774e054451d7c1d3b383563fa339ecefe46e6e512cf4be3d7a3dbe552"
+      },
+      "after": {
+        "png": "screens/cantor-abbey-after.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "A curtain of water hangs still. Vesper finds a second voice inside the silent organ pipes.",
+        "prompt": "source/cantor-abbey-after.txt",
+        "sha256": "ac19ce1b578c88396e31361c94df6ca2503aeed9a60729b2c89563a197acdca8",
+        "reference": "screens/cantor-abbey-before.png"
+      }
+    },
+    {
+      "id": "skyglass",
+      "name": "Skyglass",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/skyglass-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "A mountain observatory measures the eclipse against the last reliable star charts.",
+        "prompt": "source/skyglass-before.txt",
+        "sha256": "4b858c268216432178ba289f37efaed406c718bf6f2e3cb41a55316dd1276544"
+      },
+      "after": {
+        "png": "screens/skyglass-after.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "An exposure taken during the loss shows whole streets suspended inside the Archive.",
+        "prompt": "source/skyglass-after.txt",
+        "sha256": "bd2444240143ce4d52ddbbee502edd0bfe4c18399921f3bba523ea4722d4fb2c",
+        "reference": "screens/skyglass-before.png"
+      }
+    },
+    {
+      "id": "pearl-quay",
+      "name": "Pearl Quay",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/pearl-quay-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Lagoon traders sell boat clocks and lost freight. Noll knows which crates fell overboard.",
+        "prompt": "source/pearl-quay-before.txt",
+        "sha256": "22164d79a66a1f3b99822fb8a158930468efa3e2339657121d561cef07f9fb7f"
+      },
+      "after": {
+        "png": "screens/pearl-quay-after.png",
+        "width": 1671,
+        "height": 941,
+        "atlasNote": "Water no longer turns with the tide. Noll brings up the missing teeth of a great brass wheel.",
+        "prompt": "source/pearl-quay-after.txt",
+        "sha256": "5226a9b82e4131fce157e2e8702b1868b3d504f648ee8eeaf336ae131709db98",
+        "reference": "screens/pearl-quay-before.png"
+      }
+    },
+    {
+      "id": "saffra",
+      "name": "Saffra",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/saffra-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "This oasis grows citrus in the shade of the mesas. A road crosses the salt flats to the Sunwheel.",
+        "prompt": "source/saffra-before.txt",
+        "sha256": "f08e9524b4ab5cbc17a6ebda5019ae8760b0316baa5ae532a9c5abae0e12fb0f"
+      },
+      "after": {
+        "png": "screens/saffra-after.png",
+        "width": 1671,
+        "height": 941,
+        "atlasNote": "The road ends in a sheer cut. Irrigation tunnels below the orchards still reach the wheel.",
+        "prompt": "source/saffra-after.txt",
+        "sha256": "bdadb13e035c170ab780140c95327be620d3bd6ae7650839cfcc75d78bbcf6f4",
+        "reference": "screens/saffra-before.png"
+      }
+    },
+    {
+      "id": "the-sunwheel",
+      "name": "The Sunwheel",
+      "atlasStatus": "open",
+      "before": {
+        "png": "screens/the-sunwheel-before.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "A giant mechanism in the red hills. People have used its shadow as a sundial for generations.",
+        "prompt": "source/the-sunwheel-before.txt",
+        "sha256": "de8c4801e9d0a6e49d178f0b3767cccb009a5319e95312ca55e7314dfb87defa"
+      },
+      "after": {
+        "png": "screens/the-sunwheel-after.png",
+        "width": 1672,
+        "height": 941,
+        "atlasNote": "Its rim starts moving. Light from the spokes points back across the water to the heart.",
+        "prompt": "source/the-sunwheel-after.txt",
+        "sha256": "74eb0f0e3482080d4766e351b997ac5e37910577aa010753b7332e7881c99fe1",
+        "reference": "screens/the-sunwheel-before.png"
+      }
+    }
+  ]
+}

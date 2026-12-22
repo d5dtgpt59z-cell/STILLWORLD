@@ -1,0 +1,626 @@
+{
+  "sha256": "cdc4925cad34c9a16ae083b944d381618da5878654ba2ac0c6e6315036428fba",
+  "browsers": {
+    "chromium": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 7 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "Is someone coming up the stairs?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "It’s the water under the landing.\nListen. It happens with every wave."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s boiling."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How do you take your tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "In the biggest cup you can find."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "See that little island? Took me three days\nto walk around it."
+          },
+          {
+            "speaker": "Venn",
+            "line": "And you just did it with one finger."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Would you know Larkwell’s bell\nif you heard it again?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I’d know it. We used to race it to the bridge."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Come look at the tide book.\nIt’s open on the desk."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Sable",
+            "line": "See the little lamp at the bottom?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought that was a coin."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It lights up when you play a recording."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "What’s this rope for?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "There’s a diagram in the tide book.\nLet’s check the desk first."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The lighthouse keeper collected recordings\nfrom every bell tower on the ferry route."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Any from Larkwell?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "One. From the night before the town vanished.\nHe marked the time of the last ferry."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Listen to what he wrote.\n“Six o’clock, Lantern Bay time. No bell.”"
+          },
+          {
+            "speaker": "Venn",
+            "line": "The ferries ran on lighthouse time.\nOur clock was seven minutes fast."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad set it that way. When we heard the bell,\nwe still had time to run."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Five fifty-three, then. Set the dial to that\nand pull the red rope to play it back."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Five fifty-three here. Six back home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "One pull on the red rope will play it back."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The dial’s set. Pull the red rope\nbeside the window."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "Six strokes. What was that little tap\nat the end?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad’s wedding ring. He always tapped it\nagainst the rim of the bell."
+          },
+          {
+            "speaker": "Sable",
+            "line": "You used to go up there with him?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Every Sunday. He said he needed a hand\nringing the bell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I got to hold his coat."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "The lamp’s still lit. We can play it again."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Give me a minute."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "Could you hear that tap from Mill Lane?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Only with the kitchen window open."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll put the right time in the margin.\nFive fifty-three. Six strokes."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Leave room for the little tap."
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Venn",
+            "line": "Dad used to take the tower stairs\ntwo at a time."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "147.0.7727.15"
+    },
+    "webkit": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 7 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "Is someone coming up the stairs?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "It’s the water under the landing.\nListen. It happens with every wave."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s boiling."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How do you take your tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "In the biggest cup you can find."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "See that little island? Took me three days\nto walk around it."
+          },
+          {
+            "speaker": "Venn",
+            "line": "And you just did it with one finger."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Would you know Larkwell’s bell\nif you heard it again?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I’d know it. We used to race it to the bridge."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Come look at the tide book.\nIt’s open on the desk."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Sable",
+            "line": "See the little lamp at the bottom?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought that was a coin."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It lights up when you play a recording."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "What’s this rope for?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "There’s a diagram in the tide book.\nLet’s check the desk first."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The lighthouse keeper collected recordings\nfrom every bell tower on the ferry route."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Any from Larkwell?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "One. From the night before the town vanished.\nHe marked the time of the last ferry."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Listen to what he wrote.\n“Six o’clock, Lantern Bay time. No bell.”"
+          },
+          {
+            "speaker": "Venn",
+            "line": "The ferries ran on lighthouse time.\nOur clock was seven minutes fast."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad set it that way. When we heard the bell,\nwe still had time to run."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Five fifty-three, then. Set the dial to that\nand pull the red rope to play it back."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Five fifty-three here. Six back home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "One pull on the red rope will play it back."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The dial’s set. Pull the red rope\nbeside the window."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "Six strokes. What was that little tap\nat the end?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad’s wedding ring. He always tapped it\nagainst the rim of the bell."
+          },
+          {
+            "speaker": "Sable",
+            "line": "You used to go up there with him?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Every Sunday. He said he needed a hand\nringing the bell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I got to hold his coat."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "The lamp’s still lit. We can play it again."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Give me a minute."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "Could you hear that tap from Mill Lane?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Only with the kitchen window open."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll put the right time in the margin.\nFive fifty-three. Six strokes."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Leave room for the little tap."
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Venn",
+            "line": "Dad used to take the tower stairs\ntwo at a time."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "26.4"
+    },
+    "firefox": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 7 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "Is someone coming up the stairs?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "It’s the water under the landing.\nListen. It happens with every wave."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s boiling."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How do you take your tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "In the biggest cup you can find."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "See that little island? Took me three days\nto walk around it."
+          },
+          {
+            "speaker": "Venn",
+            "line": "And you just did it with one finger."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Would you know Larkwell’s bell\nif you heard it again?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I’d know it. We used to race it to the bridge."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Come look at the tide book.\nIt’s open on the desk."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Sable",
+            "line": "See the little lamp at the bottom?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought that was a coin."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It lights up when you play a recording."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "What’s this rope for?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "There’s a diagram in the tide book.\nLet’s check the desk first."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The lighthouse keeper collected recordings\nfrom every bell tower on the ferry route."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Any from Larkwell?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "One. From the night before the town vanished.\nHe marked the time of the last ferry."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Listen to what he wrote.\n“Six o’clock, Lantern Bay time. No bell.”"
+          },
+          {
+            "speaker": "Venn",
+            "line": "The ferries ran on lighthouse time.\nOur clock was seven minutes fast."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad set it that way. When we heard the bell,\nwe still had time to run."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Five fifty-three, then. Set the dial to that\nand pull the red rope to play it back."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Five fifty-three here. Six back home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "One pull on the red rope will play it back."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The dial’s set. Pull the red rope\nbeside the window."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "Six strokes. What was that little tap\nat the end?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Dad’s wedding ring. He always tapped it\nagainst the rim of the bell."
+          },
+          {
+            "speaker": "Sable",
+            "line": "You used to go up there with him?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Every Sunday. He said he needed a hand\nringing the bell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I got to hold his coat."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "The lamp’s still lit. We can play it again."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Give me a minute."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "Could you hear that tap from Mill Lane?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Only with the kitchen window open."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll put the right time in the margin.\nFive fifty-three. Six strokes."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Leave room for the little tap."
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Venn",
+            "line": "Dad used to take the tower stairs\ntwo at a time."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "148.0.2"
+    }
+  }
+}

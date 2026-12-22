@@ -1,0 +1,89 @@
+{
+  "id": "morning",
+  "total": 720,
+  "fps": 24,
+  "title": "The Morning Shift",
+  "shots": [
+    [
+      "The bag comes off",
+      72
+    ],
+    [
+      "Where to put your hands",
+      96
+    ],
+    [
+      "The right one sticks",
+      120
+    ],
+    [
+      "The first tick",
+      96
+    ],
+    [
+      "The streets remember",
+      120
+    ],
+    [
+      "An answer",
+      84
+    ],
+    [
+      "Seven minutes fast",
+      132
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "morning"
+    }
+  ],
+  "mix": {
+    "samples": 1440000,
+    "peak": 0.4356689453125,
+    "rms": 0.06731988367197822
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "36": "331c9478f7bb118f56bfe2bbbc413160ad4063b5f6f2b6ebb77820d06f7d7519",
+    "71": "09034889c51db3500149a05b31d02815a260c88e590ab990e13bbb2ca6241b32",
+    "72": "05eff7dfcc83125889f1e6c74e6766886caa19328e433fe8312108fde9aa2b4a",
+    "120": "ba1e40bfea1f04b38cb9fd01d719a659d0ba5109d578650bc29894a8e1f0a0e8",
+    "167": "f976ba0ceb772252975779f3e292750e74e42aee5399fbcd18e5ec09af56caa0",
+    "168": "b9e05ad56fc4968d417f378f5f28be8f0250791ac68fb84399444d86865b01bb",
+    "228": "b79bc771ccefa9c71ce08aba2515fab94a9f73562e0c7d6433e46ca7b721f7a3",
+    "287": "fdd6d63ed26cceefec3ceebb4cab6c79dc40bce690d8809e2cd739d45fd9e62d",
+    "288": "d439322fef0d6e4bf69575b41a507639255b7556951de079a5622b808dfdc05d",
+    "336": "496597115d53ce37139a690bf44d984be4f656c11744b364127c2c3aa461dc46",
+    "383": "6874d2b30c285711889ce2f5e3c0c3f446478340d1af484ff1229150aff3c313",
+    "384": "442da5458f5fe659ad10c7fe762e7ff073fb0da78d18497ec0d81b52e92fb68f",
+    "444": "365e3141068f6c0dac93d86c877a39c20ccc44f3021a82d4ffa4ad7603820d38",
+    "503": "bda162a41e62743dcee08bd2b1fa17244dbafd8379a4a8ed869c87d8d1db9f93",
+    "504": "50bf5b60e7873dfc0e22a3213f9aa4a3ffd55725f640931e7bae06acd3fd451c",
+    "546": "3aaf86139ebc48e4e3774930e35f19b9b585d3c408101f0334afab04a194041f",
+    "587": "7c822c242c627848f77724e16481224cc4cff68774fc560280b34cd326ba29d4",
+    "588": "7c822c242c627848f77724e16481224cc4cff68774fc560280b34cd326ba29d4",
+    "654": "b6776dcdb722fd1a6b9bc41e6f9108e9afff4e9c27aa871e0d3458139d0c352f",
+    "719": "2408fdf42e97d3970ed93e7cccc622cdd02d59e3ff8375c6b35b9991f8c70155"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "30.000000",
+      "nb_frames": "720"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "30.000000",
+      "nb_frames": "1408"
+    }
+  ],
+  "sha256": "38c6fe72a2042ecacd2dce87d1fd94b7efe9984c4b1ff0e85729c2ee154e5e13"
+}

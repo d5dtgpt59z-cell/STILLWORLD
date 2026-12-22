@@ -1,0 +1,45 @@
+{
+  "id": "ridge",
+  "title": "The Road Home",
+  "frames": 900,
+  "duration": 15,
+  "subtitles": [
+    [
+      30,
+      250,
+      "Venn",
+      "The bell should have rung by now.\nI could always hear it from here."
+    ],
+    [
+      250,
+      468,
+      "Venn",
+      "We used to race it. From this post to the bridge\nbefore the sixth chime."
+    ],
+    [
+      693,
+      880,
+      "Venn",
+      "Where is everyone?"
+    ]
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "15.000000",
+      "nb_frames": "900"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "sha256": "978f78c95c6f5af3e5e381629946c74f17a123f01ff0cb50ecfe6d94792cc4c5"
+}

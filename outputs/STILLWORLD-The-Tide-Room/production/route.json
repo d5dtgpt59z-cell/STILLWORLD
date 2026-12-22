@@ -1,0 +1,19 @@
+{"duration":66.9,"track":[
+  [0,"tap","ShiftLeft"],[0.75,"shot","01-room"],
+  [1.5,"down","KeyW"],[2.08,"shot","02-walk"],[2.62,"up","KeyW"],
+  [3.24,"shot","03-book"],[3.5,"tap","KeyE"],[5.85,"shot","04-sable"],
+  [7.45,"tap","KeyE"],[9.36,"tap","KeyE"],[12.9,"tap","KeyE"],[15.65,"shot","05-note"],
+  [16.38,"tap","KeyE"],[19.21,"shot","05b-watches"],[19.85,"tap","KeyE"],[22.4,"shot","06-venn"],
+  [23.6,"tap","KeyE"],[26.45,"shot","07-dial"],[27.66,"tap","KeyE"],
+  [29.06,"shot","08-clock"],[29.77,"down","KeyS"],[30.29,"up","KeyS"],
+  [30.33,"down","ShiftLeft"],[30.33,"down","KeyD"],[31.29,"shot","09-run"],
+  [31.8,"up","KeyD"],[31.8,"up","ShiftLeft"],
+  [31.87,"down","KeyW"],[32.44,"up","KeyW"],[32.93,"shot","10-prompt"],
+  [33.15,"tap","KeyE"],[33.35,"shot","11-reach"],[33.62,"shot","12-chime"],
+  [35.87,"shot","13-answer"],[43.71,"shot","14-reply"],[44.45,"tap","KeyE"],
+  [47.15,"shot","15-ring"],[47.8,"tap","KeyE"],[50.27,"tap","KeyE"],
+  [53.36,"tap","KeyE"],[55.42,"shot","16-coat"],[56.0,"tap","KeyE"],
+  [56.45,"down","KeyS"],[57.43,"up","KeyS"],[57.45,"down","KeyD"],[58.91,"up","KeyD"],[59.31,"shot","17-well"],
+  [59.64,"tap","KeyE"],[61.8,"shot","18-light"],[62.55,"tap","KeyE"],
+  [64.35,"shot","19-minute"],[65.45,"tap","KeyE"]
+]}

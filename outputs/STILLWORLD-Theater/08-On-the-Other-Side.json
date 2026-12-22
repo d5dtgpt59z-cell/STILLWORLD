@@ -1,0 +1,102 @@
+{
+  "id": "delivery",
+  "total": 276,
+  "fps": 24,
+  "title": "On the other side",
+  "shots": [
+    [
+      "A thread of sound",
+      34
+    ],
+    [
+      "Right outside",
+      35
+    ],
+    [
+      "One knock",
+      33
+    ],
+    [
+      "One more minute",
+      50
+    ],
+    [
+      "From inside",
+      54
+    ],
+    [
+      "The latch gives",
+      70
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "promo",
+      "trim": 504,
+      "to": 276,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0.85
+        ],
+        [
+          259,
+          0.85
+        ],
+        [
+          276,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 552000,
+    "peak": 0.502835214138031,
+    "rms": 0.07559942714206555
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "17": "9371a9be2d56cb748174b589174e0a0bcff647c1901d7339e81882408e11ee20",
+    "33": "3e1db793276e827ee06686778c29f239b9172988538cd591f31297526b54f801",
+    "34": "9166c989dbdfa47ac9bc3665085c661140ad241f0087e04ef3d1832b12dcf327",
+    "51": "29c588063b3a2e61557d1a9f77caf5137286dec59d8f0bd6c27529a4a6fb2033",
+    "68": "10db4cd705ed60da8880968b54b52b85448720ebb5ff945225d97f40bf3535f5",
+    "69": "4db6b2647ddb1cac42abfbe52e9f2b3db303af12a8cb1c8e56befb123ce0f7d3",
+    "85": "4de92856f4617b2e43663843b3a2c2c7b08c1f93d3ecfe3f17b8f360338793bc",
+    "101": "efca52a106891087aa0bdc41c3f60f8df11a4dbcdef082b44a77fbb64fd061e1",
+    "102": "1d81af8a2263953daabddba0851fc9c1c3dcf611b22c398b75de205444ef2b50",
+    "127": "030eef743e494b669cafd6b298f82ba636f14ed0d5b8fb86ccd14ebf6a235ad8",
+    "151": "5e46daedfb24b3dfd9a88b3e2b34310c7dbe418f92f555d89cdfabe0ad49569e",
+    "152": "b7627b070c0016bfb66e8e7c68ce856476727a7bbb4c5bfe667c89f7e9bbc193",
+    "179": "2908203c6e2ead92236231c40d08d9165328c2ce3d1a1763cf4405352c11c0d4",
+    "205": "2a42858f97ddcf6f51e795cd29e31096fce313488d609502de00cea67b8059c2",
+    "206": "2a42858f97ddcf6f51e795cd29e31096fce313488d609502de00cea67b8059c2",
+    "241": "588f47bd4774e93e513e00d26a875c09807e8d740558dda373ec3740574d7238",
+    "275": "a781f848380211ccb8901327482d4b15b9b9ebe764ce92dce7c5cac5439a15f3"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "11.500000",
+      "nb_frames": "276"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "11.500000",
+      "nb_frames": "541"
+    }
+  ],
+  "sha256": "bfee148a5c159f47042ec8fe348fc64749c2d92c9c18e8691fc504862da416cf"
+}
