@@ -1,0 +1,150 @@
+{
+  "id": "wire",
+  "total": 432,
+  "fps": 24,
+  "title": "Another Minute",
+  "shots": [
+    [
+      "One knock",
+      33
+    ],
+    [
+      "An answer",
+      67
+    ],
+    [
+      "An ear to the wire",
+      29
+    ],
+    [
+      "Another minute",
+      37
+    ],
+    [
+      "The survey",
+      37
+    ],
+    [
+      "A second light",
+      94
+    ],
+    [
+      "Home",
+      31
+    ],
+    [
+      "Can you see him?",
+      31
+    ],
+    [
+      "The lamp",
+      73
+    ]
+  ],
+  "captions": [
+    [
+      100,
+      129,
+      "Pip",
+      "One knock."
+    ],
+    [
+      129,
+      166,
+      "Venn",
+      "Another minute."
+    ],
+    [
+      166,
+      213,
+      "Sable",
+      "Venn. Look at the map."
+    ],
+    [
+      228,
+      297,
+      "Sable",
+      "There’s a second light. Downstairs, by the blue door."
+    ],
+    [
+      297,
+      328,
+      "Venn",
+      "That’s the kitchen."
+    ],
+    [
+      328,
+      359,
+      "Pip",
+      "Can you see him?"
+    ],
+    [
+      359,
+      431,
+      "Venn",
+      "No. But he always left that lamp on for me."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "wire"
+    },
+    {
+      "src": "voice-wire",
+      "voice": true
+    }
+  ],
+  "mix": {
+    "samples": 864000,
+    "peak": 0.5428632497787476,
+    "rms": 0.0816909807502071
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "16": "239eca281228ac1e72640e6630d61efaf83b1e2dd4912d3e2c5de51fb9e267f9",
+    "32": "259fc4a693f5eb7bd95a57fc7a0ad813a7aaca60f59242322a25d7d66e955f47",
+    "33": "d64af857f57af379d4ad9d3bce8c180ffceba98586e8e8ac99b336a8387a0354",
+    "66": "f62a38b5a0555f9dd5e5118225e07992cc4c9f5afe5a9a7602eb637d8ea04286",
+    "99": "62f0383c10c3546c79a1f2306a2fc798cd3fac3354474acfcda1444ae1dac490",
+    "100": "5d5e6c9ef04622184ca73d99297a79793fb665138e6966129c5244ae5e2e2677",
+    "114": "0d505bb2ef5170b39f78cbafdac1b215137ae3aff2dd7dc642908c7739bd7f6e",
+    "128": "9824ccf08176a5ddfbc4cac189d262352583a66347ab95206ccfbbd83153545a",
+    "129": "6949cbde91e8176087d4e973a4f43677bb796aec8eeb9669882ca7614415ab93",
+    "147": "f5b6fb97e74c1322b5c105d5611675da8163f710ec91097b1c3ff4ccff74c710",
+    "165": "4703b1f3f6005d2fa43b9033b2a84d62e482ce09fdeb0502e6efc752afe7460f",
+    "166": "c5dc1349b422ac8da78083bf5c7acf730058225c030e644c23528ef24095174f",
+    "184": "6b101f15588280334f3e42db38b46e66259a3dd11abba06b3ab7e1ba661c7c2c",
+    "202": "d490ad359a4dcc7c53c8bc77e307003106e13d4794ebc9e43457c27056e3b028",
+    "203": "d490ad359a4dcc7c53c8bc77e307003106e13d4794ebc9e43457c27056e3b028",
+    "250": "bd05760f9cf659e51085faaee99a97ac4c1dfc020b9fb25df3c04cc5db2a000a",
+    "296": "df116423d48ae71f7dcdcd591ce592eb17826b4e7190cc4125ca1a4a4b552a0c",
+    "297": "a0fee13e3734e4bfe3ae99e1ba7ceaf2728bfabf380d5fded24419b3faed6951",
+    "312": "6312f645666bea9d0363260d8366f7ca22c0b6be8b16e54d72dd8f14ced71711",
+    "327": "4dd635d2be8635b88a5f49c3abf6e1c1a023c9c0d7828b20f73d39b160f93ed1",
+    "328": "ea15b911fc7ce5d10dc89b32dc48dbbfde9b821d9086099565d6d447a9d984ab",
+    "343": "47c3daff4a12494874175bb803911f64268374f490903c3ac5758c171d380439",
+    "358": "bda2ca035267080a4392460b102282a724e522e8de2bea132d1de36ff8e4d2ab",
+    "359": "4212da46e1c41ca921e2c5e2628bdd894c853dbbf77dc7c96fe3244ac7f8dc0e",
+    "395": "6f03fbf1481ffb021810e2f155a997659ba9fb6ada199f97fdc38eb3a43d21bf",
+    "431": "adaa95026bab77f23a972242371ad63ebf04e88fa4190c09ca824bf286393609"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "18.000000",
+      "nb_frames": "432"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "18.000000",
+      "nb_frames": "845"
+    }
+  ],
+  "sha256": "0bff6e5204896375d022f53743e8198a78764145dd8590e07abc6a8f5eed0645"
+}

@@ -1,0 +1,63 @@
+{
+  "htmlHash": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "tests": [
+    {
+      "flags": {
+        "bridgeWon": true,
+        "mineWon": true
+      },
+      "xp": 145,
+      "awards": {
+        "bridge": "bridge",
+        "mine": "mine"
+      },
+      "reload": true,
+      "passed": true
+    },
+    {
+      "flags": {
+        "bridgeWon": false,
+        "eastWild0": true,
+        "fights": 0
+      },
+      "xp": 30,
+      "awards": {},
+      "reload": true,
+      "passed": true
+    },
+    {
+      "flags": {
+        "eastWild0": true,
+        "eastWild1": true,
+        "eastWild2": true,
+        "met_coffin": true,
+        "met_parasol": true,
+        "fights": 2,
+        "bridgeWon": true
+      },
+      "xp": 150,
+      "awards": {
+        "bridge": "bridge",
+        "eastWild0": "coffin",
+        "eastWild2": "parasol"
+      },
+      "reload": true,
+      "passed": true
+    },
+    {
+      "flags": {
+        "eastWild0": true,
+        "northWild1": true,
+        "fights": 2,
+        "met_coffin": true
+      },
+      "xp": 90,
+      "awards": {
+        "eastWild0": "coffin",
+        "northWild1": "coffin"
+      },
+      "reload": true,
+      "passed": true
+    }
+  ]
+}

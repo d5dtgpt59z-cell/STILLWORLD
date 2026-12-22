@@ -1,0 +1,40 @@
+{
+  "sha256": "634305e4408ff838336b09a37d2d7c3a8e014f449489924b6b752f61125f332d",
+  "walkthrough": "Lantern-Bay.mp4",
+  "videoSha256": "b233d5a2baab04442bddbe6f6c67073300e8f88d1d0452283feebf188b036daa",
+  "tests": [
+    {
+      "path": "report.json",
+      "engine": "chromium",
+      "version": "147.0.7727.15",
+      "reducedMotion": false,
+      "passed": true
+    },
+    {
+      "path": "webkit/report.json",
+      "engine": "webkit",
+      "version": "26.4",
+      "reducedMotion": false,
+      "passed": true
+    },
+    {
+      "path": "firefox/report.json",
+      "engine": "firefox",
+      "version": "148.0.2",
+      "reducedMotion": false,
+      "passed": true
+    },
+    {
+      "path": "motion/report.json",
+      "engine": "chromium",
+      "version": "147.0.7727.15",
+      "reducedMotion": true,
+      "passed": true
+    }
+  ],
+  "traversals": 600,
+  "distinctInteriors": 10,
+  "keyboardCrossings": 17,
+  "reloads": 5,
+  "finalCoins": 17
+}

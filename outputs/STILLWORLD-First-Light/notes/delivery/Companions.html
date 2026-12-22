@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>STILLWORLD · Companions</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#100c1b;display:grid;place-items:center;min-height:100vh;color:#3b1c13 }
+main { background:url('../../assets/contents.png') center/100% 100%;position:relative;width:min(100vw,177.77vh);aspect-ratio:16/9;container-type:inline-size; display:flex;justify-content:center }
+section { width:50%; padding:4.1cqw 5.8cqw 0 6.1cqw;text-align:center }
+section+section { padding:4.1cqw 6.1cqw 0 5.8cqw }
+h1 { margin:0; font:3.31cqw/.99 SWBodoni,Georgia,serif }
+section p { color:#802d1b; font:600 1.18cqw/1.45 Georgia,serif;margin:.8cqw 0 .4cqw }
+div { display:grid;grid-template-columns:repeat(3,1fr); column-gap:.46cqw;row-gap:.65cqw }
+figure { margin:0; min-width:0 }
+img { width:13.1cqw; height:11.83cqw; margin-left:-.35cqw; object-fit:contain;display:block; filter:drop-shadow(0 .25cqw .2cqw #371c1340) }
+strong { display:block;font:1.52cqw/1.16 SWBodoni,Georgia,serif }
+em { display:block;font:bold 1.15cqw/1.35 Georgia,serif;color:#78321e }
+section+section strong { font-size:1.24cqw;line-height:1.39 }
+section+section em { font-size:1.09cqw }
+</style>
+<main>
+<section><h1>Companions</h1><p>Press C to choose a traveling companion.</p><div></div></section>
+<section><h1>Evolution</h1><p>At Bond 3, press R in Pets to preview the change.</p><div></div></section>
+</main>
+<script src="../../pause/lettering.js"></script>
+<script>
+const lines=[
+ ['Nib','Fetch','Sky courier','6 tonics'],
+ ['Purl','Rescue','Hearth guardian','100% healing'],
+ ['Loft','Pounce','Moon owl','120 + expose'],
+ ['Sprig','Haste','Bloom hare','Full gauges'],
+ ['Cinder','Blaze','Sunfire drake','104 to all foes'],
+ ['Dew','Ward','Crystal tortoise','120 HP shields']
+];
+for(const [i,box] of Array.from(document.querySelectorAll('section div')).entries()){
+ for(const row of lines){
+   const portrait=row[0].toLowerCase()+(i?'Evo':'')+'Face.png';
+   const fig=document.createElement('figure');
+   fig.innerHTML='<img alt="'+row[0]+'" src="../../assets/'+portrait+'"><figcaption><strong>'+row[i*2]+'</strong><em>'+row[i*2+1]+'</em></figcaption>';
+   box.appendChild(fig)
+ }
+}
+</script>
+</html>

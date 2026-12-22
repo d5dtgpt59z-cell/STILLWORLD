@@ -1,0 +1,133 @@
+{
+  "sha256": "aaa2ec8783517487a776c4aa6c39120b4055799510a9cfe6e458d229aa07823b",
+  "fps": 20,
+  "size": [
+    960,
+    540
+  ],
+  "sound": false,
+  "cues": [
+    {
+      "label": "The western roads",
+      "seconds": 0.0,
+      "chapter": 1,
+      "xy": [
+        248.00206304970243,
+        198.00403864844134
+      ]
+    },
+    {
+      "label": "Sable’s survey",
+      "seconds": 0.85,
+      "chapter": 1,
+      "xy": [
+        248.00206304970243,
+        198.00403864844134
+      ]
+    },
+    {
+      "label": "Landship to Lantern Bay",
+      "seconds": 3.2,
+      "chapter": 1,
+      "xy": [
+        248.00206304970243,
+        198.00403864844134
+      ]
+    },
+    {
+      "label": "Lantern Bay",
+      "seconds": 6.05,
+      "chapter": 1,
+      "xy": [
+        86.01806304972797,
+        198.00403864844134
+      ]
+    },
+    {
+      "label": "Rillport",
+      "seconds": 7.6,
+      "chapter": 3,
+      "xy": [
+        227,
+        397
+      ]
+    },
+    {
+      "label": "Aboard the landship",
+      "seconds": 9.2,
+      "chapter": 3,
+      "xy": [
+        227,
+        397
+      ]
+    },
+    {
+      "label": "Packet boat",
+      "seconds": 12.5,
+      "chapter": 3,
+      "xy": [
+        227,
+        397
+      ]
+    },
+    {
+      "label": "Pilgrim Sound",
+      "seconds": 16.4,
+      "chapter": 9,
+      "xy": [
+        401,
+        279
+      ]
+    },
+    {
+      "label": "The broken coast",
+      "seconds": 17.3,
+      "chapter": 9,
+      "xy": [
+        401,
+        279
+      ]
+    },
+    {
+      "label": "Airship",
+      "seconds": 20.05,
+      "chapter": 9,
+      "xy": [
+        401,
+        279
+      ]
+    },
+    {
+      "label": "Orison",
+      "seconds": 23.75,
+      "chapter": 9,
+      "xy": [
+        565.9099985876792,
+        237.59653884454565
+      ]
+    },
+    {
+      "label": "The Archive",
+      "seconds": 26.75,
+      "chapter": 9,
+      "xy": [
+        490.7399269388736,
+        401.38540761510103
+      ]
+    },
+    {
+      "label": "The Drowned Line",
+      "seconds": 28.6,
+      "chapter": 9,
+      "xy": [
+        334.58410299149773,
+        297.4711332591596
+      ]
+    }
+  ],
+  "errors": [],
+  "frames": 624,
+  "seconds": 31.2,
+  "bytes": 14367175,
+  "videoSha256": "e49d82b822568ff255bb78004aa67ff7310681ec1fa1f4409b3ec333d8ff14dc"
+}

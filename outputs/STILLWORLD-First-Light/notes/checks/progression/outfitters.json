@@ -1,0 +1,33 @@
+{
+  "purses": [
+    335,
+    425,
+    515
+  ],
+  "gear": [
+    [
+      "Coral hook",
+      "Pearl shell"
+    ],
+    [
+      "Quill blade",
+      "Night mail"
+    ],
+    [
+      "Sun lance",
+      "Dawn plate"
+    ]
+  ],
+  "rewards": [
+    "Net float",
+    "Deep coral",
+    "Watch chain",
+    "Night seal",
+    "Gate key",
+    "Heart spring"
+  ],
+  "denied": 85,
+  "restores": 32,
+  "swaps": 42,
+  "changes": 102
+}

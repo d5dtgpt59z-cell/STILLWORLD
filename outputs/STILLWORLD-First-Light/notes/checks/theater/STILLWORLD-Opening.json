@@ -1,0 +1,78 @@
+{
+  "id": "opening",
+  "total": 864,
+  "fps": 24,
+  "title": "The Road Home",
+  "shots": [
+    [
+      "Footsteps",
+      180
+    ],
+    [
+      "The missing streets",
+      216
+    ],
+    [
+      "Recognition",
+      132
+    ],
+    [
+      "The missing chime",
+      156
+    ],
+    [
+      "STILLWORLD",
+      180
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "score"
+    },
+    {
+      "src": "sound"
+    }
+  ],
+  "mix": {
+    "samples": 1728000,
+    "peak": 0.596923828125,
+    "rms": 0.07719755981431223
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "90": "d8e5340d2d21809135ace83fd872446ae2a18a6dc2b2b251e0b602aeabffa0fb",
+    "179": "fac67b2bf2ec903514b5ecb9c4ac3d0c1cb0b7f65db2c6577ff296523ef6b140",
+    "180": "65c6cc21bd1cdc1f39f68faca9d72fe7f35635f0669872bb36f52b57d82c7c90",
+    "288": "4152e7473c4aaee08c2e26e6ba27a0b8fdf3bbd4f2307873b0b5d43441a544e0",
+    "395": "a3f484689438e3f6f89466453e666a2209e5983b81a703260e913a676fb2db79",
+    "396": "cbbb2f94ccf89d6b93c08c6e13757b84752246b073970b0a21cf898192801b32",
+    "462": "749ec49bf0c2a694e1f02f0aed933677a47efa3555e382fe98e6bd55a8272dcb",
+    "527": "0a81bbe483a58349a3b9d11d39dc6aea390fa00f7a0531902cbfa851f7baa101",
+    "528": "aaf305d485c449b7e4af3d7161ab40eeb67559541d8dfecb007cf8327d03d0fc",
+    "606": "8e6d87e9010acf44eec9b4e518fa48fbdf0d4c2fc4835dc174b5a05e4f39b642",
+    "683": "3a5bcdabd05e735bd5b4829a3b5e753303e30b6d8b821be68a74540f71af2339",
+    "684": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "774": "1607d471e2ba71e04cc336072dab723f7ae5b11cb82641b38888956864b47f77",
+    "863": "4d21ce10db74c00f64c00cdf86e76298a5b88717551352f9a5c65dcf4faba2c0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "36.000000",
+      "nb_frames": "864"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "36.000000",
+      "nb_frames": "1689"
+    }
+  ],
+  "sha256": "6d6a0c1937416b1031e6258ec479315c64d74c63379e0d9728606e62365d0277"
+}

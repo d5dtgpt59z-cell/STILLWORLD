@@ -1,0 +1,130 @@
+{
+  "balance.cjs": [
+    "15c3c2a17c802e630ee468660886ea70fb94454a1e795cfefa3dddf5682c141e",
+    true
+  ],
+  "copper-battle.cjs": [
+    "c5199163b3d18376f51257cc81bdfeb19d63dda3ba2382c28e146463b7804df9",
+    true
+  ],
+  "copper-devices.cjs": [
+    "8d24863f2966f43522554d27a5b061a46c08fc88227c00933e801a9b717a2e67",
+    true
+  ],
+  "copper-growth.cjs": [
+    "68f678d5c92e1d12f87c2f9d2703c39ecc37a1ece73204b1787c7e87d4f4f1aa",
+    true
+  ],
+  "counters.cjs": [
+    "af54134916c4de4c4df41d3dc2d629e339dbe858349fd1aa4caff1b6c7e73475",
+    true
+  ],
+  "crossing-rules.cjs": [
+    "1b487052524c724a63f80b0a1c0045be6fe66cdc6a65aa6a74356b390b46a0c9",
+    true
+  ],
+  "decisions.cjs": [
+    "f006bcd07b4e660fa7d83360f1c78244be12645b02c259e9fd5d4f377f4e23d7",
+    true
+  ],
+  "deep-mechanisms.cjs": [
+    "db3a3364614ff2998a0f1441143481f37071b73576b8e722a79f861262add2b1",
+    true
+  ],
+  "deep-rewards.cjs": [
+    "e73d25b5f351d60a065a9e1b8a9bb1b7f379625fd2e2ef79773fcf9cf051a236",
+    true
+  ],
+  "engine.cjs": [
+    "d41376b09e8985ec6e280652fdeb5fc95c1c93dc8c945a6c89f232f1a522f10c",
+    true
+  ],
+  "extra.cjs": [
+    "1dcb8577f71c4d36ea5fbb7762e58dc989b8720d2d174d98dae2ac60a2b55f07",
+    true
+  ],
+  "field-paths.cjs": [
+    "6328052f49685b7a4aa18aed4dcd74dfe63b6079ce7cddb48774a984d0458efb",
+    true
+  ],
+  "gates.cjs": [
+    "ce0adf680151cc0ed108887f003fe6bc94acb135b7521882f0247b29bbd8a83c",
+    true
+  ],
+  "grove-battle.cjs": [
+    "2483a09468181545c640730e6029b3bc76bb2f8144f9b37937e2df07fd4ccb04",
+    true
+  ],
+  "growth.cjs": [
+    "14992473fa5faa9a778b3114c85313f8c3d516fbc6d8508a8af002309d8d82ee",
+    true
+  ],
+  "guardians.cjs": [
+    "c4e870b591e9d6519674414601d293f9e95317c72ef238c10b22057440d114fe",
+    true
+  ],
+  "mine.cjs": [
+    "369d4a07f00ca0fb6fd727f6f909640bdd699960ed804d701441a89e3e30a8bc",
+    true
+  ],
+  "motion.cjs": [
+    "70ef0681f0f1828564deb590f06964c17a835f9ebea27a57610e7ac8fe670ac5",
+    true
+  ],
+  "outfitters.cjs": [
+    "f7450dd4b69637d355b9296b3291198c3c0c41fa23b1d1f760eb2189a29a2a30",
+    true
+  ],
+  "pacing.cjs": [
+    "f5b9d97b18dc5626ae297b05b82e7e29125ce74ca5823e69767610d71dfc30cd",
+    true
+  ],
+  "postmaster.cjs": [
+    "7cb5800557258a9da43e26486ef61ca77c5604ce6e7f3c45219f3977658ebc46",
+    true
+  ],
+  "progression.cjs": [
+    "b3f47d73753b720fd5dbcfa1dc673f2b9cd8682b2154145cd2f78eed5c75c5b3",
+    true
+  ],
+  "quest-battle.cjs": [
+    "0c6db4523e7bf32e8263e1119e3f4ce72bfcc8d7ee83891a4dfd3244a70ac874",
+    true
+  ],
+  "quest-growth.cjs": [
+    "ea397a3609e51bb62e7adb5501d6bdd764f4339fcd09c24862e31ce3785ee9d4",
+    true
+  ],
+  "quest-stories.cjs": [
+    "1eb7e6668816dc1f210912b79e1f7b9c090491b823412a762b35032bc5b70538",
+    true
+  ],
+  "reserves.cjs": [
+    "36279daa5e85d7535bc19d116288d41b7ce3bae87dd3f5f64b67f385a0ad00d3",
+    true
+  ],
+  "return.cjs": [
+    "ee9d5388a8724ca0a24c89e94bf02d73b2b7d8409b976428fdf872bc699fc099",
+    true
+  ],
+  "round.cjs": [
+    "a52fb365c553231b31336cdd23a711cb3ed422e674d6c3c0fc3647f09ba337cb",
+    true
+  ],
+  "spindle-battle.cjs": [
+    "afae70d06ff4a075a1ee28a3080aab0c26d73b3a45416ca7b16fffb51bc6f389",
+    true
+  ],
+  "trading.cjs": [
+    "fba643f89b2552229e3b1765d648bf10ffe0afa92435c3965a0367855ee05be4",
+    true
+  ],
+  "voyage-battle.cjs": [
+    "2228a65db483ce562de09093089ddb7c4e38af16b1e600004edf476a29f9f8fd",
+    true
+  ],
+  "voyage.cjs": [
+    "1aec161238975190c1c0456f78d627ee3ad4b62f80c6356026c8b9f4ea904aa6",
+    true
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "STILLWORLD-First-Light.html": {
+    "sha256": "a076320b8d7bfcfe41e4047909f2eb34f85db89fbdf8a1d267df2df1a8876456",
+    "bytes": 52102580
+  },
+  "STILLWORLD-First-Light.zip": {
+    "sha256": "ce28a9e6027166832059a2ee03824925510531e1568af424325fb910c489bcc1",
+    "bytes": 38542945,
+    "entries": 1
+  },
+  "STILLWORLD-Compact-Source.zip": {
+    "sha256": "e3da84dfe91bd1b7a5f90482bc784e31af3cfbbfd35199f85a09fffebaf1acc2",
+    "bytes": 38638821,
+    "entries": 151
+  }
+}

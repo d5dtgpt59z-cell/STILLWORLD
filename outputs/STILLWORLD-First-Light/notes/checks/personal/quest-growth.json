@@ -1,0 +1,131 @@
+{
+  "early": [
+    {
+      "slot": "eastWild0",
+      "coins": 20,
+      "xp": 30
+    },
+    {
+      "slot": "bridge",
+      "coins": 40,
+      "xp": 60
+    },
+    {
+      "slot": "mine",
+      "coins": 60,
+      "xp": 55
+    }
+  ],
+  "unlocks": [
+    {
+      "hero": "Venn",
+      "chapter": 9
+    },
+    {
+      "hero": "Sable",
+      "chapter": 9
+    },
+    {
+      "hero": "Pip",
+      "chapter": 9
+    },
+    {
+      "hero": "Morrow",
+      "chapter": 10
+    },
+    {
+      "hero": "Orrik",
+      "chapter": 11
+    },
+    {
+      "hero": "Vesper",
+      "chapter": 11
+    },
+    {
+      "hero": "Noll",
+      "chapter": 12
+    },
+    {
+      "hero": "Hush",
+      "chapter": 13
+    }
+  ],
+  "rewards": [
+    {
+      "id": "vow3",
+      "hero": "Morrow",
+      "weapon": "Heartwood",
+      "ability": "Kindle",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow7",
+      "hero": "Hush",
+      "weapon": "Freehand",
+      "ability": "Ink Echo",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow2",
+      "hero": "Pip",
+      "weapon": "Penny Black",
+      "ability": "Postpaid",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow4",
+      "hero": "Orrik",
+      "weapon": "Twin Ratchet",
+      "ability": "Twin Pawl",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow0",
+      "hero": "Venn",
+      "weapon": "Millwright\u2019s Fist",
+      "ability": "Anvil",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow6",
+      "hero": "Noll",
+      "weapon": "Anchor Button",
+      "ability": "All Hands",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow1",
+      "hero": "Sable",
+      "weapon": "True North",
+      "ability": "Landfall",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    },
+    {
+      "id": "vow5",
+      "hero": "Vesper",
+      "weapon": "Hushstring",
+      "ability": "Cadence",
+      "xp": 0,
+      "coins": 0,
+      "step": 3
+    }
+  ],
+  "reloads": 45,
+  "blocked": 347,
+  "invalidSaves": 14,
+  "passed": true
+}

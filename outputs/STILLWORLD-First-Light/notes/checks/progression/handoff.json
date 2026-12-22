@@ -1,0 +1,91 @@
+{
+  "htmlHash": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "tests": [
+    {
+      "engine": "chromium",
+      "bypass": true,
+      "passed": true,
+      "errors": [],
+      "letter": "Venn",
+      "xp": 199,
+      "coins": 165,
+      "skills": [
+        1,
+        1,
+        1
+      ],
+      "gear": [
+        4,
+        -1,
+        -1
+      ],
+      "battles": {
+        "bridge": {
+          "result": "win",
+          "hp": [
+            234,
+            129,
+            134
+          ],
+          "commands": 16,
+          "best": 243
+        },
+        "mine": {
+          "result": "win",
+          "hp": [
+            166,
+            183,
+            160
+          ],
+          "commands": 9,
+          "best": 243
+        }
+      },
+      "shortcutIndependent": true,
+      "reload": true
+    },
+    {
+      "engine": "chromium",
+      "bypass": false,
+      "passed": true,
+      "errors": [],
+      "letter": "Pip",
+      "xp": 199,
+      "coins": 165,
+      "skills": [
+        1,
+        1,
+        1
+      ],
+      "gear": [
+        4,
+        -1,
+        -1
+      ],
+      "battles": {
+        "bridge": {
+          "result": "win",
+          "hp": [
+            234,
+            129,
+            134
+          ],
+          "commands": 16,
+          "best": 243
+        },
+        "mine": {
+          "result": "win",
+          "hp": [
+            166,
+            183,
+            160
+          ],
+          "commands": 9,
+          "best": 243
+        }
+      },
+      "shortcutIndependent": true,
+      "reload": true
+    }
+  ]
+}

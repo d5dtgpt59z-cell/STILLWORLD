@@ -1,0 +1,235 @@
+{
+  "sha256": "05d0c4285056dfa8dcace55ca88167e41c967ea34b5286284e7163037852dcf0",
+  "tests": [
+    {
+      "browser": "chromium",
+      "route": "boats",
+      "passed": true,
+      "errors": [],
+      "slot": 7,
+      "choice": true,
+      "reply": "Kit\u2019s chalked an arrow under the pilots\u2019 flag.",
+      "fights": [
+        "voyageWild8",
+        "voyageWild9",
+        "escort",
+        "governor"
+      ],
+      "growth": {
+        "xp": 250,
+        "bag": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          18,
+          19
+        ],
+        "gear": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "clears": {
+          "voyageWild8": "parasol",
+          "voyageWild9": "coffin",
+          "escort": "escort",
+          "governor": "governor"
+        },
+        "coins": 720,
+        "stock": 0,
+        "trades": [
+          16
+        ],
+        "lineup": [
+          7,
+          5,
+          2
+        ],
+        "pack": [
+          15
+        ],
+        "weapon": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "armor": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "chapter2": true,
+        "grants": {
+          "provisions": 70,
+          "regulator": 120
+        },
+        "voyage": 7
+      },
+      "flags": {
+        "joined": true,
+        "taken": false,
+        "quick": true,
+        "ferryNorth": false,
+        "bowFirst": true,
+        "voice": true,
+        "owner": true,
+        "name": true,
+        "saw_parasol": true,
+        "voyageWild8": true,
+        "fights": 4,
+        "met_parasol": true,
+        "saw_inspector": true,
+        "saw_lacewing": true,
+        "saw_coffin": true,
+        "voyageWild9": true,
+        "met_coffin": true,
+        "escort": true,
+        "met_escort": true,
+        "saw_regent": true,
+        "governor": true,
+        "met_governor": true,
+        "broken": true,
+        "warnPilots": true
+      },
+      "resume": {
+        "room": "red",
+        "seen_red": true,
+        "x": 584,
+        "y": 534,
+        "dir": "N"
+      },
+      "afterGate": "cutting",
+      "directSlotIndependent": true
+    },
+    {
+      "browser": "chromium",
+      "route": "crew",
+      "passed": true,
+      "errors": [],
+      "slot": 7,
+      "choice": false,
+      "reply": "Fourteen sets of boot prints from the lower works.",
+      "fights": [],
+      "growth": {
+        "xp": 0,
+        "bag": [
+          0,
+          1,
+          2
+        ],
+        "gear": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "clears": {},
+        "coins": 480,
+        "stock": 0,
+        "trades": [
+          16
+        ],
+        "lineup": [
+          7,
+          5,
+          2
+        ],
+        "pack": [
+          15
+        ],
+        "weapon": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "armor": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "chapter2": true,
+        "grants": {
+          "provisions": 70,
+          "regulator": 120
+        },
+        "voyage": 7
+      },
+      "flags": {
+        "joined": true,
+        "taken": false,
+        "quick": true,
+        "ferryNorth": false,
+        "bowFirst": true,
+        "voice": true,
+        "owner": true,
+        "name": true,
+        "saw_parasol": true,
+        "saw_inspector": true,
+        "saw_lacewing": true,
+        "saw_regent": true,
+        "broken": true,
+        "warnPilots": false
+      },
+      "resume": {
+        "room": "red",
+        "seen_red": true,
+        "x": 584,
+        "y": 534,
+        "dir": "N"
+      },
+      "afterGate": "cutting",
+      "directSlotIndependent": true
+    }
+  ]
+}

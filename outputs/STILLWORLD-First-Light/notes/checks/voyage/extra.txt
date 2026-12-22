@@ -1,0 +1,6 @@
+parasol Attack [ 183, 175, 152 ] passed
+parasol Guard [ 218, 175, 152 ] passed
+coffin Attack [ 148, 175, 152 ] passed
+coffin Guard [ 209, 175, 152 ] passed
+ray Attack [ 198, 143, 120 ] passed
+ray Guard [ 222, 167, 144 ] passed

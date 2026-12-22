@@ -1,0 +1,99 @@
+{
+  "id": "tide",
+  "total": 336,
+  "fps": 24,
+  "title": "Six Strokes",
+  "shots": [
+    [
+      "The pull",
+      35
+    ],
+    [
+      "First and second strokes",
+      45
+    ],
+    [
+      "The harbor recording",
+      86
+    ],
+    [
+      "A ring against the rim",
+      27
+    ],
+    [
+      "Six strokes",
+      66
+    ],
+    [
+      "The wedding ring",
+      77
+    ]
+  ],
+  "captions": [
+    [
+      193,
+      259,
+      "Sable",
+      "Six strokes. What was that little tap at the end?"
+    ],
+    [
+      259,
+      335,
+      "Venn",
+      "Dad’s wedding ring. He always tapped it\nagainst the rim of the bell."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "tide"
+    },
+    {
+      "src": "voice-tide",
+      "voice": true
+    }
+  ],
+  "mix": {
+    "samples": 672000,
+    "peak": 0.5878170132637024,
+    "rms": 0.07631871216766636
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "17": "4968af9e75cd1485a1223cbb4b253141804a8cb1bf63972985811a795dfffafb",
+    "34": "69e7e6f0d39000baa452e52bc3b438e316119a6183594616ff1f163f946ee0fd",
+    "35": "c15571ab7787068a44e281a580c84e48b8a7a3d87cf95df1262ef3488553d8ef",
+    "57": "f4012433c5089d14ef06b5aa8c24ae7cc4c90a9465c84c6e61a1f577f7cc1059",
+    "79": "6dc3a0cd9d6f9cac46195ebe3f1a3171e4c9826e27058d69b8020c8c30a1b74c",
+    "80": "c2080075a145cb2aa73b153399150a8fdebcead51bda5139af96adaffd428fe6",
+    "123": "94321c536a35f6f144762a8f2c177540c28b65673f4715118432e2efe17c8a90",
+    "165": "76ab59377e8090c44fb744f72377f59a6086fd4b5d21844a7f7a73a5ab0b72db",
+    "166": "c8ac8d3d627323566bc3be8fbb70c33c287a7d794aaf4a35920edf7e5ad3b9e3",
+    "179": "f99ad26de8f76e3c711fad6b7e1715e4995501e05ab49690e0a0fb7d34fda15f",
+    "192": "d05daed752cd9aba6a4592da08c9dd5e6adb723abf73879359c78db496a69622",
+    "193": "068cde8558c789ff5fcc068b0c10801ea761adf8cc98590676ccb3c45cbb720c",
+    "226": "87b1eeebb6d8c80f6065886b5e9205c0918f238a87804fcb92c0a4e693c84e22",
+    "258": "f72637e4656037c4619305abf9484fc744bb04de878eb438e2ef6eb10c274b29",
+    "259": "c1191e298b4f4869db2cbe8c0ac75451c4c152bf932a7c20d8528ab4bc442663",
+    "297": "0f5d385cf10ed53621da864dca8204eada12652abaa1227dcbfad2e5fa1a09fd",
+    "335": "57cca52f2860efc420fad51aeb31b48393502f909d2716a44fcbadd70a5e1ca4"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "14.000000",
+      "nb_frames": "336"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "14.000000",
+      "nb_frames": "658"
+    }
+  ],
+  "sha256": "b1a7002b796890766bf3608181670b0fd0cfdc03b2e1b45a7d6043b7d7a6722f"
+}

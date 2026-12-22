@@ -1,0 +1,61 @@
+{
+  "sha256": "4a36b65691f5e10bc7e2f255eaa5449beeb23085f032072e112e5ec9f9c0a7ed",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "wins": [
+        {
+          "stage": "east",
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 3,
+            "name": "Veil silk"
+          },
+          "elapsed": 4.38
+        },
+        {
+          "stage": "bridge",
+          "reward": {
+            "xp": 60,
+            "coins": 40,
+            "old": 60,
+            "total": 120,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 6,
+            "name": "Brass wheel"
+          },
+          "elapsed": 4.36
+        },
+        {
+          "stage": "mine",
+          "reward": {
+            "xp": 55,
+            "coins": 60,
+            "old": 120,
+            "total": 175,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 7,
+            "name": "Copper clasp"
+          },
+          "elapsed": 4.39
+        }
+      ],
+      "stage": "end"
+    }
+  ]
+}

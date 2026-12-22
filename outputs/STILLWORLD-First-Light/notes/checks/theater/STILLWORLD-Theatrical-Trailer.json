@@ -1,0 +1,138 @@
+{
+  "id": "promo",
+  "total": 1080,
+  "fps": 24,
+  "title": "The Road Home · Theatrical trailer",
+  "shots": [
+    [
+      "Footsteps",
+      180
+    ],
+    [
+      "The missing streets",
+      168
+    ],
+    [
+      "The pull",
+      35
+    ],
+    [
+      "First and second strokes",
+      45
+    ],
+    [
+      "The harbor recording",
+      86
+    ],
+    [
+      "A ring against the rim",
+      26
+    ],
+    [
+      "Witness",
+      36
+    ],
+    [
+      "One knock",
+      33
+    ],
+    [
+      "An answer",
+      67
+    ],
+    [
+      "The courier",
+      30
+    ],
+    [
+      "A second light",
+      74
+    ],
+    [
+      "Recognition",
+      84
+    ],
+    [
+      "The missing chime",
+      60
+    ],
+    [
+      "STILLWORLD",
+      156
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "promo"
+    }
+  ],
+  "mix": {
+    "samples": 2160000,
+    "peak": 0.60107421875,
+    "rms": 0.08798565883957286
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "90": "d8e5340d2d21809135ace83fd872446ae2a18a6dc2b2b251e0b602aeabffa0fb",
+    "179": "fac67b2bf2ec903514b5ecb9c4ac3d0c1cb0b7f65db2c6577ff296523ef6b140",
+    "180": "65c6cc21bd1cdc1f39f68faca9d72fe7f35635f0669872bb36f52b57d82c7c90",
+    "264": "e02cd95d9d7b4081b16a7878bbe38b2bb50b2950ab9e29eebc43709438a8e59c",
+    "347": "0ea43cbb84ca08b02ce4a468a1a871c0c5a911e7c566f48083cd89c349abfaaf",
+    "348": "c6637b47f7ed3b9c2debcd1e07eb02d9b2f960d6311e8f7f85fdabbf7b0c06b8",
+    "365": "4968af9e75cd1485a1223cbb4b253141804a8cb1bf63972985811a795dfffafb",
+    "382": "69e7e6f0d39000baa452e52bc3b438e316119a6183594616ff1f163f946ee0fd",
+    "383": "c15571ab7787068a44e281a580c84e48b8a7a3d87cf95df1262ef3488553d8ef",
+    "405": "f4012433c5089d14ef06b5aa8c24ae7cc4c90a9465c84c6e61a1f577f7cc1059",
+    "427": "6dc3a0cd9d6f9cac46195ebe3f1a3171e4c9826e27058d69b8020c8c30a1b74c",
+    "428": "c2080075a145cb2aa73b153399150a8fdebcead51bda5139af96adaffd428fe6",
+    "471": "94321c536a35f6f144762a8f2c177540c28b65673f4715118432e2efe17c8a90",
+    "513": "76ab59377e8090c44fb744f72377f59a6086fd4b5d21844a7f7a73a5ab0b72db",
+    "514": "c8ac8d3d627323566bc3be8fbb70c33c287a7d794aaf4a35920edf7e5ad3b9e3",
+    "527": "f99ad26de8f76e3c711fad6b7e1715e4995501e05ab49690e0a0fb7d34fda15f",
+    "539": "8a184f074d3fd1d71f85646a60b198a77e355fb19e22d1f265820443eb75e21d",
+    "540": "700b2dd656dff670bfa4ebb4bf53a205da1df2bc8a7f09a597a80a4ddafd73e3",
+    "558": "a91978f244185b6d2dd79079ca8c1810b20fee361cc7f7ce2b09ea79944dbd50",
+    "575": "825e4674f37fb273364384c3ab7fa3bf838d148f1512e8b443cc56d605754df3",
+    "576": "94c50b1f3e44c0974d17d667abd5797f7c29ba824fa05d72bad778b38e5d5457",
+    "592": "239eca281228ac1e72640e6630d61efaf83b1e2dd4912d3e2c5de51fb9e267f9",
+    "608": "259fc4a693f5eb7bd95a57fc7a0ad813a7aaca60f59242322a25d7d66e955f47",
+    "609": "d64af857f57af379d4ad9d3bce8c180ffceba98586e8e8ac99b336a8387a0354",
+    "642": "f62a38b5a0555f9dd5e5118225e07992cc4c9f5afe5a9a7602eb637d8ea04286",
+    "675": "62f0383c10c3546c79a1f2306a2fc798cd3fac3354474acfcda1444ae1dac490",
+    "676": "1563099ae927256cab45c0a60682ec663da7ce28ab985af1007e42f464965bf8",
+    "691": "d25e8781ff055e6d016a0be62633b026c6d24696eaf35088a1032392cee35a5a",
+    "705": "4dbee2fb6f7986fbb7250d8fea6df335095ea4b9344875a10332d42d257a368b",
+    "706": "4dbee2fb6f7986fbb7250d8fea6df335095ea4b9344875a10332d42d257a368b",
+    "743": "a7adb15f6127152316968a75826de3352a384bc89185f6760406bad37fc43c73",
+    "779": "26534523ae8d54a58501a6f1a23f706f024b79ba4352273803845abb5a4a1dbf",
+    "780": "69f5a58ba72372dedba132ba74dad8fd74a3c24921a722072fac86fe0bc80960",
+    "822": "d28ae831af51e41d153003c8308bdab4b34657777dccaf9379dddcf68437791a",
+    "863": "9de7ce4c0e18f0a779d00df16fa60a4c2582c2c545862ba04175d506c93f6fdd",
+    "864": "aaf305d485c449b7e4af3d7161ab40eeb67559541d8dfecb007cf8327d03d0fc",
+    "894": "02e369de4e5cbc79443fe61e12d77f19e39596ce9a680075abf999182046ecfb",
+    "923": "3a5bcdabd05e735bd5b4829a3b5e753303e30b6d8b821be68a74540f71af2339",
+    "924": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "1002": "1607d471e2ba71e04cc336072dab723f7ae5b11cb82641b38888956864b47f77",
+    "1079": "6df917c8456ffd712c30573e96a6f55a3048fb0982b203c1d8386442811cd995"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "45.000000",
+      "nb_frames": "1080"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "45.000000",
+      "nb_frames": "2111"
+    }
+  ],
+  "sha256": "825378a944e5b3a61847af8a5c3dab5ab0ebf9f070e90c31d5261fd72b97359b"
+}

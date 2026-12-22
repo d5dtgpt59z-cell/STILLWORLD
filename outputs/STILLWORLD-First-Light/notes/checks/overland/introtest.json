@@ -1,0 +1,336 @@
+{
+  "sha256": "aaa2ec8783517487a776c4aa6c39120b4055799510a9cfe6e458d229aa07823b",
+  "browser": "chromium",
+  "cases": {
+    "full": {
+      "errors": [],
+      "captions": [
+        {
+          "at": 2,
+          "speaker": "Narrator",
+          "line": "Larkwell. This morning.",
+          "ink": [
+            "Larkwell. This morning."
+          ]
+        },
+        {
+          "at": 6,
+          "speaker": "Narrator",
+          "line": "Venn’s father rang the town bell.",
+          "ink": [
+            "Venn’s father rang the town bell."
+          ]
+        },
+        {
+          "at": 10,
+          "speaker": "Narrator",
+          "line": "Venn sent his father a letter.\nBy the time it arrived, Larkwell was gone.",
+          "ink": [
+            "Venn sent his father a letter.",
+            "By the time it arrived, Larkwell was gone."
+          ]
+        },
+        {
+          "at": 15.7,
+          "speaker": "Venn",
+          "line": "The bell should have rung by now.\nI could always hear it from here.",
+          "ink": [
+            "The bell should have rung by now.",
+            "I could always hear it from here."
+          ]
+        },
+        {
+          "at": 21.4,
+          "speaker": "Venn",
+          "line": "We used to race it. From this post to the bridge\nbefore the sixth chime.",
+          "ink": [
+            "We used to race it. From this post to the bridge",
+            "before the sixth chime."
+          ]
+        },
+        {
+          "at": 31.35,
+          "speaker": "Venn",
+          "line": "Where is everyone?",
+          "ink": [
+            "Where is everyone?"
+          ]
+        }
+      ],
+      "playedThrough": true,
+      "continued": "stranger",
+      "ridge": [
+        "stranger",
+        "reply",
+        "sable",
+        "paper",
+        "map",
+        "bridge",
+        "map",
+        "clock",
+        "map",
+        "home",
+        "watch",
+        "ink",
+        "ink",
+        "end",
+        "show",
+        "knock",
+        "again",
+        "fade",
+        "why",
+        "boat",
+        "go"
+      ],
+      "coast": {
+        "goal": "Was Dad on the ferry? The orchard overlooks the bay.",
+        "notes": [
+          "CHAPTER I   /   THE SEVENTH MINUTE",
+          "X",
+          "Back",
+          "H",
+          "Resume",
+          "Autosave",
+          "Larkwell",
+          "The town vanished. Dad wrote my name on Sable’s map.",
+          "Last ferry",
+          "Was Dad aboard the last ferry to Lantern Bay?"
+        ],
+        "maps": [
+          "local",
+          "world"
+        ]
+      },
+      "bay": {
+        "goal": "Did Dad escape? Ask the courier by the lighthouse.",
+        "notes": [
+          "CHAPTER I   /   THE SEVENTH MINUTE",
+          "X",
+          "Back",
+          "H",
+          "Resume",
+          "Autosave",
+          "Larkwell",
+          "The town vanished. Dad wrote my name on Sable’s map.",
+          "Last ferry",
+          "Was Dad aboard the last ferry to Lantern Bay?"
+        ],
+        "maps": [
+          "local",
+          "world"
+        ]
+      },
+      "pip": {
+        "goal": "Check the passenger list on the eastern pier.",
+        "notes": [
+          "CHAPTER I   /   THE SEVENTH MINUTE",
+          "X",
+          "Back",
+          "H",
+          "Resume",
+          "Autosave",
+          "Larkwell",
+          "The town vanished. Dad wrote my name on Sable’s map.",
+          "Last ferry",
+          "Was Dad aboard the last ferry to Lantern Bay?"
+        ],
+        "maps": [
+          "local",
+          "world"
+        ]
+      },
+      "dialogue": [
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Stop! The road ends there.\nThere was a whole town here."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Larkwell. My home.\nMy father was in that tower."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "I’m Sable. I draw maps.\nI was down there this morning."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "The ink is coming off the page.\nQuick. Which house is his?"
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "The ferry landing. He’d wait for me\nthere when I missed the last boat."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Dad kept that clock seven minutes\nfast. We still missed the ferry."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Number Eight. The blue door.\nThat’s my bedroom above it."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Look. The shutters."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Someone’s writing on the paper."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Venn. That’s my name.\nI know that hand. It’s Dad."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "When I was little I’d knock twice\nto call him home."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Come on, Dad. Hear me."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "His light’s going out.\nEven the street’s fading."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "Did you see anybody get away?"
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "The ferry left for Lantern Bay.\nI saw it from the orchard wall."
+        },
+        {
+          "stage": "ridge",
+          "speaker": null,
+          "line": "If he made it aboard, the pilot\nwill know. We’ve got to hurry."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Sable",
+          "line": "Venn. The orchard’s gone."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Venn",
+          "line": "The trees are right here."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Sable",
+          "line": "On my map. First the houses, then the trees. It’s following the road."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Venn",
+          "line": "That road goes straight to Lantern Bay."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Sable",
+          "line": "The pilot keeps a list of everyone who crossed. If your father got\nout, his name will be on it."
+        },
+        {
+          "stage": "coast",
+          "speaker": "Venn",
+          "line": "And if this reaches the bay, there won’t be anyone left to ask."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Venn",
+          "line": "The ferry’s gone. Did we miss it?"
+        },
+        {
+          "stage": "bay",
+          "speaker": "Sable",
+          "line": "The mooring rope’s still tied to the post."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Venn",
+          "line": "That courier’s got a Larkwell bag. He might know what happened."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "Were you on the last ferry? I’ve been calling across the water for\nan hour."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Venn",
+          "line": "I came down from the ridge. I’m looking for my father. He rings the\nbell in Larkwell."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "I’ve got a letter for him."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Venn",
+          "line": "Let me see. That’s my writing."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "Then you’re Venn. I’m Pip. I tried your house this morning."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "I put my foot on the step. By the time I put my weight on it, it was\ngone."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Sable",
+          "line": "I bought a pear by that bridge at nine."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "Ten past nine. I wrote it down."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Venn",
+          "line": "Ten minutes. That’s all it took."
+        },
+        {
+          "stage": "bay",
+          "speaker": "Pip",
+          "line": "The pilot left his passenger list on the long pier. I couldn’t bear to\nlook on my own."
+        }
+      ]
+    },
+    "prologue": {
+      "errors": [],
+      "skipAt": 2.1500000000000004,
+      "continued": "stranger"
+    },
+    "voice": {
+      "errors": [],
+      "skipAt": 15.15000000000008,
+      "continued": "stranger"
+    },
+    "reduced": {
+      "errors": []
+    }
+  },
+  "version": "147.0.7727.15",
+  "passed": true
+}

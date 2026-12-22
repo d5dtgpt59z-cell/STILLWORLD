@@ -1,0 +1,101 @@
+{
+  "htmlHash": "6f0d18083b48fc3438c533d44870421a945462acebbef1c13fe86ae082c82616",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "ray",
+        "attack": "attack",
+        "time": 0.35
+      }
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "coffin",
+        "attack": "attack",
+        "time": 0.35
+      }
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "ray",
+        "attack": "attack",
+        "time": 0.35
+      }
+    }
+  ]
+}

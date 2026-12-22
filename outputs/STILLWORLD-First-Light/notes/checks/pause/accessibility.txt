@@ -1,0 +1,3 @@
+chromium PASS reduced motion still, preferences persisted. Fullscreen headless True
+firefox PASS reduced motion still, preferences persisted. Fullscreen headless True
+webkit PASS reduced motion still, preferences persisted. Fullscreen headless True

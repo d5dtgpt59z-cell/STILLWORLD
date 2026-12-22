@@ -1,0 +1,359 @@
+{
+  "sha256": "634305e4408ff838336b09a37d2d7c3a8e014f449489924b6b752f61125f332d",
+  "passed": true,
+  "errors": [],
+  "visited": [
+    "street/find",
+    "street/local",
+    "street/look",
+    "room/local",
+    "room/look",
+    "room/find",
+    "room/local",
+    "street/local",
+    "room/local"
+  ],
+  "resumed": [
+    {
+      "district": "room",
+      "name": "Nell’s stockroom",
+      "x": 753,
+      "y": 853,
+      "dir": "N",
+      "near": "door"
+    },
+    {
+      "district": "street",
+      "name": "Lantern Reach",
+      "x": 189,
+      "y": 830.25,
+      "dir": "N",
+      "near": "find"
+    },
+    {
+      "district": "room",
+      "name": "Nell’s stockroom",
+      "x": 316.125,
+      "y": 754.625,
+      "dir": "N",
+      "near": "find"
+    },
+    {
+      "district": "room",
+      "name": "Nell’s stockroom",
+      "x": 1346,
+      "y": 643,
+      "dir": "W",
+      "near": "east"
+    }
+  ],
+  "landings": [
+    {
+      "name": "from-pier",
+      "district": "street",
+      "position": [
+        2064,
+        476
+      ]
+    },
+    {
+      "name": "from-reach",
+      "district": "room",
+      "position": [
+        753,
+        853
+      ]
+    },
+    {
+      "name": "back-of-shop",
+      "district": null,
+      "position": [
+        263,
+        713
+      ]
+    },
+    {
+      "name": "front-of-shop",
+      "district": null,
+      "position": [
+        627,
+        770
+      ]
+    },
+    {
+      "name": "back-at-nell",
+      "district": null,
+      "position": [
+        831,
+        722
+      ]
+    },
+    {
+      "name": "same-step",
+      "district": null,
+      "position": [
+        627,
+        770
+      ]
+    },
+    {
+      "name": "from-lighthouse",
+      "district": "street",
+      "position": [
+        302,
+        463
+      ]
+    },
+    {
+      "name": "to-pier",
+      "district": null,
+      "position": [
+        1340,
+        407
+      ]
+    },
+    {
+      "name": "pier-return",
+      "district": "street",
+      "position": [
+        2064,
+        476
+      ]
+    },
+    {
+      "name": "to-lighthouse",
+      "district": null,
+      "position": [
+        165,
+        396
+      ]
+    },
+    {
+      "name": "shop-again",
+      "district": null,
+      "position": [
+        831,
+        722
+      ]
+    },
+    {
+      "name": "from-nell",
+      "district": "room",
+      "position": [
+        126,
+        506
+      ]
+    },
+    {
+      "name": "to-reach",
+      "district": "street",
+      "position": [
+        958,
+        455
+      ]
+    },
+    {
+      "name": "to-room",
+      "district": "room",
+      "position": [
+        753,
+        853
+      ]
+    },
+    {
+      "name": "east-landing",
+      "district": null,
+      "position": [
+        1018,
+        307
+      ]
+    },
+    {
+      "name": "back-in-stores",
+      "district": "room",
+      "position": [
+        1346,
+        643
+      ]
+    },
+    {
+      "name": "upper-lane",
+      "district": null,
+      "position": [
+        1018,
+        307
+      ]
+    }
+  ],
+  "step": 8,
+  "clearance": 5,
+  "geometryClock": "60 Hz, both directions, walk and run",
+  "clock": "50 ms per keyboard frame",
+  "openingSkipped": true,
+  "browser": "firefox",
+  "version": "148.0.2",
+  "reduced": false,
+  "geometry": {
+    "bay": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "b34fd01edf1ef7c7c0cc9d6342eff6a95edd34b8ff165ad4abb76e33292f28f0"
+    },
+    "bayAfter": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "b34fd01edf1ef7c7c0cc9d6342eff6a95edd34b8ff165ad4abb76e33292f28f0"
+    },
+    "forest": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "03d4189ec6bda66bcd08829e005be7b50c899cd213434d56354170a812cf816b"
+    },
+    "forestAfter": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "03d4189ec6bda66bcd08829e005be7b50c899cd213434d56354170a812cf816b"
+    },
+    "city": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "9938c3b1438c8b008ce0e8a0052e88220e775948826404f5ee0d78052c7a4a64"
+    },
+    "cityAfter": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "9938c3b1438c8b008ce0e8a0052e88220e775948826404f5ee0d78052c7a4a64"
+    },
+    "autumn": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "4096a7a038a9145d8ca9c42da4ddc8fd23106d56602a7791327552f182342ce8"
+    },
+    "snow": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "254959fbaabd5caa49f97d9719d667c631d7dd408b0465496b0aa0d37397b489"
+    },
+    "morning": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "4096a7a038a9145d8ca9c42da4ddc8fd23106d56602a7791327552f182342ce8"
+    },
+    "forge": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "b752ea51676cf1c525cd114ad920930c07a9dcfe26e5980286ff21a4c422473e"
+    },
+    "abbey": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "b7b0b68ee38a23ba25f234f864c11ffb2d06c3e0da460e3dedfcb7b4b0874ba6"
+    },
+    "port": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "185c8d19e16c6b7a02fedcf304b5bc87a5d466e6c34fbece816d04044bc277a5"
+    },
+    "rill": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "583a575f769faca190e4d52ab4fdf0e24f9b19c44574e4c79f92596341749c5a"
+    },
+    "sky": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "c027c98aa80e7c725ce7b60cbaf92a0e281ef87e69da30b40ee524d87841b8b1"
+    },
+    "pilgrim": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "a0f53ac8298ddc1ee4c481c8b8d306833cfb6d06689b80dcd8c79031ef4a2433"
+    },
+    "stores": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "3da99509d9be7c07871209f575885c0708eca21dc657024e49d85b2f97664c15"
+    },
+    "inn": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "d44291a5544006079b8be8e7771b37cb422644e616ee292f6cdc2801a9ca6c51"
+    },
+    "post": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "c75711a3f152a5d84670d2f2d281cdbe09453255b2846b112b39dd0a14f79a2a"
+    },
+    "mill": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "2cfd355a6fe04a91789bd2236a62e5f77734b735e47dd8eae39be7da4b4dc279"
+    },
+    "music": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "ae8cbc65aa0361b6bd738eadf77579a0bf8892ece69b4c4e15f33c335ee36ed9"
+    },
+    "stores-rill": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "80b9848ec4e3b3ea265149f85605a501b62eae1b8ef89063c236056c8e87e164"
+    },
+    "stores-port": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "3af9f94e4d6ec093d6fb161def8bdfd611091b58ce69c235fbbd45ac0b9624ae"
+    },
+    "post-sky": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "9c78c09a23f5cda2daa4d40f72eabd7f07559b2b36f5d89fad7e0bbdd7df3f2c"
+    },
+    "post-pilgrim": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "405ce4f18a49260dcd349ad6fc6f890da50ab95f6048b957f1c2ae68de492be2"
+    },
+    "post-autumn": {
+      "connectedStops": 6,
+      "traversals": 24,
+      "floorSha256": "63c4734552773ef35851e1b286f8e1f7cb7803b6bc16c71f5dca8917dc31392e"
+    }
+  },
+  "distinctInteriors": 10,
+  "returnVisits": {
+    "bayAfter": "stores",
+    "forestAfter": "inn",
+    "cityAfter": "post",
+    "snow": "post-autumn",
+    "morning": "post-autumn"
+  },
+  "traversals": 600,
+  "purchase": true,
+  "sameDoor": [
+    627,
+    770
+  ],
+  "coins": 5,
+  "keyboardCrossings": 17,
+  "shopReload": true,
+  "maps": [
+    "town",
+    "shop",
+    "street",
+    "room"
+  ],
+  "lenses": [
+    0,
+    1,
+    2
+  ],
+  "finalCoins": 17,
+  "weapon": [
+    -1,
+    0,
+    -1
+  ],
+  "ticks": 3306,
+  "objective": "pip"
+}
