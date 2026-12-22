@@ -1,0 +1,18 @@
+{
+  "htmlHash": "2981ae8d293951ded8599da0eb961eee5055512562c4d3de7be16e5f6c56bc33",
+  "tests": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "errors": [],
+      "doorVisits": 3,
+      "roomReloads": 2,
+      "carriedCoins": 25,
+      "weapon": [
+        -1,
+        0,
+        -1
+      ]
+    }
+  ]
+}

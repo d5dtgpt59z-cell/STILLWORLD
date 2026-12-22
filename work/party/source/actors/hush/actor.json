@@ -1,0 +1,46 @@
+{
+  "id": "hush",
+  "name": "Hush",
+  "role": "Empty traveling suit",
+  "action": "Echo",
+  "description": "A hat, a high collar and an empty space. The pose carries the expression.",
+  "color": "#d7bf8a",
+  "height": 82,
+  "palette": [
+    "#110d12",
+    "#281b27",
+    "#3f2b38",
+    "#5d3b3f",
+    "#533d57",
+    "#614c71",
+    "#7c5353",
+    "#95543c",
+    "#82627c",
+    "#a16e60",
+    "#c07448",
+    "#c38a6f",
+    "#e3914f",
+    "#dea47f",
+    "#f6b262",
+    "#f9cc85"
+  ],
+  "profile": "left",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

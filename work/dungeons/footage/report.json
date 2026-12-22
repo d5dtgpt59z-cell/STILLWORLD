@@ -1,0 +1,30 @@
+{
+  "fps": 60,
+  "routeTicks": 899,
+  "frames": 1674,
+  "seconds": 27.9,
+  "clips": [
+    {
+      "name": "High Crossing",
+      "startTick": 341,
+      "firstFrame": 0,
+      "endTick": 899,
+      "frames": 1674
+    }
+  ],
+  "routeHash": "4ad40e5304adaf7fed85dfc979c02b1672653777885a2f7673b8543e57b8c20e",
+  "htmlHash": "3c7585b9199171b1c5e916db9411824244c51ae74bb909e06de0d094d0570d6d",
+  "chromium": "147.0.7727.15",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "60/1",
+      "duration": "27.900000",
+      "nb_frames": "1674"
+    }
+  ],
+  "videoHash": "4a1bd6e295031bbe80c83a71f4b3f5151e964398e3f8db10895530d66120466f"
+}

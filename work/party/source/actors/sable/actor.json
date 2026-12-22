@@ -1,0 +1,46 @@
+{
+  "id": "sable",
+  "name": "Sable",
+  "role": "Human cartographer",
+  "action": "Read formation",
+  "description": "Compass pin, embroidered teal collar and a chart that refuses to stay the same.",
+  "color": "#51c6b2",
+  "height": 76,
+  "palette": [
+    "#1b121f",
+    "#421b25",
+    "#1e2937",
+    "#6c2b27",
+    "#334853",
+    "#953829",
+    "#93563c",
+    "#bc5531",
+    "#bb734b",
+    "#e07f39",
+    "#e5865a",
+    "#d5996e",
+    "#f4ad55",
+    "#ecb78a",
+    "#fbcd74",
+    "#fad9a0"
+  ],
+  "profile": "left",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

@@ -1,0 +1,773 @@
+[
+  {
+    "broken": false,
+    "sites": [
+      {
+        "id": "bay",
+        "x": 85,
+        "y": 196,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            85,
+            237
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "works",
+        "x": 161,
+        "y": 131,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "wood",
+        "x": 121,
+        "y": 329,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            7,
+            303
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "rill",
+        "x": 237,
+        "y": 397,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            251,
+            412
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "abbey",
+        "x": 535,
+        "y": 83,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "sky",
+        "x": 726,
+        "y": 70,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "quay",
+        "x": 750,
+        "y": 222,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            781,
+            243
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "city",
+        "x": 563,
+        "y": 221,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            462,
+            280
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "lane",
+        "x": 248,
+        "y": 190,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "post",
+        "x": 264,
+        "y": 254,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "bridge",
+        "x": 300,
+        "y": 248,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "spindle",
+        "x": 402,
+        "y": 384,
+        "dry": true,
+        "rock": 0,
+        "region": 354,
+        "dock": {
+          "position": [
+            398,
+            480
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "saffra",
+        "x": 616,
+        "y": 369,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": {
+          "position": [
+            602,
+            451
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 382066
+        }
+      },
+      {
+        "id": "wheel",
+        "x": 723,
+        "y": 352,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "ribs",
+        "x": 328,
+        "y": 75,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      },
+      {
+        "id": "cliff",
+        "x": 459,
+        "y": 249,
+        "dry": true,
+        "rock": 0,
+        "region": 156,
+        "dock": null
+      }
+    ],
+    "walk": [
+      {
+        "area": 166532,
+        "members": [
+          "bay",
+          "works",
+          "wood",
+          "rill",
+          "abbey",
+          "sky",
+          "quay",
+          "city",
+          "lane",
+          "post",
+          "bridge",
+          "saffra",
+          "wheel",
+          "ribs",
+          "cliff"
+        ]
+      },
+      {
+        "area": 7385,
+        "members": [
+          "spindle"
+        ]
+      }
+    ],
+    "all": [
+      {
+        "area": 224167,
+        "members": [
+          "bay",
+          "works",
+          "wood",
+          "rill",
+          "abbey",
+          "sky",
+          "quay",
+          "city",
+          "lane",
+          "post",
+          "bridge",
+          "saffra",
+          "wheel",
+          "ribs",
+          "cliff"
+        ]
+      },
+      {
+        "area": 10876,
+        "members": [
+          "spindle"
+        ]
+      }
+    ],
+    "water": [
+      {
+        "area": 382066,
+        "members": [
+          "bay",
+          "wood",
+          "rill",
+          "quay",
+          "city",
+          "spindle",
+          "saffra"
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "y": 247,
+        "gaps": [
+          [
+            325,
+            326
+          ],
+          [
+            349,
+            354
+          ],
+          [
+            381,
+            382
+          ],
+          [
+            401,
+            402
+          ],
+          [
+            429,
+            430
+          ]
+        ]
+      },
+      {
+        "y": 248,
+        "gaps": []
+      },
+      {
+        "y": 249,
+        "gaps": []
+      },
+      {
+        "y": 250,
+        "gaps": []
+      }
+    ],
+    "roads": {
+      "wet": [],
+      "blocked": [],
+      "disjoint": [],
+      "corners": [],
+      "ends": [
+        [
+          558,
+          142
+        ],
+        [
+          274,
+          206
+        ],
+        [
+          278,
+          218
+        ],
+        [
+          710,
+          226
+        ],
+        [
+          366,
+          418
+        ]
+      ]
+    }
+  },
+  {
+    "broken": true,
+    "sites": [
+      {
+        "id": "bay",
+        "x": 85,
+        "y": 196,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": {
+          "position": [
+            85,
+            237
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "works",
+        "x": 161,
+        "y": 131,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": null
+      },
+      {
+        "id": "wood",
+        "x": 121,
+        "y": 329,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": {
+          "position": [
+            7,
+            303
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "rill",
+        "x": 237,
+        "y": 397,
+        "dry": true,
+        "rock": 0,
+        "region": 368,
+        "dock": {
+          "position": [
+            251,
+            412
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "abbey",
+        "x": 535,
+        "y": 83,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": null
+      },
+      {
+        "id": "sky",
+        "x": 726,
+        "y": 70,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": null
+      },
+      {
+        "id": "quay",
+        "x": 750,
+        "y": 222,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": {
+          "position": [
+            781,
+            243
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "city",
+        "x": 563,
+        "y": 221,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": {
+          "position": [
+            462,
+            280
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "lane",
+        "x": 248,
+        "y": 190,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": null
+      },
+      {
+        "id": "pilgrim",
+        "x": 401,
+        "y": 271,
+        "dry": true,
+        "rock": 0,
+        "region": 304,
+        "dock": {
+          "position": [
+            431,
+            289
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "post",
+        "x": 264,
+        "y": 254,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": null
+      },
+      {
+        "id": "bridge",
+        "x": 300,
+        "y": 248,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": null
+      },
+      {
+        "id": "saffra",
+        "x": 616,
+        "y": 369,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": {
+          "position": [
+            602,
+            451
+          ],
+          "water": true,
+          "ocean": true,
+          "area": 404100
+        }
+      },
+      {
+        "id": "wheel",
+        "x": 723,
+        "y": 352,
+        "dry": true,
+        "rock": 0,
+        "region": 159,
+        "dock": null
+      },
+      {
+        "id": "line",
+        "x": 388,
+        "y": 319,
+        "dry": true,
+        "rock": 0,
+        "region": 304,
+        "dock": null
+      },
+      {
+        "id": "ribs",
+        "x": 328,
+        "y": 75,
+        "dry": true,
+        "rock": 0,
+        "region": 154,
+        "dock": null
+      },
+      {
+        "id": "ferry",
+        "x": 367,
+        "y": 417,
+        "dry": true,
+        "rock": 0,
+        "region": 369,
+        "dock": null
+      },
+      {
+        "id": "archive",
+        "x": 399,
+        "y": 409,
+        "dry": true,
+        "rock": 0,
+        "region": 369,
+        "dock": null
+      }
+    ],
+    "walk": [
+      {
+        "area": 76031,
+        "members": [
+          "bay",
+          "works",
+          "wood",
+          "lane",
+          "post",
+          "bridge",
+          "ribs"
+        ]
+      },
+      {
+        "area": 78756,
+        "members": [
+          "abbey",
+          "sky",
+          "quay",
+          "city",
+          "saffra",
+          "wheel"
+        ]
+      },
+      {
+        "area": 4506,
+        "members": [
+          "pilgrim",
+          "line"
+        ]
+      },
+      {
+        "area": 3140,
+        "members": [
+          "rill"
+        ]
+      },
+      {
+        "area": 6669,
+        "members": [
+          "ferry",
+          "archive"
+        ]
+      }
+    ],
+    "all": [
+      {
+        "area": 97229,
+        "members": [
+          "bay",
+          "works",
+          "wood",
+          "lane",
+          "post",
+          "bridge",
+          "ribs"
+        ]
+      },
+      {
+        "area": 113632,
+        "members": [
+          "abbey",
+          "sky",
+          "quay",
+          "city",
+          "saffra",
+          "wheel"
+        ]
+      },
+      {
+        "area": 4707,
+        "members": [
+          "pilgrim",
+          "line"
+        ]
+      },
+      {
+        "area": 8503,
+        "members": [
+          "ferry",
+          "archive"
+        ]
+      },
+      {
+        "area": 3140,
+        "members": [
+          "rill"
+        ]
+      }
+    ],
+    "water": [
+      {
+        "area": 404100,
+        "members": [
+          "bay",
+          "wood",
+          "rill",
+          "quay",
+          "city",
+          "pilgrim",
+          "saffra"
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "y": 247,
+        "gaps": [
+          [
+            325,
+            326
+          ],
+          [
+            337,
+            476
+          ]
+        ]
+      },
+      {
+        "y": 248,
+        "gaps": [
+          [
+            339,
+            392
+          ],
+          [
+            395,
+            420
+          ],
+          [
+            423,
+            478
+          ]
+        ]
+      },
+      {
+        "y": 249,
+        "gaps": [
+          [
+            340,
+            391
+          ],
+          [
+            396,
+            419
+          ],
+          [
+            424,
+            479
+          ]
+        ]
+      },
+      {
+        "y": 250,
+        "gaps": [
+          [
+            339,
+            391
+          ],
+          [
+            396,
+            419
+          ],
+          [
+            424,
+            479
+          ]
+        ]
+      }
+    ],
+    "roads": {
+      "wet": [],
+      "blocked": [],
+      "disjoint": [],
+      "corners": [],
+      "ends": [
+        [
+          558,
+          142
+        ],
+        [
+          274,
+          206
+        ],
+        [
+          278,
+          218
+        ],
+        [
+          710,
+          226
+        ],
+        [
+          214,
+          366
+        ],
+        [
+          226,
+          382
+        ],
+        [
+          402,
+          386
+        ]
+      ]
+    }
+  }
+]

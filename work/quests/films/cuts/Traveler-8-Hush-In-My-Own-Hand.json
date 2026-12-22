@@ -1,0 +1,68 @@
+{
+  "id": "vow7",
+  "total": 288,
+  "fps": 24,
+  "title": "In My Own Hand",
+  "shots": [
+    [
+      "The last carbon",
+      70
+    ],
+    [
+      "My day off",
+      73
+    ],
+    [
+      "An invitation",
+      47
+    ],
+    [
+      "The wobble",
+      98
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow7"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.3431806266307831,
+    "rms": 0.04170262911239594
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "35": "254850a001eded696718ddce9f0486e43428eafb77c2f097ced99d1e520e9100",
+    "69": "57acd7c2929fe669f21c0f20a0c86d6be0e5c54d0bb449e6ec908dd281829e55",
+    "70": "6df29877ca1cd5cbc2b07e4c944c11ad933158df0bbca552cbddd573f6a66767",
+    "106": "3fa739715ed5a2212b1d0ff0428a0f896343edd5b3c0be65c859bc831d83a146",
+    "142": "005354b2fedf216b266395630a3d6176d4f38a0e66cc29e9a4c642b24c12ec8d",
+    "143": "302688867c130c9099536588af8f17739c648c42b3929ad852bc33afc7f4e31a",
+    "166": "87b144eb39253aeb1ced659e4af295fac20263c2bad50c1cefeaaf88933ca39d",
+    "189": "98690ed96219d2091d840099bc821100ba320fcbb2c40acb93509eadfd494b90",
+    "190": "3907dacf78daeab373db910821aca2e83b935255a4244bca3fc30f3b9afbb562",
+    "239": "b5fee541aba193eff306e0fda132a6152a165516a9fcfbd5c909548fd447c4e5",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "9c7baa6eb9aa7651636736915dac447c30267c361991e3c31b08299b22bd9247"
+}

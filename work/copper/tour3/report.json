@@ -1,0 +1,119 @@
+{
+  "sha256": "a3a3e30ee9edd14f4d22c63db2909bf8d6db6b0320af2615a1b242ce399db42d",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "rooms": [
+        "cwHall",
+        "cwLamp",
+        "cwAssay",
+        "cwPump",
+        "cwSort",
+        "cwSeam",
+        "cwSpan",
+        "cwWind",
+        "cwCast",
+        "cwFoundry",
+        "cwValve"
+      ],
+      "wins": [
+        {
+          "slot": "copperWild0",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 90,
+            "total": 120,
+            "level": 3,
+            "up": false,
+            "next": 145,
+            "base": 84,
+            "item": 3,
+            "name": "Veil silk"
+          }
+        },
+        {
+          "slot": "copperWild1",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 120,
+            "total": 150,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 4,
+            "name": "Shrine bell"
+          }
+        },
+        {
+          "slot": "stoker",
+          "commands": 8,
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 150,
+            "total": 185,
+            "level": 4,
+            "up": false,
+            "next": 215,
+            "base": 145,
+            "item": 28,
+            "name": "Emberglass"
+          }
+        }
+      ],
+      "reloads": 3,
+      "treasures": [
+        "purse",
+        "badge",
+        "spring"
+      ],
+      "growth": {
+        "xp": 294,
+        "steps": 2,
+        "bag": [
+          0,
+          1,
+          2,
+          6,
+          29,
+          3,
+          4,
+          30,
+          28,
+          7
+        ],
+        "gear": [
+          -1,
+          -1,
+          -1
+        ],
+        "skills": [
+          0,
+          0,
+          0
+        ],
+        "clears": {
+          "bridge": "bridge",
+          "copperWild0": "parasol",
+          "copperWild1": "coffin",
+          "stoker": "stoker",
+          "mine": "mine"
+        },
+        "coins": 210,
+        "copper": {
+          "purse": true,
+          "badge": 4,
+          "spring": 7
+        }
+      },
+      "stage": "bough"
+    }
+  ]
+}

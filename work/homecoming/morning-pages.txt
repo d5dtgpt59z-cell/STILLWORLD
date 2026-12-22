@@ -1,0 +1,65 @@
+ // The album reads the active save every time the kitchen window opens.
+ // Replaying the ending after another rescue can change the photographs.
+ function album(api,b,p){
+   const f=api.flag,roll=[],add=(art,title,line,after)=>roll.push({art,title,line,after});
+   const traveler=(i,art,title,line,after)=>{
+     const q=p.quests?.[i],keeps=q?.step===3&&window.PersonalStories?.[i]?.keeps[q.reply];
+     add(art,title,line,keeps||after)
+   };
+   add('window','The Morning Shift','A MagnusOFT game','Creative direction   ·   Ryan Morrison     /     Developed with Codex');
+   traveler(0,'dad','Venn',f('waited')?'On wet nights he sits on the step with the last apprentice.':'When his father calls from the shop, Venn calls back.',
+     'They make the last pair of boots together.');
+   traveler(1,'chart','Sable',f('chartPublic')?'The pilots bring her a map covered in corrections.':'Tom unfolds the family chart on the low quay.',
+     'Sable hands the pencil to the woman with the washing line.');
+   traveler(2,'apples','Pip',b.sat?'On Fridays Mrs. Fenn takes the bag and Pip takes a chair.':'On Fridays Pip and Mrs. Fenn walk the long way home.',
+     '“How are you?” she asks. This time he has an answer.');
+   traveler(3,'morrow','Morrow',f('childrenFirst')?'The girl who called her father over the bridge plants an orchard.':'The mothers plant a row of trees where they stood arm in arm.',
+     'Morrow leaves one page of the planting book for each new family.');
+   traveler(4,'orrik','Orrik',f('witnessWire')?'He plays the pump room recording at the Saltmead hearing.':'At the Saltmead hearing he puts his own certificate on the table.',
+     'He writes his brother’s name beside his own.');
+   traveler(5,'vesper','Vesper',b.reed?'Orrik brings the little reed to her first rehearsal.':'She keeps the door of the choir room open to the street.',
+     'The last note belongs to whoever is still listening.');
+   traveler(6,'noll','Noll',b.garden?'After the last parcel goes home, Noll plants another bed of peas.':'By spring the last coat on the rail has gone back to its owner.',
+     'Someone saves him a seat on the quay. No errands today.');
+   traveler(7,'hand','Hush',f('handRoute')?'After the last delivery Hush sits down to write to Pip.':'At the end of the shift Hush puts a clean sheet over the carbon.',
+     '“Dear Pip, I have Sunday free. Do you?”');
+   add('sea','The Saltmead crossing',f('warnPilots')?'The pilots keep their lights in a row along the quay.':'Fourteen hands from the lower works bring the winch ashore.',
+     f('warnPilots')?'The lower works sends up a fresh reel of cable.':'The pilots come down with lamps and a pot of tea.');
+   if(f('reliefRun'))add('wave','The ferry','The first run carries flour. The second carries passengers.','The ferryman takes down the list of emergency fares.');
+   const towns={bay:'Nettie',works:'Ash',wood:'Sedge',lane:'Ada',rill:'Tom',abbey:'Rue',pilgrim:'Gil',quay:'Kitty',sky:'Tern',city:'Elin'};
+   const reunited=Object.keys(towns).filter(id=>f('lanes_'+id+'_home')).map(id=>towns[id]);
+   if(f('familyPost')||reunited.length)add('soup','The missing board','“Please cross us off. We found one another.”',
+      reunited.length?reunited.join('   ·   '):'They stay to read the other names aloud.');
+   const lamps=Object.keys(towns).filter(id=>f('lanes_'+id+'_lit')).length;
+   if(lamps)add('wave','The lamplighters',lamps===1?'One mended lamp burns past dawn.':lamps+' mended lamps burn past dawn.',
+      reunited.length?'The families open their relief stalls before breakfast.':'A night worker leaves a fresh wick beside the glass.');
+   if(f('ledgerDeep'))add('pair','The nursery register',f('namesDeep')?'A child stands on tiptoe to trace the names on the wall.':'The families open the envelopes around their kitchen tables.',
+      f('namesDeep')?'The next morning the list hangs a little lower.':'A second generation learns the old handwriting.');
+   if(f('signal')||f('stone'))add('platform','Platform Seven',f('signal')?'The bell carries all the way to the sorting office.':'The names at Severance Field travel home by rail.',
+      f('witnessFirst')?'Bess reads her statement for the late shift.':'The driver plays the cylinder again for the late shift.');
+   if(f('beacon')||f('fireDeep')||f('watchWon'))add('flight','Last Watch',
+      f('beacon')?'The ship’s lantern shines on the pilots below.':'There is a light on the ground beneath the ship.',
+      f('fireDeep')?'The night shift piles fresh wood on the signal fire.':'A moth warms its wings against the glass.');
+   const found=['field','rail','city','vault','pit','well','nest','grotto','ruins','camp'].filter(id=>f('record_'+id));
+   if(found.length||f('witnessWire'))add('hat','The ship’s mailroom',
+     f('witnessWire')?'Someone in the back row recognizes the conductor’s voice.':'Pip brings the records up from below in his postbag.',
+     found.length===1?'One record has come back into the light.':found.length+' records have come back into the light.');
+   if(f('sharedPot')||f('nightWatch'))add('soup','One more place',
+     f('meal13')?'Morrow moves a chair back to the spot on Sable’s map.':f('meal46')?'Noll passes the salt. Orrik starts to tell him about his brother.':'The crew keeps its supper hour, even in port.',
+     f('meal57')?'Hush folds a paper boat for each place.':'By the time Pip comes in, the dishes are dry.');
+   const forms={nib:'Sky courier',purl:'Hearth guardian',loft:'Moon owl',sprig:'Bloom hare',cinder:'Sunfire drake',dew:'Crystal tortoise'};
+   const pets=Object.entries(p.pets||{}).map(([id,a])=>id[0].toUpperCase()+id.slice(1)+(a.evolved&&forms[id]?' / '+forms[id]:''));
+   if(f('tidePet'))pets.push('Brine');if(f('emberPet'))pets.push('Kindle');
+   for(let i=0;i<pets.length;i+=4)add('boots','Under the table',pets.slice(i,i+2).join('   ·   '),
+     pets.slice(i+2,i+4).join('   ·   ')||'Dad puts another bowl by the stove.');
+   add('mother','The music of STILLWORLD','The Space Between Two Whistles   ·   Original score','Original film score   ·   The Empty Minute');
+   add('platform','Orchestral recordings','RPG Orchestral Essentials   ·   Jonathan Shaw','jshaw.co.uk   ·   CC BY 3.0');
+   add('flight','Sound and effects','Effects by Kenney and Peludo','The Last Train   ·   A prelude for the conductor');
+   add('window','The End','Larkwell, seven minutes fast.','STILLWORLD   /   THE ROAD HOME');
+   return roll
+ }
+ const albums=new WeakMap();
+ function pages(api,b,p){
+   if(!albums.has(b))albums.set(b,album(api,b,p));
+   return albums.get(b)
+ }

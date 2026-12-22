@@ -1,0 +1,65 @@
+{
+  "sha256": "dce1840d154df8d852acb1a0f705fc285cda4a98ce35a616b01d7bc61d112444",
+  "results": {
+    "release/direct": {
+      "chapters": 16,
+      "ending": true,
+      "quests": 8,
+      "party": 8,
+      "battles": 39,
+      "reloads": 1
+    },
+    "release/alternate": {
+      "chapters": 16,
+      "ending": true,
+      "quests": 8,
+      "party": 8,
+      "battles": 47,
+      "reloads": 1,
+      "charts": 106
+    },
+    "release/personal": {
+      "quests": 8,
+      "ending": true,
+      "reloads": 5
+    },
+    "release/other": {
+      "quests": 8,
+      "ending": true,
+      "reloads": 5
+    },
+    "release/depths": {
+      "route": 32
+    },
+    "walking": {
+      "traversals": 600,
+      "resumed": 4
+    },
+    "travel": {
+      "route": 20
+    },
+    "gatesLive": {
+      "gates": 2
+    },
+    "cast": {},
+    "breakfast": {
+      "reloads": 5
+    },
+    "pages": {},
+    "towns": {
+      "visits": 127,
+      "doors": 508,
+      "gates": 4
+    },
+    "live": {
+      "visits": 72,
+      "doors": 18,
+      "gates": 6,
+      "paid": 10
+    },
+    "visits": {
+      "visits": 10,
+      "doors": 40
+    }
+  }
+}

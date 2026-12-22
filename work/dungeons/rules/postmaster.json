@@ -1,0 +1,29 @@
+{
+  "keyboard": 13,
+  "summons": 24,
+  "example": {
+    "parasol": {
+      "commands": 4,
+      "hp": [
+        161
+      ],
+      "relays": 0
+    },
+    "ray": {
+      "commands": 7,
+      "hp": [
+        88,
+        166
+      ],
+      "relays": 0
+    },
+    "postmaster": {
+      "commands": 13,
+      "hp": [
+        49,
+        286
+      ],
+      "relays": 3
+    }
+  }
+}

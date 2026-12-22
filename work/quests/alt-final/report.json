@@ -1,0 +1,223 @@
+{
+  "sha256": "0d5462367e6ea04d63d76968f394086cbdc79425db2c5cf0ceaf126216ead6bf",
+  "tests": [
+    {
+      "browser": "webkit",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "ending": true,
+      "reloads": 5,
+      "quests": [
+        {
+          "id": "vow0",
+          "hero": "Venn",
+          "weapon": "Millwright\u2019s Fist",
+          "ability": "Anvil",
+          "commands": 17,
+          "hp": [
+            312,
+            113,
+            201
+          ]
+        },
+        {
+          "id": "vow1",
+          "hero": "Sable",
+          "weapon": "True North",
+          "ability": "Landfall",
+          "commands": 17,
+          "hp": [
+            222,
+            350,
+            199
+          ]
+        },
+        {
+          "id": "vow2",
+          "hero": "Pip",
+          "weapon": "Penny Black",
+          "ability": "Postpaid",
+          "commands": 16,
+          "hp": [
+            204,
+            350,
+            227
+          ]
+        },
+        {
+          "id": "vow3",
+          "hero": "Morrow",
+          "weapon": "Heartwood",
+          "ability": "Kindle",
+          "commands": 15,
+          "hp": [
+            248,
+            283,
+            256
+          ]
+        },
+        {
+          "id": "vow4",
+          "hero": "Orrik",
+          "weapon": "Twin Ratchet",
+          "ability": "Twin Pawl",
+          "commands": 14,
+          "hp": [
+            299,
+            350,
+            141
+          ]
+        },
+        {
+          "id": "vow5",
+          "hero": "Vesper",
+          "weapon": "Hushstring",
+          "ability": "Cadence",
+          "commands": 16,
+          "hp": [
+            101,
+            350,
+            218
+          ]
+        },
+        {
+          "id": "vow6",
+          "hero": "Noll",
+          "weapon": "Anchor Button",
+          "ability": "All Hands",
+          "commands": 17,
+          "hp": [
+            227,
+            350,
+            167
+          ]
+        },
+        {
+          "id": "vow7",
+          "hero": "Hush",
+          "weapon": "Freehand",
+          "ability": "Ink Echo",
+          "commands": 15,
+          "hp": [
+            112,
+            350,
+            73
+          ]
+        }
+      ],
+      "echoes": 8,
+      "answer": 1,
+      "slot": 16
+    },
+    {
+      "browser": "firefox",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "ending": true,
+      "reloads": 5,
+      "quests": [
+        {
+          "id": "vow0",
+          "hero": "Venn",
+          "weapon": "Millwright\u2019s Fist",
+          "ability": "Anvil",
+          "commands": 17,
+          "hp": [
+            312,
+            113,
+            201
+          ]
+        },
+        {
+          "id": "vow1",
+          "hero": "Sable",
+          "weapon": "True North",
+          "ability": "Landfall",
+          "commands": 17,
+          "hp": [
+            222,
+            350,
+            199
+          ]
+        },
+        {
+          "id": "vow2",
+          "hero": "Pip",
+          "weapon": "Penny Black",
+          "ability": "Postpaid",
+          "commands": 16,
+          "hp": [
+            204,
+            350,
+            227
+          ]
+        },
+        {
+          "id": "vow3",
+          "hero": "Morrow",
+          "weapon": "Heartwood",
+          "ability": "Kindle",
+          "commands": 15,
+          "hp": [
+            248,
+            283,
+            256
+          ]
+        },
+        {
+          "id": "vow4",
+          "hero": "Orrik",
+          "weapon": "Twin Ratchet",
+          "ability": "Twin Pawl",
+          "commands": 14,
+          "hp": [
+            299,
+            350,
+            141
+          ]
+        },
+        {
+          "id": "vow5",
+          "hero": "Vesper",
+          "weapon": "Hushstring",
+          "ability": "Cadence",
+          "commands": 16,
+          "hp": [
+            101,
+            350,
+            218
+          ]
+        },
+        {
+          "id": "vow6",
+          "hero": "Noll",
+          "weapon": "Anchor Button",
+          "ability": "All Hands",
+          "commands": 17,
+          "hp": [
+            227,
+            350,
+            167
+          ]
+        },
+        {
+          "id": "vow7",
+          "hero": "Hush",
+          "weapon": "Freehand",
+          "ability": "Ink Echo",
+          "commands": 15,
+          "hp": [
+            112,
+            350,
+            73
+          ]
+        }
+      ],
+      "echoes": 8,
+      "answer": 1,
+      "slot": 16
+    }
+  ]
+}

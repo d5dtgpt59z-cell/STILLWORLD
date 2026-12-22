@@ -1,0 +1,608 @@
+{
+  "orrik": {
+    "count": 8,
+    "unique": 8,
+    "rows": [
+      {
+        "distinct": 4,
+        "bounds": [
+          25,
+          31,
+          135,
+          133
+        ]
+      },
+      {
+        "distinct": 4,
+        "bounds": [
+          26,
+          27,
+          133,
+          133
+        ]
+      }
+    ]
+  },
+  "orrikP": {
+    "count": 6,
+    "unique": 6,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          3,
+          19,
+          316,
+          319
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          4,
+          13,
+          316,
+          319
+        ]
+      }
+    ]
+  },
+  "orrikField": {
+    "count": 12,
+    "unique": 12,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          21,
+          21,
+          74,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          21,
+          21,
+          72,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          21,
+          21,
+          74,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          24,
+          21,
+          75,
+          89
+        ]
+      }
+    ]
+  },
+  "orrikMotion": {
+    "count": 143,
+    "unique": 118,
+    "rows": [
+      {
+        "distinct": 12,
+        "bounds": [
+          46,
+          57,
+          144,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          47,
+          56,
+          144,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          49,
+          56,
+          144,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          56,
+          65,
+          136,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          27,
+          57,
+          144,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          36,
+          56,
+          149,
+          157
+        ]
+      },
+      {
+        "distinct": 9,
+        "bounds": [
+          3,
+          56,
+          149,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          48,
+          55,
+          149,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          45,
+          52,
+          153,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          40,
+          56,
+          151,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          41,
+          49,
+          150,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          48,
+          50,
+          146,
+          157
+        ]
+      }
+    ]
+  },
+  "orrik0": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          12,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "orrik1": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          15,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "orrik2": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          7,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "orrik3": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          13,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "vesper": {
+    "count": 8,
+    "unique": 8,
+    "rows": [
+      {
+        "distinct": 4,
+        "bounds": [
+          20,
+          18,
+          140,
+          133
+        ]
+      },
+      {
+        "distinct": 4,
+        "bounds": [
+          29,
+          15,
+          151,
+          133
+        ]
+      }
+    ]
+  },
+  "vesperP": {
+    "count": 6,
+    "unique": 6,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          3,
+          8,
+          316,
+          319
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          3,
+          10,
+          316,
+          319
+        ]
+      }
+    ]
+  },
+  "vesperField": {
+    "count": 12,
+    "unique": 12,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          23,
+          12,
+          73,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          22,
+          12,
+          74,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          24,
+          12,
+          72,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          22,
+          12,
+          74,
+          89
+        ]
+      }
+    ]
+  },
+  "vesperMotion": {
+    "count": 143,
+    "unique": 115,
+    "rows": [
+      {
+        "distinct": 12,
+        "bounds": [
+          69,
+          41,
+          136,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          69,
+          39,
+          136,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          51,
+          43,
+          146,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          54,
+          57,
+          138,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          17,
+          40,
+          167,
+          157
+        ]
+      },
+      {
+        "distinct": 10,
+        "bounds": [
+          49,
+          41,
+          167,
+          157
+        ]
+      },
+      {
+        "distinct": 9,
+        "bounds": [
+          6,
+          42,
+          167,
+          158
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          49,
+          30,
+          144,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          43,
+          41,
+          155,
+          160
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          35,
+          43,
+          156,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          37,
+          37,
+          149,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          43,
+          38,
+          148,
+          157
+        ]
+      }
+    ]
+  },
+  "vesper0": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          3,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "vesper1": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          13,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "vesper2": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          3,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "vesper3": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          1,
+          15,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "lacewing": {
+    "count": 4,
+    "unique": 4,
+    "rows": [
+      {
+        "distinct": 2,
+        "bounds": [
+          39,
+          15,
+          281,
+          304
+        ]
+      },
+      {
+        "distinct": 2,
+        "bounds": [
+          21,
+          51,
+          298,
+          269
+        ]
+      }
+    ]
+  },
+  "lacewingField": {
+    "count": 3,
+    "unique": 3,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          18,
+          8,
+          109,
+          119
+        ]
+      }
+    ]
+  },
+  "landing": {
+    "count": 64,
+    "unique": 51,
+    "rows": [
+      {
+        "distinct": 23,
+        "bounds": [
+          13,
+          28,
+          51,
+          89
+        ]
+      },
+      {
+        "distinct": 28,
+        "bounds": [
+          12,
+          9,
+          53,
+          89
+        ]
+      }
+    ]
+  },
+  "linnet": {
+    "count": 32,
+    "unique": 32,
+    "rows": [
+      {
+        "distinct": 32,
+        "bounds": [
+          9,
+          7,
+          61,
+          89
+        ]
+      }
+    ]
+  }
+}

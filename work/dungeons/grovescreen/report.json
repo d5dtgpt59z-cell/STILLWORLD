@@ -1,0 +1,18 @@
+{
+  "sha256": "de8d063147423288d07d201dda092091e147ac042ea345cdae506dc27ce666b5",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+      ],
+      "passed": false,
+      "chapters": [
+        2
+      ],
+      "separate": true,
+      "reloads": 2,
+      "wins": 1
+    }
+  ]
+}

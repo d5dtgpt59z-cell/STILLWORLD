@@ -1,0 +1,90 @@
+{
+  "sha256": "9e49ea5220a9a7dc9147f5a037f7f624ac1cbaed6de30dcec3c3cfe095405e96",
+  "route": {
+    "east-pier": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "bunks": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "chart": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "gear": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "mail": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "mount-resumed": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "exit": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    }
+  },
+  "errors": []
+}

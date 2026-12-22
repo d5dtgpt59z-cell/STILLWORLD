@@ -1,0 +1,80 @@
+{
+  "id": "postLine",
+  "total": 264,
+  "fps": 24,
+  "title": "The Second Line",
+  "shots": [
+    [
+      "The wet sheet",
+      83
+    ],
+    [
+      "At the rail",
+      95
+    ],
+    [
+      "No change",
+      86
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "tide",
+      "trim": 0,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          228,
+          0.83
+        ],
+        [
+          264,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 528000,
+    "peak": 0.37345945835113525,
+    "rms": 0.04444043654617502
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "41": "6dde9eeb0c7659c38568bc56e46dd73a75678bc802414e6cfeca077b0e356768",
+    "82": "62cdf85e07b2f8557e2595cda3a3b3f269ecd36fddd9b19f268fc8cec8c3b1be",
+    "83": "33a4b69cadfc189f962b16b1d302df66da46d0af572185511adfaa0034cc07ac",
+    "130": "8df0cac6f96f3f73fa31df91994951a44ac867f9f9de1ebc101a6c8389d32c7f",
+    "177": "3e173fba6b1311c9c3b30ffe1e3bfe4d6a055ee525de1178206d964fdb0d23e8",
+    "178": "24156cdce1d0f92777d3ae0f4e2ff5cd37eac2b7041a0a01ae5572cc63139d63",
+    "221": "66259114ad59349ba79dca2a061d38dbce0552b6c26160deaeb9a3f5bb8c73c6",
+    "263": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "11.000000",
+      "nb_frames": "264"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "11.000000",
+      "nb_frames": "517"
+    }
+  ],
+  "sha256": "abcbf144f7caccdd8088cc661e7effc12273a5ada40c35ab590a0f339595c56e"
+}

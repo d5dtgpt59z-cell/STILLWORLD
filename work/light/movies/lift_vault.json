@@ -1,0 +1,138 @@
+{
+  "id": "lift_vault",
+  "total": 493,
+  "fps": 24,
+  "title": "The Eighth Key",
+  "shots": [
+    [
+      "Establish · The Eighth Key",
+      54
+    ],
+    [
+      "Pip · 0",
+      73
+    ],
+    [
+      "What remains",
+      114
+    ],
+    [
+      "Listen",
+      29
+    ],
+    [
+      "Pip · 2",
+      63
+    ],
+    [
+      "Venn · 3",
+      90
+    ],
+    [
+      "Unlock",
+      70
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      125,
+      "Pip",
+      "That little glove fits the eighth hole."
+    ],
+    [
+      130,
+      239,
+      "Venn",
+      "The conductor’s glove. The eighth\nswitch let one house stay behind."
+    ],
+    [
+      273,
+      331,
+      "Pip",
+      "The wire’s been cut."
+    ],
+    [
+      336,
+      421,
+      "Venn",
+      "Take the key. We’ll carry\nthe answers up ourselves."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "promo",
+      "trim": 443,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          454,
+          0.72
+        ],
+        [
+          493,
+          0
+        ]
+      ]
+    },
+    {
+      "src": "signalChime",
+      "at": 451,
+      "volume": 0.48
+    }
+  ],
+  "mix": {
+    "samples": 986000,
+    "peak": 0.4259309768676758,
+    "rms": 0.05671875989265
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "04e3eab7d798f661eabe27505023867197ffab8e3622aa6ca96d36fd820bf6f0",
+    "53": "f7999a6e60f22389bffd7eae517b47bc6d648415f6311f402d47bcc2706ed263",
+    "54": "266abc270385ddfe09c24ed430c72d150bb5cdc6f7ea5a97957784b37d845f4f",
+    "90": "9d791b99d4cd5894ce6d61824d46d7f781478633892fc6b50325557ab937a6cf",
+    "126": "cba6f9166829513b801958cae1530d0d2dfec901a903be1c3477dffc5981ddfb",
+    "127": "60016a35665d991a19983d09ef1d51c34af024b639dae62e2a2db6489ddf62c5",
+    "184": "2d041eba2d55d59d5c0d23844e2cf407657d0ada5714c5d0b486630ad87ebd88",
+    "240": "38c567e60c417319fb368ac960e6f26368e6ee9d1f38c37bd81b012911461772",
+    "241": "c82dd649410b7e56163937eca931123d3a074cd9a11c6a5758d69bb9d732a812",
+    "255": "fa0c7c9f875f429cee27a82e291a645037b55504d3540fb36260d66a59c96cd3",
+    "269": "c386eb38a274acbb9adf1a8b4a0eb8eea956caf495360f0b8f4f8bd56a2f6434",
+    "270": "c26c9d630a5ad2518eaf82668f90735f069aa29d8df8c400e7f09e0cfdbef1c8",
+    "301": "b414567f6ec71f1fedbeeb83976a2af1c329582e76bbd075f81b70cbe8d77338",
+    "332": "39f12c99c7febfd0111263041258299a28d9293bed6a4ed222c2ff536dfb79d6",
+    "333": "450f13f9571ad3b9518e639cfeab7d764f1a57706f67268a75e65493dc713561",
+    "378": "eb1ce5909e25c91217c36553b50e76449e02fdf3b0e359d98b351a8c82f34fe7",
+    "422": "3c80da5539f0445088560484c9fa13018a2339fd468c5bcd04ffdd905c7e5f40",
+    "423": "43b369eb4c07a3fded8d28ec9560034c8f27c1649e7e8401006a200334c126d6",
+    "458": "56cb941abddd3ec86cc2e9d9892dfe19f7f730c46b5f2cf42a47f442ea87fac1",
+    "492": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "20.541667",
+      "nb_frames": "493"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "20.541000",
+      "nb_frames": "964"
+    }
+  ],
+  "sha256": "1f727d1468d01332cca6cda882759f14a8a3a5fe16c0cfb747cc7f09cd538400"
+}

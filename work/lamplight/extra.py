@@ -1,0 +1,52 @@
+from pathlib import Path
+s=Path('../../outputs/STILLWORLD-First-Light/tests/depths.py').read_text()
+s="import sys;sys.path.insert(0,'tests')\n"+s
+s=s.replace("self.press('v','z','i')","""self.press('v','z','r')
+        self.shot('upgrade')
+        assert self.mode=='choice',self.mode
+        self.press('s','e')
+        self.dialogue()
+        self.resume('mount')
+        self.press('r')
+        self.shot('second')
+        self.press('e','i')""")
+s=s.replace("        self.press('x','z','u')","""            if name=='galley':
+                self.hold('d',19)
+                self.hold('w',8)
+                self.shot('hatch')
+                self.tap()
+                room('loft')
+                self.hold('d',16)
+                self.press('e','e','e')
+                assert self.s['flags']['chuteKey']
+                self.hold('d',22)
+                self.shot('drum')
+                self.press(*['e']*6)
+                assert self.s['flags']['lostMail']
+                self.resume('mount')
+                room('loft')
+                self.hold('a',45)
+                self.tap()
+                room('galley')
+        self.press('x','z','u')""")
+s=s.replace("        right('vault')","""        self.hold('d',19)
+        self.hold('w',8)
+        self.tap()
+        room('relay')
+        self.hold('d',38)
+        self.press(*['e']*7)
+        assert self.s['flags']['echoRoute']
+        self.shot('return')
+        self.hold('a',45)
+        self.tap()
+        room('city')
+        right('vault')""")
+s=s.replace("        self.tap('x')\n        self.expect('mount')","""        self.press('e','e','e','e')
+        assert self.mode=='choice',self.mode
+        self.shot('camp-choice')
+        self.press('e','e','e')
+        assert self.s['flags']['leaveLamp']
+        self.shot('saved-lamp')
+        self.tap('x')
+        self.expect('mount')""")
+Path('discover.py').write_text(s)

@@ -1,0 +1,464 @@
+{
+  "count": 581,
+  "rows": [
+    [
+      "bridge",
+      "Counter",
+      0,
+      66,
+      1340
+    ],
+    [
+      "bridge",
+      "Survey",
+      66,
+      150,
+      1317
+    ],
+    [
+      "bridge",
+      "Redirect",
+      150,
+      224,
+      1317
+    ],
+    [
+      "bridge",
+      "fist",
+      224,
+      356,
+      1074
+    ],
+    [
+      "mine",
+      "Rush",
+      356,
+      433,
+      490
+    ],
+    [
+      "mine",
+      "North Star",
+      433,
+      505,
+      389
+    ],
+    [
+      "mine",
+      "Express",
+      505,
+      581,
+      389
+    ]
+  ],
+  "sounds": [
+    [
+      0,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      0.16666666666666666,
+      "begin",
+      {
+        "actor": 0,
+        "key": "counter",
+        "title": "Counter",
+        "age": 0,
+        "duration": 0.78,
+        "impact": 0.3744,
+        "target": 0,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      0.5333333333333333,
+      "impact",
+      {
+        "actor": 0,
+        "key": "counter",
+        "title": "Counter",
+        "age": 0.37500000000000033,
+        "duration": 0.78,
+        "impact": 0.3744,
+        "target": 0,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      0.5333333333333333,
+      "status",
+      {
+        "target": 0,
+        "label": "Counter"
+      },
+      "bridge"
+    ],
+    [
+      1.2666666666666666,
+      "begin",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "impact",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0.508333333333334,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 23,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "status",
+      {
+        "foe": 0,
+        "target": -1,
+        "label": "Exposed \u00d73"
+      },
+      "bridge"
+    ],
+    [
+      2.6666666666666665,
+      "begin",
+      {
+        "actor": 2,
+        "key": "redirect",
+        "title": "Redirect",
+        "age": 0,
+        "duration": 0.91,
+        "impact": 0.4368,
+        "target": 2,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      3.1,
+      "impact",
+      {
+        "actor": 2,
+        "key": "redirect",
+        "title": "Redirect",
+        "age": 0.4416666666666672,
+        "duration": 0.91,
+        "impact": 0.4368,
+        "target": 2,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      3.1,
+      "status",
+      {
+        "target": 2,
+        "label": "Redirect"
+      },
+      "bridge"
+    ],
+    [
+      3.7333333333333334,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      4.316666666666666,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      4.316666666666666,
+      "block",
+      {
+        "target": 0,
+        "foe": 0,
+        "kind": "relay"
+      },
+      "bridge"
+    ],
+    [
+      4.9,
+      "response",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Relay counter",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 1.1166666666666651,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true,
+        "returnType": "relay",
+        "returned": true
+      },
+      "bridge"
+    ],
+    [
+      4.9,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 243,
+        "marked": true,
+        "source": 0,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      5.933333333333334,
+      "reset",
+      {},
+      "mine"
+    ],
+    [
+      6.1,
+      "begin",
+      {
+        "actor": 0,
+        "key": "attack",
+        "title": "Rush",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 0,
+        "foe": 1,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      6.516666666666667,
+      "impact",
+      {
+        "actor": 0,
+        "key": "attack",
+        "title": "Rush",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 0,
+        "foe": 1,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      6.516666666666667,
+      "damage",
+      {
+        "target": -1,
+        "foe": 1,
+        "damage": 58,
+        "marked": false,
+        "source": 0,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      7.383333333333334,
+      "begin",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      7.8,
+      "impact",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      7.8,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 43,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      8.583333333333334,
+      "begin",
+      {
+        "actor": 2,
+        "key": "attack",
+        "title": "Express",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 2,
+        "foe": 1,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      9,
+      "impact",
+      {
+        "actor": 2,
+        "key": "attack",
+        "title": "Express",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 2,
+        "foe": 1,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      9,
+      "damage",
+      {
+        "target": -1,
+        "foe": 1,
+        "damage": 36,
+        "marked": false,
+        "source": 2,
+        "down": false
+      },
+      "mine"
+    ]
+  ]
+}

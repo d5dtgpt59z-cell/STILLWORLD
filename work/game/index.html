@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080811">
+<title>STILLWORLD · The Road Home — Magnusoft</title>
+<style>
+:root{color-scheme:dark;background:#070710}*{box-sizing:border-box}
+body{margin:0;width:100%;height:100vh;overflow:hidden;display:grid;place-items:center;overscroll-behavior:none}
+.stage{position:relative;overflow:hidden;isolation:isolate;user-select:none;-webkit-user-select:none}
+#view{display:block;width:100%;height:100%;image-rendering:pixelated;outline:none;cursor:pointer}
+#view:focus-visible{outline:2px solid #efc478;outline-offset:-2px}
+nav{position:absolute;top:10px;right:12px;display:flex;gap:2px;opacity:0;transition:opacity .24s}
+nav:hover,nav:focus-within,.tools nav{opacity:1}
+button{border:0;appearance:none;color:#f8e3b2;background:#0c0c23c7;display:grid;place-items:center;width:40px;height:38px;padding:9px;cursor:pointer}
+button:first-child{border-radius:5px 0 0 5px}button:last-child{border-radius:0 5px 5px 0}
+button:focus-visible,button:hover{outline:1px solid #e9b66b;outline-offset:-1px;background:#24223b}
+svg{width:100%;height:100%;fill:currentColor;shape-rendering:crispEdges}
+button[hidden],.off,.muted .on{display:none}.muted .off{display:block}
+
+@media(prefers-reduced-motion:reduce){nav{transition:none}}
+.a11y{position:absolute;left:0;top:0;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#issue{position:absolute;inset:0;display:grid;place-items:center;color:#f6deb2;font:18px Georgia,serif;text-align:center;padding:24px;pointer-events:none}
+</style>
+</head>
+<body>
+<main class="stage" aria-label="Stillworld. The Road Home.">
+<canvas id="view" tabindex="0" width="768" height="432" aria-label="The Road Home. Click or press Enter to advance." aria-describedby="instructions"></canvas>
+<div id="issue" role="status">The Road Home</div>
+<nav aria-label="Scene controls">
+<button id="keys" title="Controls (?)" aria-label="Show controls"><svg viewBox="0 0 18 16" aria-hidden="true"><path d="M6 1H12V3H6ZM4 3H6V6H4ZM12 3H14V7H12ZM10 7H12V9H10ZM8 9H10V11H8ZM8 13H10V15H8Z"/></svg></button>
+<button id="sound" title="Enable sound (M)" aria-label="Enable sound" class="muted"><svg viewBox="0 0 18 16" aria-hidden="true"><path d="M1 6H4V4H6V2H8V14H6V12H4V10H1Z"/><path class="on" d="M10 5H12V11H10ZM13 2H15V4H13ZM15 4H17V12H15ZM13 12H15V14H13Z"/><path class="off" d="M10 5H12V7H10ZM14 5H16V7H14ZM12 7H14V9H12ZM10 9H12V11H10ZM14 9H16V11H14Z"/></svg></button>
+<button id="expand" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1H6V3H3V6H1ZM10 1H15V6H13V3H10ZM1 10H3V13H6V15H1ZM13 10H15V15H10V13H13Z"/></svg></button>
+</nav>
+<div id="instructions" class="a11y">Enter or Space advances dialogue. On the map, use arrow keys to move between landmarks and Enter to examine. Backspace steps back. M toggles sound. H hides or reveals the dialogue. R restarts the scene.</div>
+<div id="live" class="a11y" role="status" aria-live="polite" aria-atomic="true"></div>
+<noscript>Enable JavaScript to play Stillworld.</noscript>
+</main>
+<script src="assets.js"></script>
+<script src="type.js"></script>
+<script src="sound.js"></script>
+<script src="story.js"></script>
+<script src="cape.js"></script>
+<script src="art.js"></script>
+<script src="interface.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

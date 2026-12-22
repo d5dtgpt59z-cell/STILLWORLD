@@ -1,0 +1,56 @@
+ // The heart and the voice beneath it share one atlas. Loading it here lets
+ // both the field guide and the offline battle use the same rig.
+ const hearts=typeof Image==='function'?new Image():null;
+ if(hearts)hearts.src='data:image/webp;base64,ATLAS';
+ function heart(g,{stage,t,phase,move,q,hurt,fall}){
+   const engine=stage===2,flash=move?hold(q,-.45,-.06,.05,.36):0;
+   const ache=hurt>=0?hold(hurt,0,.025,.08,.22):0;
+   const enter=phase<0?1:ramp(phase,.07,.62);
+   const pulse=.5+.5*sin(t*(engine?4:2.3)),beat=pulse**5;
+   const lift=R(4*sin(t*1.85)+ache*5-flash*6),turn=flash*.055-ache*.08;
+   const cx=160,cy=180+lift;
+   const bell=engine?[27,-9]:[35,29],eye=engine?[1,36]:[9,-53];
+   const pin=([x,y])=>[cx+x*cos(turn)-y*sin(turn),cy+x*sin(turn)+y*cos(turn)];
+   const col=engine?'#ff5e24':'#57fff2';
+   g.save();
+   g.translate(cx,cy);g.rotate(turn);
+   g.globalAlpha=enter;
+   // The brass casing drops apart in two halves, the voice rises out of it.
+   const offset=R((1-enter)*106);
+   if(engine){
+     for(const k of [0,1])g.drawImage(hearts,k*156,0,156,312,-130+k*130+(2*k-1)*offset,-130,130,260)
+   }else g.drawImage(hearts,312,0,312,312,-133,-133+offset,266,266);
+   if(fall<0&&enter>.4){
+     g.globalCompositeOperation='lighter';
+     if(engine){
+       g.save();g.translate(...bell);
+       // Independent escapement and a minute hand which sweeps on each cast.
+       for(const [rate,len] of [[.42,62],[-.15,40]]){
+         g.save();g.rotate(t*rate+flash*2);
+         g.fillStyle='#ffe279';g.globalAlpha=.72;g.fillRect(-1,-len,2,len);
+         g.fillRect(-2,-len,4,6);g.restore()
+       }
+       g.rotate(-t*.31);g.fillStyle='#ffb34a';g.globalAlpha=.59;
+       for(let i=0;i<36;i++){g.rotate(PI/18);g.fillRect(-1,66,2,i%3===0?7:3)}
+       g.restore();
+       glowLocal(0,0,57,'#ff471a',.12+.39*beat)
+     }else{
+       for(let i=0;i<23;i++){
+         const u=(i*.618+t*.27)%1,x=bell[0]+sin(i*2.4+u*2)*u*105,y=bell[1]-u*126;
+         g.globalAlpha=.84*sin(u*PI);g.fillStyle=i%3?col:'#fff5cc';
+         g.fillRect(R(x),R(y),2,i%3?2:5)
+       }
+       const u=(t*.68)%1;
+       glowLocal(12+7*u,-46+53*u,5,col,.88*sin(PI*u))
+     }
+     glowLocal(...bell,38+14*pulse+27*flash,col,.21+.22*pulse+.46*flash);
+     glowLocal(...bell,11,'#fff6c9',.37+beat*.5)
+   }
+   g.restore();
+   return {eye:pin(eye),bell:pin(bell)}
+   function glowLocal(x,y,r,color,opacity){
+     const lens=g.createRadialGradient(x,y,0,x,y,r);
+     lens.addColorStop(0,color);lens.addColorStop(1,color+'00');
+     g.globalAlpha=opacity*enter;g.fillStyle=lens;g.fillRect(x-r,y-r,r*2,r*2)
+   }
+ }

@@ -1,0 +1,68 @@
+{
+  "id": "vow2",
+  "total": 288,
+  "fps": 24,
+  "title": "One Stamp Short",
+  "shots": [
+    [
+      "The bottom pigeonhole",
+      58
+    ],
+    [
+      "One stamp short",
+      59
+    ],
+    [
+      "Exact change",
+      48
+    ],
+    [
+      "Payment in copper",
+      123
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow2"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.405181884765625,
+    "rms": 0.0441768709298885
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "29": "7a3582bd5a0d9e662ee0d7c4027d5916534cb4913ba81e04fcaa63cd5f0885d7",
+    "57": "8ff4f4934814c8641758217a2319fe297cd3e54e9e592e8fd793b589ce856072",
+    "58": "6f228e062d282763ad72ef79a543829de57d2d4ebaa690f4cd5166a7161656fd",
+    "87": "212a4979c1248432f1049922c8a66d24ba20b554b7a992ef21a91811616679ae",
+    "116": "f177f5c1d501b103298cf2109c4f9de065507ffd263fc455c5cea9bda614496a",
+    "117": "2bb1e38e32ef098aa46d5ce4b95c0f92324b031c764871974a4c90d492c10ba8",
+    "141": "121d0a7ae5790e37b4ba2b63f2776205e05c088ea55f99dc5107e5d71a77f986",
+    "164": "5a31a0967b2d52575d53eb452a30cb7170cd1fd14f8b519aef7c6cba90ef5cc6",
+    "165": "f80088f9af29cf49d24882f274c863959971fe8862d38cb84ef6c233d138e6ed",
+    "226": "5b7fcdc87229e160cdb2804cea35004bbc2499aeb8cf89c13ec3bf77d7deff66",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "2f7d726bac7ab7063dbace372908f580080422adbd7466b53ded9149456bb65b"
+}

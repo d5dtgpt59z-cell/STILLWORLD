@@ -1,0 +1,250 @@
+[
+  {
+    "id": "vow0",
+    "place": "West Mill",
+    "art": "works",
+    "spawn": [
+      830,
+      762
+    ],
+    "trail": [
+      612,
+      503
+    ],
+    "tool": [
+      1162,
+      592
+    ],
+    "trial": [
+      459,
+      643
+    ],
+    "boss": [
+      845,
+      609
+    ],
+    "exit": [
+      831,
+      893
+    ],
+    "answer": "ddsaae",
+    "solution": "Pin the two stops four inches apart, centered on five. Left 3, right 7."
+  },
+  {
+    "id": "vow1",
+    "place": "Chalk Head",
+    "art": "pilgrim",
+    "spawn": [
+      835,
+      774
+    ],
+    "trail": [
+      1360,
+      430
+    ],
+    "tool": [
+      338,
+      448
+    ],
+    "trial": [
+      851,
+      458
+    ],
+    "boss": [
+      1026,
+      675
+    ],
+    "exit": [
+      836,
+      904
+    ],
+    "answer": "wddwddse",
+    "solution": "Trace all three pencil marks and finish at the landing. Pass the first mark on the middle row, then head up to the ridge."
+  },
+  {
+    "id": "vow2",
+    "place": "Parcel Loft",
+    "art": "office",
+    "spawn": [
+      832,
+      700
+    ],
+    "trail": [
+      1300,
+      542
+    ],
+    "tool": [
+      330,
+      518
+    ],
+    "trial": [
+      831,
+      496
+    ],
+    "boss": [
+      837,
+      681
+    ],
+    "exit": [
+      830,
+      850
+    ],
+    "answer": "ededddew",
+    "solution": "Choose the 1, 2 and 8 penny stamps. One penny must still be due on the twelve-penny card."
+  },
+  {
+    "id": "vow3",
+    "place": "Wick Orchard",
+    "art": "groveFloor",
+    "spawn": [
+      839,
+      735
+    ],
+    "trail": [
+      1358,
+      418
+    ],
+    "tool": [
+      828,
+      250
+    ],
+    "trial": [
+      616,
+      520
+    ],
+    "boss": [
+      973,
+      536
+    ],
+    "exit": [
+      836,
+      886
+    ],
+    "answer": "eddedde",
+    "solution": "Light just the blank lamp in the middle. Each wick toggles the two nearest as well as itself. Touch first, middle and last."
+  },
+  {
+    "id": "vow4",
+    "place": "Old Pump House",
+    "art": "tideWorks",
+    "spawn": [
+      837,
+      720
+    ],
+    "trail": [
+      350,
+      530
+    ],
+    "tool": [
+      1344,
+      508
+    ],
+    "trial": [
+      838,
+      430
+    ],
+    "boss": [
+      833,
+      620
+    ],
+    "exit": [
+      836,
+      891
+    ],
+    "answer": "aade",
+    "solution": "Turn the left wrench twice and the right once. All three needles must point straight up."
+  },
+  {
+    "id": "vow5",
+    "place": "West Choir",
+    "art": "organHall",
+    "spawn": [
+      834,
+      740
+    ],
+    "trail": [
+      1370,
+      523
+    ],
+    "tool": [
+      301,
+      522
+    ],
+    "trial": [
+      835,
+      463
+    ],
+    "boss": [
+      852,
+      659
+    ],
+    "exit": [
+      835,
+      888
+    ],
+    "answer": "awsda",
+    "solution": "Play low, high, rest, middle, low. The third beat must be silent."
+  },
+  {
+    "id": "vow6",
+    "place": "Tide Store",
+    "art": "drydock",
+    "spawn": [
+      832,
+      722
+    ],
+    "trail": [
+      458,
+      709
+    ],
+    "tool": [
+      1234,
+      423
+    ],
+    "trial": [
+      422,
+      413
+    ],
+    "boss": [
+      849,
+      584
+    ],
+    "exit": [
+      831,
+      874
+    ],
+    "answer": "edeaeaeaede",
+    "solution": "Move the small crate to the middle, the heavy one to the right, then stack the small one on it. Leave the coat exposed."
+  },
+  {
+    "id": "vow7",
+    "place": "Carbon Room",
+    "art": "indexHall",
+    "spawn": [
+      840,
+      750
+    ],
+    "trail": [
+      320,
+      546
+    ],
+    "tool": [
+      1400,
+      544
+    ],
+    "trial": [
+      1120,
+      522
+    ],
+    "boss": [
+      806,
+      652
+    ],
+    "exit": [
+      832,
+      886
+    ],
+    "answer": "awdse",
+    "solution": "Sign in four strokes. Include a rise, a dip and a loop. A left loop, rise, right loop and dip work."
+  }
+]

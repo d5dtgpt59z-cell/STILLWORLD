@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070612">
+<title>STILLWORLD · Chapters I–XVI | Magnusoft</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070612;color:#f5dda1;height:100dvh;display:grid;place-items:center;overflow:hidden}
+main{width:min(100vw,177.777778dvh);aspect-ratio:16/9;position:relative;overflow:hidden;box-shadow:0 0 96px #13203d7d}
+canvas{display:block;outline:none;image-rendering:pixelated;cursor:none;width:100%;height:100%}
+.theater{position:absolute;inset:0;pointer-events:none}
+.theater[hidden]{display:none}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#0c1020;font:20px Georgia,serif;letter-spacing:4px}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+</style>
+</head>
+<body>
+<main aria-label="STILLWORLD, Chapters One through Sixteen">
+<canvas id="view" width="960" height="540" role="application" aria-label="STILLWORLD" aria-describedby="controls" tabindex="0"></canvas>
+<div class="sr" id="controls">Desktop keyboard. Move and select with W A S D. Shift runs. E confirms. X goes back. H or Escape pauses. W and S select, E confirms and X goes back. J opens field notes. Y opens the map. Tab sets out across the world outdoors. V calls the stag. B calls the boat at the coast from Chapter III. I calls the airship from Chapter IX. G toggles the small map. B opens Sable’s field guide. K opens the party. From Chapter Eight onward C opens Pets. Q asks a companion to search for lost mail. After recruiting Morrow use 1 for training, 2 for gear and 3 for lineup. At the title, W and S select Start, Continue or Options. E confirms. Start begins the story. Pause and choose Chapters for the contents. Continue loads the most recent save. O plays the wordless overture. In a film use H to pause or X to skip. At the title, keys 2 through 9 open a separate journey from each chapter. 5 uses a learned team attack. 6 opens Summon in battle. R in Pets previews evolution at bond three. M toggles sound. T switches between Wait and Active battle timing. F toggles full screen.</div>
+<div class="sr" id="live" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="loading">M A G N U S O F T</div><noscript>Enable JavaScript to play.</noscript>
+</main>
+<script src="assets.js"></script>
+<script src="audio/bank.js"></script>
+<script src="audio/effects.js"></script>
+<script src="audio/score.js"></script>
+<script src="type.js"></script>
+<script src="actors.js"></script>
+<script src="dialogue.js"></script>
+<script src="ridge/cape.js"></script>
+<script src="ridge/art.js"></script>
+<script src="ridge/story.js"></script>
+<script src="ridge/interface.js"></script>
+<script src="ridge/sound.js"></script>
+<script src="tide/audio.js"></script>
+<script src="tide/scene.js"></script>
+<script src="tide/room-fx.js"></script>
+<script src="tide/atmosphere.js"></script>
+<script src="living.js"></script>
+<script src="lighthouse.js"></script>
+<script src="combat/sound.js"></script>
+<script src="combat/icons.js"></script>
+<script src="combat/paint.js"></script>
+<script src="combat/menu-ink.js"></script>
+<script src="combat/field.js"></script>
+<script src="combat/growth.js"></script>
+<script src="combat/wardrobe.js"></script>
+<script src="combat/party.js"></script>
+<script src="combat/battle.js"></script>
+<script src="combat/effects.js"></script>
+<script src="combat/creature-fx.js"></script>
+<script src="combat/cels.js"></script>
+<script src="combat/actors.js"></script>
+<script src="combat/puppet.js"></script>
+<script src="combat/guardians.js"></script>
+<script src="combat/keeper.js"></script>
+<script src="combat/mine-poses.js"></script>
+<script src="combat/road-poses.js"></script>
+<script src="combat/scene.js"></script>
+<script src="combat/guide.js"></script>
+<script src="combat/hud.js"></script>
+<script src="encounter.js"></script>
+<script src="towns.js"></script>
+<script src="trail.js"></script>
+<script src="combat/bell-entry.js"></script>
+<script src="roaming.js"></script><script src="journey.js"></script>
+<script src="writing.js"></script>
+<script src="scenes.js"></script>
+<script src="cinema/voices.js"></script>
+<script src="theater/stems.js"></script>
+<script src="theater/projector.js"></script>
+<script src="theater/traveler/layers.js"></script>
+<script src="theater/face/layers.js"></script>
+<script src="theater/friends/layers.js"></script>
+<script src="theater/road.js"></script>
+<script src="theater/performance.js"></script>
+<script src="theater/reels.js"></script>
+<script src="theater/play.js"></script>
+<script src="grove/inside.js"></script>
+<script src="grove/coast.js"></script>
+<script src="grove/script.js"></script>
+<script src="grove/locks.js"></script>
+<script src="grove/places.js"></script>
+<script src="grove/scene.js"></script>
+<script src="grove/walk.js"></script>
+<script src="grove/chapter.js"></script>
+<script src="voyage/places.js"></script>
+<script src="voyage/line.js"></script>
+<script src="voyage/games.js"></script>
+<script src="voyage/views.js"></script>
+<script src="voyage/abbey.js"></script>
+<script src="voyage/organ.js"></script>
+<script src="voyage/rest.js"></script>
+<script src="crossing/rooms.js"></script>
+<script src="crossing/quay.js"></script>
+<script src="crossing/city.js"></script>
+<script src="crossing/spire.js"></script>
+<script src="crossing/games.js"></script>
+<script src="crossing/view.js"></script>
+<script src="campaign.js"></script>
+<script src="returns/contents.js"></script>
+<script src="returns/door.js"></script>
+<script src="sequel/dawn.js"></script>
+<script src="quests/films.js"></script>
+<script src="theater/crossings.js"></script>
+<script src="returns/pets.js"></script>
+<script src="returns/round.js"></script>
+<script src="returns/games.js"></script>
+<script src="returns/view.js"></script>
+<script src="sequel/view.js"></script>
+<script src="sequel/early.js"></script>
+<script src="sequel/late.js"></script>
+<script src="sequel/finale.js"></script>
+<script src="sequel/morning.js"></script>
+<script src="voyage/chapter.js"></script>
+<script src="pause/lettering.js"></script>
+<script src="pause/sound.js"></script>
+<script src="pause.js"></script>
+<script src="quests/stories.js"></script>
+<script src="quests/trials.js"></script>
+<script src="quests/places.js"></script>
+<script src="quests/quests.js"></script>
+<script src="copper/story.js"></script>
+<script src="copper/devices.js"></script>
+<script src="copper/maps.js"></script>
+<script src="copper/view.js"></script>
+<script src="copper/works.js"></script>
+<script src="dungeons/fields.js"></script>
+<script src="dungeons/fields3.js"></script>
+<script src="dungeons/fields8.js"></script>
+<script src="dungeons/fields13.js"></script>
+<script src="dungeons/ends.js"></script>
+<script src="dungeons/story.js"></script>
+<script src="dungeons/mechanisms.js"></script>
+<script src="dungeons/walk.js"></script>
+<script src="dungeons/ferry.js"></script>
+<script src="dungeons/chart.js"></script>
+<script src="dungeons/view.js"></script>
+<script src="dungeons/route.js"></script>
+<script src="compact/stamps.js"></script>
+<script src="neighborhoods/harbor.js"></script>
+<script src="neighborhoods/streets.js"></script>
+<script src="neighborhoods/interiors.js"></script>
+<script src="neighborhoods/terraces.js"></script>
+<script src="neighborhoods/places.js"></script>
+<script src="neighborhoods/stories.js"></script>
+<script src="neighborhoods/view.js"></script>
+<script src="neighborhoods/routes.js"></script>
+<script src="world/landmarks.js"></script>
+<script src="world/relief.js"></script>
+<script src="world/survey.js"></script>
+<script src="world/land.js"></script>
+<script src="world/landship.js"></script>
+<script src="world/cabin.js"></script>
+<script src="world/deck.js"></script>
+<script src="world/skiff.js"></script>
+<script src="world/travelers.js"></script><script src="world/view.js"></script>
+<script src="world/depths.js"></script>
+<script src="world/travel.js"></script>
+<script src="game.js"></script>
+</body></html>

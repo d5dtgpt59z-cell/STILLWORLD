@@ -1,0 +1,46 @@
+{
+  "id": "venn",
+  "name": "Venn",
+  "role": "Human deserter",
+  "action": "Stance counter",
+  "description": "An ember-red cloak and a single diagonal scar. He shifts his weight before returning a blow.",
+  "color": "#e86446",
+  "height": 80,
+  "palette": [
+    "#1c0c20",
+    "#40142b",
+    "#3b2348",
+    "#671b2f",
+    "#a02434",
+    "#574173",
+    "#7e3c37",
+    "#a34f3e",
+    "#89657c",
+    "#c0664b",
+    "#e57b41",
+    "#d58163",
+    "#bf9b95",
+    "#f6a354",
+    "#fbc871",
+    "#f5e0ad"
+  ],
+  "profile": "right",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

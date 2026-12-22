@@ -1,0 +1,16 @@
+{
+  "sha256": "c9be4d2153585dfa8bc936fec9ab1f5b31f02d6f0d6f96ba87a5f98834cb8d7b",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "chapters": [
+        2
+      ],
+      "separate": true,
+      "reloads": 2,
+      "wins": 1
+    }
+  ]
+}

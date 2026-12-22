@@ -1,0 +1,34 @@
+{
+  "sha256": "4be0baed64c50eafcab779511f51980a0ae17cc5646a31afc82e95eacfe3fffe",
+  "bypass": true,
+  "pace": 0,
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "seconds": 112.25,
+      "words": 2402,
+      "fights": {},
+      "completed": true,
+      "coins": 110
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "seconds": 112.25,
+      "words": 2402,
+      "fights": {},
+      "completed": true,
+      "coins": 110
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "seconds": 112.25,
+      "words": 2402,
+      "fights": {},
+      "completed": true,
+      "coins": 110
+    }
+  ]
+}

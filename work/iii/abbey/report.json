@@ -1,0 +1,19 @@
+{
+  "sha256": "dc1b5ac5a251e9df7387d3a84ee375f790b4accaed582abe42da46f8ab4f01b1",
+  "bypass": true,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "seconds": 127.25,
+      "words": 2008,
+      "fights": {},
+      "completed": true,
+      "coins": 225,
+      "stay": false,
+      "reload": true
+    }
+  ]
+}

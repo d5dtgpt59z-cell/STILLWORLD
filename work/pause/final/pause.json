@@ -1,0 +1,101 @@
+{
+  "htmlHash": "f96ee6a4e9c15a88b0ed0710a30a7f51545d8860a0576f8120b0aaf53df444d9",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "ray",
+        "attack": "attack",
+        "time": 0.35
+      }
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "parasol",
+        "attack": "attack",
+        "time": 0.35
+      }
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "ray",
+        "attack": "attack",
+        "time": 0.35
+      }
+    }
+  ]
+}

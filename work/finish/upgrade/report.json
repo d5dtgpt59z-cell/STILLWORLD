@@ -1,0 +1,16 @@
+{
+  "sha256": "2c5a30962562f8b5dc42285fbae8e93b03c58c3cd89d94ca94cc643e3832a002",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "previous": "0f4888138801719c9d4ab865313836448e0fd3775a322261de14fd14b287a662",
+      "slot": 8,
+      "companion": "cinder",
+      "choice": "scarf",
+      "stage": "soundings",
+      "arrival": "pilgrim"
+    }
+  ]
+}

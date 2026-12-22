@@ -1,0 +1,68 @@
+{
+  "id": "vow0",
+  "total": 288,
+  "fps": 24,
+  "title": "The Short Handle",
+  "shots": [
+    [
+      "The little mill",
+      62
+    ],
+    [
+      "Leather loop",
+      52
+    ],
+    [
+      "Beside him",
+      72
+    ],
+    [
+      "Low enough to reach",
+      102
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow0"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.471832275390625,
+    "rms": 0.049892844855509516
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "31": "2450d1653760610d8ac7991ed0c259bd9d8eb9123f1ce654d46c7b564f9ef127",
+    "61": "b37d825db8a75345a1b35c5fecbf5d65985fffd0ae3e17b4debe3192f742df28",
+    "62": "072e47182baefaa426b47f2bd0b297bde096d07b809e1c6635d3d021dea91374",
+    "88": "3df930f08ec4684eda45ff81e59bd37b95fbc321e76e66a84118d9991367c450",
+    "113": "6004c5ca6064d1b435c6dd3c656093d8fc838645e0f8780f79bb03dc76848e62",
+    "114": "15e15e1c6d794194a577df3ab30ca5102cde430563c708fc1e4a8e04b6799b3e",
+    "150": "4bce9d1ee6509bd8be128b2c344c7fd4fdbe3b01186d55e504e8cfe111b3edda",
+    "185": "fdadc61bba326bf4ff3aa436ae11759371ac21f1f8db343036fc7e487854c41b",
+    "186": "ebe1e5889d724620f1cd8e074d994e4257556244db632868c482bf59c9e1b1d3",
+    "237": "dfda8c6ca3f9ed1582b762eb6c953b35bb8e679975ac96367b4acdc19c593137",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "37faa8076ad91e2bf97aeface04c7191aa5e28651c9b08d195e8dae24e073f1b"
+}

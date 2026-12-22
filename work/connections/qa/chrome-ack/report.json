@@ -1,0 +1,89 @@
+{
+  "browser": "chromium",
+  "sha256": "dce1840d154df8d852acb1a0f705fc285cda4a98ce35a616b01d7bc61d112444",
+  "route": {
+    "01-coast": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 221.20000000000073,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "02-market": {
+      "compass": true
+    },
+    "03-local": {
+      "compass": true
+    },
+    "04-fountain": {
+      "compass": true
+    },
+    "05-chart": {
+      "compass": true
+    },
+    "06-return": {
+      "compass": true
+    },
+    "07-west": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 221.20000000000073,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "08-east": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 239.32499999999845,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "09-stairs": {
+      "compass": true
+    },
+    "10-fountain": {
+      "compass": true
+    }
+  },
+  "errors": [],
+  "version": "147.0.7727.15",
+  "ready": [
+    204,
+    204
+  ],
+  "fetch": [
+    "ready:204",
+    "ready:204"
+  ],
+  "network": [
+    "http://127.0.0.1:18761/ready net::ERR_ABORTED",
+    "http://127.0.0.1:18761/ready net::ERR_ABORTED"
+  ],
+  "gates": [
+    [
+      221.20000000000073,
+      397
+    ],
+    [
+      239.32499999999845,
+      397
+    ]
+  ],
+  "passed": true,
+  "ticks": 201
+}

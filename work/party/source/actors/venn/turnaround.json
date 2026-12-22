@@ -1,0 +1,60 @@
+{
+  "image": "turnaround.png",
+  "width": 1536,
+  "height": 704,
+  "cell": [
+    512,
+    704
+  ],
+  "columns": 3,
+  "rows": 1,
+  "pivot": [
+    256,
+    692
+  ],
+  "frames": [
+    {
+      "name": "front",
+      "x": 0,
+      "y": 0,
+      "w": 512,
+      "h": 704,
+      "art": {
+        "x": 86,
+        "y": 10,
+        "w": 340,
+        "h": 682
+      },
+      "flipSource": false
+    },
+    {
+      "name": "profile",
+      "x": 512,
+      "y": 0,
+      "w": 512,
+      "h": 704,
+      "art": {
+        "x": 139,
+        "y": 10,
+        "w": 234,
+        "h": 682
+      },
+      "flipSource": false
+    },
+    {
+      "name": "back",
+      "x": 1024,
+      "y": 0,
+      "w": 512,
+      "h": 704,
+      "art": {
+        "x": 105,
+        "y": 10,
+        "w": 303,
+        "h": 682
+      },
+      "flipSource": false
+    }
+  ],
+  "clips": {}
+}

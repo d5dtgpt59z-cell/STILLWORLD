@@ -1,0 +1,120 @@
+{
+  "id": "lift_city",
+  "total": 405,
+  "fps": 24,
+  "title": "One Pull",
+  "shots": [
+    [
+      "Establish · One Pull",
+      54
+    ],
+    [
+      "Venn · 0",
+      118
+    ],
+    [
+      "What remains",
+      36
+    ],
+    [
+      "Answer",
+      27
+    ],
+    [
+      "Venn · 2",
+      121
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      170,
+      "Venn",
+      "They built this city below the tide.\nEach house had its own bell rope."
+    ],
+    [
+      175,
+      233,
+      "Pip",
+      "Someone tied the ropes together."
+    ],
+    [
+      238,
+      354,
+      "Venn",
+      "During the shelling. One pull brought\neveryone down. Nobody untied them."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "morning",
+      "trim": 280,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          366,
+          0.72
+        ],
+        [
+          405,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 810000,
+    "peak": 0.2721835970878601,
+    "rms": 0.052082194048014806
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "a10d16d53b314433a638e0e871a225375ada751a5f36760f9bafc19ba5a7f6a4",
+    "53": "ce2f8104d4599a61a1a7dd240119fcaceb0ea3598923a6ccb54bdfa939fce119",
+    "54": "c5eb0b5ff9565c4e4ac631c0b421494f12ad8fae187f9bf28e87de6de8e30f58",
+    "113": "a2373b8f2622f0312a34c0cb9d06dd28287c733b95144d67f34ea974c17a67c9",
+    "171": "75546002f93c6e5f3071fe6c671f4967e85faae9f3b07289453d45050cb05678",
+    "172": "ab29afd8251b348482ba808e9cbbc342e277b021c4a3495275d15530b7777a0e",
+    "190": "7bd0b889c68f13171618bf51628c12ec78a944ca130094276a0d276a67945f23",
+    "207": "a474fcb00c6f4f64e88fb2a82432a175177d0be448d0043733560014c6b0a1e4",
+    "208": "ae094ee55902f03b5e9cfe6b7a02119555e66bcef249fa9535f9f417acb05acf",
+    "221": "d46724cf906a4ecf7be5c061e8812a820bdb837d8787d2b334cebebc71cebc71",
+    "234": "379c6c2be6ea5a54686ee37d56b31c80539a340ce8fe1de2e4112e38b166e9f0",
+    "235": "a7e58f3b9a6bde4354afb943989e498403c93002c0d7bcfb7a56a1706d9e4a3f",
+    "295": "73c3812731bfb2b7345019222b124649b7f2a070f069abbd6cd965af25cbdc18",
+    "355": "1329174a64dd6f767fff72cfa25789f9d6475916c11adbca4d0e45f73f136ab5",
+    "356": "4c3e7c5516099cf1498de07484350d664a3ee613b2b19a2b7d59138986c60247",
+    "380": "90ae7207e20c37be0463f454b5f26e797c36611d8bfc9698e8b0933fb28c8ee8",
+    "404": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "16.875000",
+      "nb_frames": "405"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "16.875000",
+      "nb_frames": "793"
+    }
+  ],
+  "sha256": "47392030a5f59242f61ac231d5b42f3cd76456889e16f429c1f5138c21fac586"
+}

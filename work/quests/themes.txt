@@ -1,0 +1,9 @@
+Quest i=0..7, id 'vow'+i, title / place / boss / weapon / conclusion. 
+0 Venn “The Short Handle” / West Mill (wooden mill or workshop) / Milljaw / Millwright’s Fist / retrieves the little hammer Dad shortened so Venn could work beside him. Hanging it low for the next kid, accepts Dad considered him a partner. No Dad shown, no clock moving. 
+1 Sable “The Shore in Pencil” / Chalk Head (cliff or shore) / White Squall / True North / restores the path the pilots missed on her first survey, leaves her map open for local corrections.
+2 Pip “One Stamp Short” / Parcel Loft (Redpost dispatch room) / Dead Weight / Penny Black / delivers his own long-held first postage-due card to Venn, who pays with a copper button. 
+3 Morrow “The Blank Lamp” / Wick Orchard (Underbough grove) / Wick Eater / Heartwood / lights a lamp for himself by the pool, finally sees his own name among the many he’s painted.
+4 Orrik “A Place at the Bench” / Old Pump House / Backlash / Twin Ratchet / stops the pump and hears one last click from the second wrench he left for his dead brother. Two tools side by side. 
+5 Vesper “The Missing Rest” / West Choir (Cantor Abbey) / Undertone / Hushstring / lets the note fade, reveals a quiet human voice that the organ always drowned out. 
+6 Noll “Property of Nobody” / Tide Store (salvage dock or ship) / Keel Collector / Anchor Button / rescues his old blue coat from an unclaimed crate, keeps one brass button, gives the coat to a smaller diver. 
+7 Hush “In My Own Hand” / Carbon Room (Orison records office) / The Facsimile / Freehand / stops copying the clerk, writes a crooked signature of their own for the very first time. Ink, blank paper, black glove.

@@ -1,0 +1,438 @@
+{
+  "name": "STILLWORLD",
+  "version": 1,
+  "actors": [
+    {
+      "id": "venn",
+      "name": "Venn",
+      "role": "Human deserter",
+      "action": "Stance counter",
+      "description": "An ember-red cloak and a single diagonal scar. He shifts his weight before returning a blow.",
+      "color": "#e86446",
+      "height": 80,
+      "palette": [
+        "#1c0c20",
+        "#40142b",
+        "#3b2348",
+        "#671b2f",
+        "#a02434",
+        "#574173",
+        "#7e3c37",
+        "#a34f3e",
+        "#89657c",
+        "#c0664b",
+        "#e57b41",
+        "#d58163",
+        "#bf9b95",
+        "#f6a354",
+        "#fbc871",
+        "#f5e0ad"
+      ],
+      "profile": "right",
+      "file": "actors/venn/actor.json"
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "role": "Human cartographer",
+      "action": "Read formation",
+      "description": "Compass pin, embroidered teal collar and a chart that refuses to stay the same.",
+      "color": "#51c6b2",
+      "height": 76,
+      "palette": [
+        "#1b121f",
+        "#421b25",
+        "#1e2937",
+        "#6c2b27",
+        "#334853",
+        "#953829",
+        "#93563c",
+        "#bc5531",
+        "#bb734b",
+        "#e07f39",
+        "#e5865a",
+        "#d5996e",
+        "#f4ad55",
+        "#ecb78a",
+        "#fbcd74",
+        "#fad9a0"
+      ],
+      "profile": "left",
+      "file": "actors/sable/actor.json"
+    },
+    {
+      "id": "morrow",
+      "name": "Morrow",
+      "role": "Colonial fungus undertaker",
+      "action": "Divide",
+      "description": "A whole funeral procession in one embroidered coat. Violet spores drift from Morrow’s sleeves.",
+      "color": "#d49deb",
+      "height": 79,
+      "palette": [
+        "#211224",
+        "#402236",
+        "#5e3142",
+        "#833f40",
+        "#774b57",
+        "#a4513f",
+        "#925e93",
+        "#996561",
+        "#c46d42",
+        "#b68272",
+        "#e49450",
+        "#cf9f89",
+        "#c59dd1",
+        "#f1b96f",
+        "#e7c0a0",
+        "#f5dab8"
+      ],
+      "profile": "right",
+      "file": "actors/morrow/actor.json"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "role": "Mechanical postal courier",
+      "action": "Redirect",
+      "description": "Blue enamel, polished brass and a mailbag. Every delivery has a destination.",
+      "color": "#69acff",
+      "height": 53,
+      "palette": [
+        "#1d1121",
+        "#3e2126",
+        "#33284a",
+        "#63322b",
+        "#5c3d50",
+        "#a0352f",
+        "#874d33",
+        "#655678",
+        "#b06537",
+        "#a46c5b",
+        "#d58640",
+        "#c7957c",
+        "#eeac58",
+        "#deb290",
+        "#f9ce7c",
+        "#fcedb3"
+      ],
+      "profile": "left",
+      "file": "actors/pip/actor.json"
+    },
+    {
+      "id": "orrik",
+      "name": "Orrik",
+      "role": "Crustacean clockmaker",
+      "action": "Construct",
+      "description": "A watchmaker’s patience and a carapace built for a much rougher trade.",
+      "color": "#f28b59",
+      "height": 69,
+      "palette": [
+        "#221727",
+        "#382335",
+        "#502832",
+        "#4b344c",
+        "#6a3035",
+        "#893a37",
+        "#a9473b",
+        "#6f646d",
+        "#ca563a",
+        "#c36b4a",
+        "#e67c40",
+        "#949899",
+        "#de8e64",
+        "#f7a94c",
+        "#f1b980",
+        "#f6d7a9"
+      ],
+      "profile": "right",
+      "file": "actors/orrik/actor.json"
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "role": "Insectoid musician",
+      "action": "Resonance",
+      "description": "A winged musician who answers the world in harmonics.",
+      "color": "#97d994",
+      "height": 78,
+      "palette": [
+        "#1c1325",
+        "#2a213b",
+        "#482b32",
+        "#463652",
+        "#683f3d",
+        "#6f575c",
+        "#925740",
+        "#8f7265",
+        "#ba7a50",
+        "#a88c7a",
+        "#6ba79e",
+        "#d89e64",
+        "#c2a593",
+        "#d3c1a6",
+        "#efc083",
+        "#f8ddaa"
+      ],
+      "profile": "right",
+      "file": "actors/vesper/actor.json"
+    },
+    {
+      "id": "noll",
+      "name": "Noll",
+      "role": "Amorphous collector",
+      "action": "Repurpose",
+      "description": "Nothing stays lost for long. Look closely at the objects suspended inside.",
+      "color": "#c296ec",
+      "height": 55,
+      "palette": [
+        "#352d5f",
+        "#443e7d",
+        "#72415d",
+        "#564f92",
+        "#5d68ab",
+        "#7d609c",
+        "#af6a68",
+        "#a46d97",
+        "#678fbe",
+        "#9c86b6",
+        "#d3908e",
+        "#79b8cf",
+        "#f4b67f",
+        "#98dfe5",
+        "#fae1a1",
+        "#eff3e5"
+      ],
+      "profile": "left",
+      "file": "actors/noll/actor.json"
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "role": "Empty traveling suit",
+      "action": "Echo",
+      "description": "A hat, a high collar and an empty space. The pose carries the expression.",
+      "color": "#d7bf8a",
+      "height": 82,
+      "palette": [
+        "#110d12",
+        "#281b27",
+        "#3f2b38",
+        "#5d3b3f",
+        "#533d57",
+        "#614c71",
+        "#7c5353",
+        "#95543c",
+        "#82627c",
+        "#a16e60",
+        "#c07448",
+        "#c38a6f",
+        "#e3914f",
+        "#dea47f",
+        "#f6b262",
+        "#f9cc85"
+      ],
+      "profile": "left",
+      "file": "actors/hush/actor.json"
+    }
+  ],
+  "grid": {
+    "portrait": [
+      3,
+      320,
+      320,
+      320
+    ],
+    "turnaround": [
+      3,
+      512,
+      704,
+      692
+    ],
+    "field": [
+      3,
+      96,
+      96,
+      90
+    ],
+    "battle": [
+      4,
+      160,
+      144,
+      134
+    ]
+  },
+  "frames": {
+    "portrait": [
+      "neutral",
+      "joy",
+      "anger",
+      "fear",
+      "sorrow",
+      "surprise"
+    ],
+    "turnaround": [
+      "front",
+      "profile",
+      "back"
+    ],
+    "field": [
+      "south-stand",
+      "south-step-a",
+      "south-step-b",
+      "west-stand",
+      "west-step-a",
+      "west-step-b",
+      "north-stand",
+      "north-step-a",
+      "north-step-b",
+      "east-stand",
+      "east-step-a",
+      "east-step-b"
+    ],
+    "battle": [
+      "ready",
+      "guard",
+      "recoil",
+      "down",
+      "windup",
+      "signature",
+      "recover",
+      "victory"
+    ]
+  },
+  "clips": {
+    "portrait": {},
+    "turnaround": {},
+    "field": {
+      "south": {
+        "frames": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "ms": [
+          150,
+          100,
+          150,
+          100
+        ],
+        "loop": true
+      },
+      "west": {
+        "frames": [
+          4,
+          3,
+          5,
+          3
+        ],
+        "ms": [
+          150,
+          100,
+          150,
+          100
+        ],
+        "loop": true
+      },
+      "north": {
+        "frames": [
+          7,
+          6,
+          8,
+          6
+        ],
+        "ms": [
+          150,
+          100,
+          150,
+          100
+        ],
+        "loop": true
+      },
+      "east": {
+        "frames": [
+          10,
+          9,
+          11,
+          9
+        ],
+        "ms": [
+          150,
+          100,
+          150,
+          100
+        ],
+        "loop": true
+      }
+    },
+    "battle": {
+      "skill": {
+        "frames": [
+          0,
+          4,
+          5,
+          6,
+          0
+        ],
+        "ms": [
+          480,
+          270,
+          175,
+          270,
+          475
+        ],
+        "loop": false
+      },
+      "guard": {
+        "frames": [
+          0,
+          1,
+          0
+        ],
+        "ms": [
+          450,
+          740,
+          420
+        ],
+        "loop": false
+      },
+      "hit": {
+        "frames": [
+          0,
+          2,
+          0
+        ],
+        "ms": [
+          540,
+          220,
+          440
+        ],
+        "loop": false
+      },
+      "fall": {
+        "frames": [
+          0,
+          2,
+          3
+        ],
+        "ms": [
+          500,
+          210,
+          1200
+        ],
+        "loop": false
+      },
+      "win": {
+        "frames": [
+          0,
+          7
+        ],
+        "ms": [
+          600,
+          1200
+        ],
+        "loop": false
+      }
+    }
+  }
+}

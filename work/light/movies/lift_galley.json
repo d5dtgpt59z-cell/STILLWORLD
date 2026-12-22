@@ -1,0 +1,120 @@
+{
+  "id": "lift_galley",
+  "total": 382,
+  "fps": 24,
+  "title": "A Place Kept",
+  "shots": [
+    [
+      "Establish · A Place Kept",
+      54
+    ],
+    [
+      "Pip · 0",
+      74
+    ],
+    [
+      "What remains",
+      48
+    ],
+    [
+      "Answer",
+      84
+    ],
+    [
+      "Pip · 2",
+      73
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      126,
+      "Pip",
+      "You put a fork at the empty place again."
+    ],
+    [
+      131,
+      258,
+      "Venn",
+      "Dad always came in late. If I put it away,\nit feels like I’ve decided he won’t."
+    ],
+    [
+      263,
+      331,
+      "Pip",
+      "I’ll do the washing up. Leave that one."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "morning",
+      "trim": 163,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          343,
+          0.72
+        ],
+        [
+          382,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 764000,
+    "peak": 0.2958928346633911,
+    "rms": 0.045335974483178346
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "8a8f782ff222aaf6b3703a73aa130dbfcf23ec26312edb6f456e586a1daa50fc",
+    "53": "ba2f78a8c6add8aad239cd6013b6cf73bc3bb1ae3eebb302bbe9029640c5a2df",
+    "54": "c2bef6d28fd425002aa0fc594d6b7cccb0bf000eae33a5e1b05990758535ffd7",
+    "91": "4708a3ce676ec1a2b6d172a10c69a29b8333d382e19c589e57d990a99ffbcd82",
+    "127": "6b6e08dc3bfd85f740ad008a7f0b8e77dacfbf86546e89a592c7d597fd7a65b6",
+    "128": "0967f4ee93ef635ce9cb10af16cd20c0afc68853f2b7362596b1abbe40bd5fd2",
+    "152": "8d1cdfa28e12f10be20616b8259d05cb20f4781fc5f2a1010c7f6c14c4849e65",
+    "175": "bbb73727c1156a83cbb00d6a2d6016ac4cf31a535fd14e7c069cfba2d26aa7bf",
+    "176": "8d55782a6a1e34c3867a8e122aa167f72d24b65f98ff0b61fed424ea15a35f1d",
+    "218": "74ed0a96457ce789f9c2e7165ea1aaa564e4c7cab448f75821d1813782dce59d",
+    "259": "2650a69957b0b9a08819be57f9284a50fbdd4f89342d1d85fdc537cbe28a37f0",
+    "260": "b4fdbda51d368f63da021f234829f1aa8b3dcbe742bb9c146c3bb22573a0038e",
+    "296": "6cbc7076329a1f9f0def5f5c5699ece5f026e7fc04b634daa729e12644ac0f8a",
+    "332": "d10f8cc5a681ca38e2edb8d2495ce60d24269982141c409eec25d6f196677928",
+    "333": "36ddbf5b48d9cd2b7d8fa7a0fcd020d5cd4d9d032ee40b78b0d7389a2db61fc1",
+    "357": "3f7d00fc17a3bb82d8f5ed2f430c9ada6ea1ef08e3d34fe6dccbe9ffeffacfe7",
+    "381": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "15.916667",
+      "nb_frames": "382"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "15.916000",
+      "nb_frames": "748"
+    }
+  ],
+  "sha256": "45b6932720a57a8cf8ce5b023a301540f16b19228ec520db6b2594c17ef88966"
+}

@@ -1,0 +1,32 @@
+    }else if(a.intent.phase===2){
+      // Pressure leaves the spindle, takes two bent conduits, then
+      // discharges at the forecast traveler on the impact frame.
+      for(const [X,Y] of targets){
+        const head=ramp(q,-.46,0),tail=ramp(q,.02,.32);
+        for(const side of [-1,1]){
+          const line=[];
+          for(let i=0;i<=30;i++){
+            const u=mix(tail,head,i/30),h=sin(PI*u);
+            line.push([mix(sx,X,u),mix(sy,Y,u)+h*(side*59+7*sin(u*34+q*23)-43),pulse*4])
+          }
+          if(head>tail)blade(line,side===1?'#cf200c':'#84420a',side===1?'#ff7c35':'#ffdf55')
+        }
+        starburst(X,Y,hit,'#ff7735')
+      }
+    }else if(a.intent.phase===3){
+      // An unbroken ring closes around each person the voice tries to keep.
+      for(const [X,Y] of targets){
+        const u=ramp(q,-.48,.01),v=ramp(q,.02,.38);
+        const cx=mix(sx,X,u),cy=mix(sy,Y,u)-80*sin(u*PI);
+        for(let j=0;j<2;j++){
+          const line=[];
+          for(let i=0;i<=50;i++){
+            const a=TAU*i/50+q*(j?3:-3),r=76-42*u+57*v;
+            const dx=cos(a)*r,dy=sin(a)*r*.55;
+            line.push([cx+dx,cy+dy+(j?1:-1)*dx*.66,pulse*(1+sin(a*3+q*12)*.7)])
+          }
+          if(pulse>0)blade(line,j?'#00a9b1':'#c77725',j?ice:warm);
+          if(j)gleam(line[0][0],line[0][1],pulse*10,warm)
+        }
+        starburst(X,Y,hit,ice)
+      }

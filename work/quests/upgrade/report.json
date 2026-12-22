@@ -1,0 +1,21 @@
+{
+  "sha256": "4a36b65691f5e10bc7e2f255eaa5449beeb23085f032072e112e5ec9f9c0a7ed",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "previous": "d5124837ecd0723ab2e5acdba8372a24d1a4e8c29c005e04d7cfc2baf512757f",
+      "slot": 15,
+      "companion": "nib",
+      "stage": "minutes",
+      "pack": [
+        22,
+        21
+      ],
+      "resumed": "Hush",
+      "reloads": 2
+    }
+  ]
+}

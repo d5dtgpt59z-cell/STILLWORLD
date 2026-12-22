@@ -1,0 +1,85 @@
+{
+  "report": [
+    {
+      "who": "venn",
+      "dir": "N",
+      "width": 140,
+      "height": 164,
+      "maxXOffset": 73,
+      "maxYOffset": 5,
+      "states": 96,
+      "mspf": "0.294"
+    },
+    {
+      "who": "venn",
+      "dir": "E",
+      "width": 184,
+      "height": 162,
+      "maxXOffset": 94,
+      "maxYOffset": 1,
+      "states": 96,
+      "mspf": "0.292"
+    },
+    {
+      "who": "venn",
+      "dir": "S",
+      "width": 140,
+      "height": 166,
+      "maxXOffset": 73,
+      "maxYOffset": 5,
+      "states": 96,
+      "mspf": "0.271"
+    },
+    {
+      "who": "venn",
+      "dir": "W",
+      "width": 184,
+      "height": 162,
+      "maxXOffset": 93,
+      "maxYOffset": 1,
+      "states": 96,
+      "mspf": "0.276"
+    },
+    {
+      "who": "pip",
+      "dir": "N",
+      "width": 140,
+      "height": 164,
+      "maxXOffset": 73,
+      "maxYOffset": 5,
+      "states": 96,
+      "mspf": "0.260"
+    },
+    {
+      "who": "pip",
+      "dir": "E",
+      "width": 184,
+      "height": 162,
+      "maxXOffset": 94,
+      "maxYOffset": 1,
+      "states": 96,
+      "mspf": "0.258"
+    },
+    {
+      "who": "pip",
+      "dir": "S",
+      "width": 140,
+      "height": 166,
+      "maxXOffset": 73,
+      "maxYOffset": 5,
+      "states": 96,
+      "mspf": "0.271"
+    },
+    {
+      "who": "pip",
+      "dir": "W",
+      "width": 184,
+      "height": 162,
+      "maxXOffset": 93,
+      "maxYOffset": 1,
+      "states": 96,
+      "mspf": "0.256"
+    }
+  ],
+  "errors": []
+}

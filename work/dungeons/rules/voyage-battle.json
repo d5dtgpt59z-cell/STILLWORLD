@@ -1,0 +1,308 @@
+{
+  "configurations": 1440,
+  "attempts": 1444,
+  "trials": [
+    {
+      "id": "latch",
+      "mode": "wait",
+      "trained": false,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 4,
+      "max": 7
+    },
+    {
+      "id": "latch",
+      "mode": "wait",
+      "trained": true,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 3,
+      "max": 6
+    },
+    {
+      "id": "latch",
+      "mode": "active",
+      "trained": false,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 4,
+      "max": 7
+    },
+    {
+      "id": "latch",
+      "mode": "active",
+      "trained": true,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 3,
+      "max": 6
+    },
+    {
+      "id": "tidebell",
+      "mode": "wait",
+      "trained": false,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 11,
+      "max": 21
+    },
+    {
+      "id": "tidebell",
+      "mode": "wait",
+      "trained": true,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 8,
+      "max": 13
+    },
+    {
+      "id": "tidebell",
+      "mode": "active",
+      "trained": false,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 11,
+      "max": 21
+    },
+    {
+      "id": "tidebell",
+      "mode": "active",
+      "trained": true,
+      "attempts": 60,
+      "wins": 60,
+      "policies": [
+        60,
+        0,
+        0
+      ],
+      "min": 8,
+      "max": 15
+    },
+    {
+      "id": "echo",
+      "mode": "wait",
+      "trained": false,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 6,
+      "max": 12
+    },
+    {
+      "id": "echo",
+      "mode": "wait",
+      "trained": true,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 5,
+      "max": 9
+    },
+    {
+      "id": "echo",
+      "mode": "active",
+      "trained": false,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 6,
+      "max": 11
+    },
+    {
+      "id": "echo",
+      "mode": "active",
+      "trained": true,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 5,
+      "max": 9
+    },
+    {
+      "id": "chorus",
+      "mode": "wait",
+      "trained": false,
+      "attempts": 121,
+      "wins": 120,
+      "policies": [
+        119,
+        1,
+        0
+      ],
+      "min": 17,
+      "max": 34
+    },
+    {
+      "id": "chorus",
+      "mode": "wait",
+      "trained": true,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 13,
+      "max": 24
+    },
+    {
+      "id": "chorus",
+      "mode": "active",
+      "trained": false,
+      "attempts": 123,
+      "wins": 120,
+      "policies": [
+        117,
+        3,
+        0
+      ],
+      "min": 16,
+      "max": 38
+    },
+    {
+      "id": "chorus",
+      "mode": "active",
+      "trained": true,
+      "attempts": 120,
+      "wins": 120,
+      "policies": [
+        120,
+        0,
+        0
+      ],
+      "min": 14,
+      "max": 25
+    }
+  ],
+  "counts": {
+    "build": 1411,
+    "map": 1570,
+    "bolt": 2639,
+    "attack": 6674,
+    "refract": 647,
+    "turn": 1374,
+    "glare": 1075,
+    "tune": 1249,
+    "Clock Post": 169,
+    "borrow": 1555,
+    "Duet": 97,
+    "counter": 2004,
+    "redirect": 2159,
+    "needle": 2403,
+    "split": 2072,
+    "Northbound": 165,
+    "Star Mail": 168,
+    "Round Trip": 168,
+    "Night Bloom": 168,
+    "tonic": 700,
+    "shift": 320,
+    "shriek": 40,
+    "refrain": 1473,
+    "peal": 1261,
+    "phase": 484,
+    "guard": 24
+  },
+  "keyboard": [
+    {
+      "id": "latch",
+      "exits": [
+        true,
+        false
+      ],
+      "wins": [
+        "latch"
+      ],
+      "link": "Clock Post",
+      "coins": 35
+    },
+    {
+      "id": "tidebell",
+      "exits": [
+        true,
+        false
+      ],
+      "wins": [
+        "tidebell"
+      ],
+      "link": "Clock Post",
+      "coins": 75
+    },
+    {
+      "id": "echo",
+      "exits": [
+        true,
+        false
+      ],
+      "wins": [
+        "echo"
+      ],
+      "link": "Duet",
+      "coins": 45
+    },
+    {
+      "id": "chorus",
+      "exits": [
+        true,
+        false
+      ],
+      "wins": [
+        "chorus"
+      ],
+      "link": "Duet",
+      "coins": 90
+    }
+  ]
+}

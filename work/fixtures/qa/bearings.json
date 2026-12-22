@@ -1,0 +1,275 @@
+[
+  {
+    "chapter": 3,
+    "site": "rill",
+    "room": "salt",
+    "x": 237,
+    "y": 397
+  },
+  {
+    "chapter": 3,
+    "site": "rill",
+    "room": "path3",
+    "x": 237,
+    "y": 397
+  },
+  {
+    "chapter": 3,
+    "site": "rill",
+    "room": "works3",
+    "x": 237,
+    "y": 397
+  },
+  {
+    "chapter": 5,
+    "site": "quay",
+    "room": "dock",
+    "x": 750,
+    "y": 222
+  },
+  {
+    "chapter": 5,
+    "site": "quay",
+    "room": "path5",
+    "x": 750,
+    "y": 222
+  },
+  {
+    "chapter": 5,
+    "site": "quay",
+    "room": "wreck",
+    "x": 750,
+    "y": 222
+  },
+  {
+    "chapter": 6,
+    "site": "city",
+    "room": "walk",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 6,
+    "site": "city",
+    "room": "path6",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 6,
+    "site": "city",
+    "room": "hall",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 7,
+    "site": "spindle",
+    "room": "bridge",
+    "x": 402,
+    "y": 384
+  },
+  {
+    "chapter": 7,
+    "site": "spindle",
+    "room": "path7",
+    "x": 402,
+    "y": 384
+  },
+  {
+    "chapter": 7,
+    "site": "spindle",
+    "room": "engine",
+    "x": 402,
+    "y": 384
+  },
+  {
+    "chapter": 8,
+    "site": "lane",
+    "room": "cutting",
+    "x": 248,
+    "y": 190
+  },
+  {
+    "chapter": 8,
+    "site": "lane",
+    "room": "path8",
+    "x": 248,
+    "y": 190
+  },
+  {
+    "chapter": 8,
+    "site": "lane",
+    "room": "platform",
+    "x": 248,
+    "y": 190
+  },
+  {
+    "chapter": 9,
+    "site": "pilgrim",
+    "room": "pilgrim",
+    "x": 401,
+    "y": 271
+  },
+  {
+    "chapter": 9,
+    "site": "pilgrim",
+    "room": "path9",
+    "x": 401,
+    "y": 271
+  },
+  {
+    "chapter": 9,
+    "site": "pilgrim",
+    "room": "saltmead",
+    "x": 401,
+    "y": 271
+  },
+  {
+    "chapter": 10,
+    "site": "wood",
+    "room": "lanterns",
+    "x": 121,
+    "y": 329
+  },
+  {
+    "chapter": 10,
+    "site": "wood",
+    "room": "path10",
+    "x": 121,
+    "y": 329
+  },
+  {
+    "chapter": 10,
+    "site": "wood",
+    "room": "crossing",
+    "x": 121,
+    "y": 329
+  },
+  {
+    "chapter": 11,
+    "site": "bay",
+    "room": "beacon",
+    "x": 85,
+    "y": 196
+  },
+  {
+    "chapter": 11,
+    "site": "bay",
+    "room": "path11",
+    "x": 85,
+    "y": 196
+  },
+  {
+    "chapter": 11,
+    "site": "bay",
+    "room": "pressure",
+    "x": 85,
+    "y": 196
+  },
+  {
+    "chapter": 12,
+    "site": "line",
+    "room": "coach",
+    "x": 388,
+    "y": 319
+  },
+  {
+    "chapter": 12,
+    "site": "line",
+    "room": "path12",
+    "x": 388,
+    "y": 319
+  },
+  {
+    "chapter": 12,
+    "site": "line",
+    "room": "siding",
+    "x": 388,
+    "y": 319
+  },
+  {
+    "chapter": 13,
+    "site": "city",
+    "room": "canal",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 13,
+    "site": "city",
+    "room": "path13",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 13,
+    "site": "city",
+    "room": "scales",
+    "x": 563,
+    "y": 221
+  },
+  {
+    "chapter": 14,
+    "site": "ferry",
+    "room": "lock",
+    "x": 367,
+    "y": 417
+  },
+  {
+    "chapter": 14,
+    "site": "ferry",
+    "room": "path14",
+    "x": 367,
+    "y": 417
+  },
+  {
+    "chapter": 14,
+    "site": "archive",
+    "room": "threshold",
+    "x": 399,
+    "y": 409
+  },
+  {
+    "chapter": 15,
+    "site": "ferry",
+    "room": "bellwalk",
+    "x": 367,
+    "y": 417
+  },
+  {
+    "chapter": 15,
+    "site": "ferry",
+    "room": "path15",
+    "x": 367,
+    "y": 417
+  },
+  {
+    "chapter": 15,
+    "site": "archive",
+    "room": "measure",
+    "x": 399,
+    "y": 409
+  },
+  {
+    "chapter": 16,
+    "site": "lane",
+    "room": "laneDawn",
+    "x": 248,
+    "y": 190
+  },
+  {
+    "chapter": 16,
+    "site": "lane",
+    "room": "path16",
+    "x": 248,
+    "y": 190
+  },
+  {
+    "chapter": 16,
+    "site": "lane",
+    "room": "hill",
+    "x": 248,
+    "y": 190
+  }
+]

@@ -1,0 +1,421 @@
+{
+  "configurations": 7056,
+  "attempts": 7121,
+  "rows": [
+    {
+      "id": "trawl",
+      "mode": "wait",
+      "trained": false,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 6,
+      "max": 14
+    },
+    {
+      "id": "trawl",
+      "mode": "wait",
+      "trained": true,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 5,
+      "max": 9
+    },
+    {
+      "id": "trawl",
+      "mode": "active",
+      "trained": false,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 5,
+      "max": 14
+    },
+    {
+      "id": "trawl",
+      "mode": "active",
+      "trained": true,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 5,
+      "max": 10
+    },
+    {
+      "id": "winch",
+      "mode": "wait",
+      "trained": false,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 13,
+      "max": 28
+    },
+    {
+      "id": "winch",
+      "mode": "wait",
+      "trained": true,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 10,
+      "max": 20
+    },
+    {
+      "id": "winch",
+      "mode": "active",
+      "trained": false,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 12,
+      "max": 29
+    },
+    {
+      "id": "winch",
+      "mode": "active",
+      "trained": true,
+      "wins": 210,
+      "policies": [
+        210,
+        0,
+        0
+      ],
+      "min": 10,
+      "max": 20
+    },
+    {
+      "id": "watch",
+      "mode": "wait",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 9,
+      "max": 17
+    },
+    {
+      "id": "watch",
+      "mode": "wait",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 7,
+      "max": 13
+    },
+    {
+      "id": "watch",
+      "mode": "active",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 8,
+      "max": 19
+    },
+    {
+      "id": "watch",
+      "mode": "active",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 6,
+      "max": 13
+    },
+    {
+      "id": "clerk",
+      "mode": "wait",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 12,
+      "max": 27
+    },
+    {
+      "id": "clerk",
+      "mode": "wait",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 10,
+      "max": 20
+    },
+    {
+      "id": "clerk",
+      "mode": "active",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 12,
+      "max": 27
+    },
+    {
+      "id": "clerk",
+      "mode": "active",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 10,
+      "max": 20
+    },
+    {
+      "id": "escort",
+      "mode": "wait",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 17,
+      "max": 35
+    },
+    {
+      "id": "escort",
+      "mode": "wait",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 13,
+      "max": 25
+    },
+    {
+      "id": "escort",
+      "mode": "active",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 15,
+      "max": 35
+    },
+    {
+      "id": "escort",
+      "mode": "active",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 13,
+      "max": 25
+    },
+    {
+      "id": "governor",
+      "mode": "wait",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        308,
+        28,
+        0
+      ],
+      "min": 19,
+      "max": 43
+    },
+    {
+      "id": "governor",
+      "mode": "wait",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 15,
+      "max": 30
+    },
+    {
+      "id": "governor",
+      "mode": "active",
+      "trained": false,
+      "wins": 336,
+      "policies": [
+        300,
+        35,
+        1
+      ],
+      "min": 20,
+      "max": 46
+    },
+    {
+      "id": "governor",
+      "mode": "active",
+      "trained": true,
+      "wins": 336,
+      "policies": [
+        336,
+        0,
+        0
+      ],
+      "min": 15,
+      "max": 32
+    }
+  ],
+  "totals": {
+    "guard": 428,
+    "attack": 43276,
+    "punch": 11594,
+    "mimic": 6089,
+    "audit": 7554,
+    "Shadow Play": 289,
+    "surge": 3285,
+    "salvage": 15451,
+    "spume": 1655,
+    "Flotsam": 409,
+    "turn": 3615,
+    "needle": 2966,
+    "counter": 9627,
+    "map": 7775,
+    "refract": 1288,
+    "shift": 627,
+    "glare": 1864,
+    "redirect": 10112,
+    "split": 10990,
+    "shriek": 194,
+    "build": 7177,
+    "tune": 8365,
+    "tonic": 4700,
+    "Northbound": 405,
+    "Round Trip": 408,
+    "Star Mail": 404,
+    "Night Bloom": 408,
+    "Clock Post": 408,
+    "Duet": 408,
+    "march": 5037,
+    "halt": 8425,
+    "edict": 4924,
+    "phase": 1409
+  },
+  "keyboard": [
+    {
+      "id": "trawl",
+      "link": "Flotsam",
+      "commands": 10,
+      "party": [
+        122,
+        180,
+        120
+      ],
+      "coins": 55
+    },
+    {
+      "id": "winch",
+      "link": "Flotsam",
+      "commands": 22,
+      "party": [
+        136,
+        153,
+        89
+      ],
+      "coins": 95
+    },
+    {
+      "id": "watch",
+      "link": "Shadow Play",
+      "commands": 10,
+      "party": [
+        173,
+        82,
+        162
+      ],
+      "coins": 65
+    },
+    {
+      "id": "clerk",
+      "link": "Shadow Play",
+      "commands": 20,
+      "party": [
+        73,
+        131,
+        183
+      ],
+      "coins": 105
+    },
+    {
+      "id": "escort",
+      "link": "Shadow Play",
+      "commands": 25,
+      "party": [
+        136,
+        201,
+        92
+      ],
+      "coins": 75
+    },
+    {
+      "id": "governor",
+      "link": "Shadow Play",
+      "commands": 32,
+      "party": [
+        150,
+        161,
+        122
+      ],
+      "coins": 125
+    }
+  ]
+}

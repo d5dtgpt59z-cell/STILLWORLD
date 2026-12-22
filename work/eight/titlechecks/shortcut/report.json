@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": "ridge",
+      "tick": 16
+    }
+  ],
+  "checks": [
+    "Start 1",
+    "Play 2",
+    "Continue 2 after reload",
+    "1 resumes campaign",
+    "Cancel replacing 2",
+    "Replace only 2"
+  ],
+  "errors": []
+}

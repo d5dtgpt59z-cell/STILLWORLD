@@ -1,0 +1,104 @@
+{
+  "chapters": [
+    {
+      "n": 1,
+      "name": "The Copper Run",
+      "points": 5,
+      "corridors": 74
+    },
+    {
+      "n": 2,
+      "name": "Lantern Grove  /  High Crossing",
+      "points": 9,
+      "corridors": 57
+    },
+    {
+      "n": 3,
+      "name": "The Tide Arches",
+      "points": 9,
+      "corridors": 139
+    },
+    {
+      "n": 4,
+      "name": "The Hanging Choir",
+      "points": 9,
+      "corridors": 93
+    },
+    {
+      "n": 5,
+      "name": "The Sorting Floor",
+      "points": 9,
+      "corridors": 92
+    },
+    {
+      "n": 6,
+      "name": "After Hours",
+      "points": 9,
+      "corridors": 79
+    },
+    {
+      "n": 7,
+      "name": "Spindle Walk",
+      "points": 9,
+      "corridors": 61
+    },
+    {
+      "n": 8,
+      "name": "Snowbound Post",
+      "points": 9,
+      "corridors": 99
+    },
+    {
+      "n": 9,
+      "name": "Whalebone Sound",
+      "points": 9,
+      "corridors": 111
+    },
+    {
+      "n": 10,
+      "name": "The Bough Road",
+      "points": 9,
+      "corridors": 102
+    },
+    {
+      "n": 11,
+      "name": "The Sounding Glass",
+      "points": 9,
+      "corridors": 103
+    },
+    {
+      "n": 12,
+      "name": "Saltmead Siding",
+      "points": 9,
+      "corridors": 96
+    },
+    {
+      "n": 13,
+      "name": "The Witness Court",
+      "points": 9,
+      "corridors": 128
+    },
+    {
+      "n": 14,
+      "name": "The Star Locks",
+      "points": 9,
+      "corridors": 125
+    },
+    {
+      "n": 15,
+      "name": "The Clock Library",
+      "points": 9,
+      "corridors": 124
+    },
+    {
+      "n": 16,
+      "name": "The Orchard Walk",
+      "points": 5,
+      "corridors": 85
+    }
+  ],
+  "points": 136,
+  "corridors": 1568,
+  "walks": 3136,
+  "runs": 3136
+}

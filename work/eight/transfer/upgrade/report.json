@@ -1,0 +1,109 @@
+{
+  "sha256": "6ea7897338fb228e0ea5043d605cf1300e950dd7eb2c68c62c7e6a69833e7c33",
+  "tests": [
+    {
+      "browser": "chromium",
+      "route": "crew",
+      "passed": true,
+      "errors": [],
+      "slot": 7,
+      "choice": false,
+      "reply": "Fourteen sets of boot prints from the lower works.",
+      "fights": [],
+      "growth": {
+        "xp": 0,
+        "bag": [
+          0,
+          1,
+          2
+        ],
+        "gear": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "clears": {},
+        "coins": 480,
+        "stock": 0,
+        "trades": [
+          16
+        ],
+        "lineup": [
+          7,
+          5,
+          2
+        ],
+        "pack": [
+          15
+        ],
+        "weapon": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "armor": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "chapter2": true,
+        "grants": {
+          "provisions": 70,
+          "regulator": 120
+        },
+        "voyage": 7
+      },
+      "flags": {
+        "joined": true,
+        "taken": false,
+        "quick": true,
+        "ferryNorth": false,
+        "bowFirst": true,
+        "voice": true,
+        "owner": true,
+        "name": true,
+        "saw_ray": true,
+        "saw_inspector": true,
+        "saw_lacewing": true,
+        "saw_regent": true,
+        "broken": true,
+        "warnPilots": false
+      },
+      "resume": {
+        "room": "red",
+        "seen_red": true,
+        "x": 584,
+        "y": 534,
+        "dir": "N"
+      },
+      "afterGate": "cutting",
+      "directSlotIndependent": true
+    }
+  ],
+  "previous": "6f0d18083b48fc3438c533d44870421a945462acebbef1c13fe86ae082c82616"
+}

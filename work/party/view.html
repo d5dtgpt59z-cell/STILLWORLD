@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>STILLWORLD · Character archive — Magnusoft</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#0b0c1a;--pearl:#fff0cf;--gold:#ffcf81;--silver:#c3c5d7;--faint:#87704d;--accent:#ffc679}
+body{background:#070812;color:var(--pearl);margin:0;font:20px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;height:100vh;overflow:hidden;display:grid;place-items:center}
+button{cursor:pointer;color:inherit;background:none;font:inherit;padding:0;border:0}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+button:disabled{cursor:default}
+[hidden]{display:none!important}
+#archive{position:absolute;top:50%;left:50%;margin:-450px 0 0 -768px;transform-origin:center;width:1536px;height:900px;overflow:hidden;isolation:isolate;user-select:none;-webkit-user-select:none;background:radial-gradient(ellipse at 50% 25%,#21264060,transparent 77%),linear-gradient(#0b0c1b,#0e1022 40%,#0b0c19)}
+#archive:before{content:'';position:absolute;inset:0 0 auto;height:328px;z-index:-2;background:linear-gradient(180deg,#0b071348 0%,#17112725 28%,#0e1020c7 65%,#101222 100%),linear-gradient(90deg,#060819e3,transparent 39%,transparent 45%,#080a20c2 64%,#050517d9),url('SKYFILE') no-repeat 0 -44px/1536px auto;mask-image:linear-gradient(black 25%,transparent 100%)}
+#archive:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,#16152913 3px 4px);z-index:-1}
+header{height:129px;padding:0 66px;display:flex;align-items:center;justify-content:space-between}
+#logo{display:grid;justify-items:center;gap:8px}
+canvas{display:block}
+.pixel,.small{image-rendering:pixelated}
+.crest{width:100%;font-weight:550;color:#f6d69d;letter-spacing:5px;text-transform:uppercase;display:flex;gap:14px;align-items:center;font-size:14px;white-space:nowrap;text-shadow:1px 1px 4px #000}
+.crest:before,.crest:after,#collection:before,#collection:after{content:'';height:1px;background:linear-gradient(90deg,transparent,#ebc17a);flex:1}
+.crest:after,#collection:after{transform:scaleX(-1)}
+nav{display:flex;align-items:center;gap:28px;margin-top:9px}
+nav button{position:relative;color:#e8daD5;padding:11px 13px 18px;text-shadow:2px 2px 3px #0b0718}
+nav button[aria-pressed=true],nav button:hover{color:var(--gold)}
+nav button[aria-pressed=true]:after{content:'';position:absolute;bottom:1px;height:2px;left:0;right:0;background:linear-gradient(90deg,transparent,#ffce78 35% 65%,transparent)}
+nav button[aria-pressed=true]:before{content:'';position:absolute;bottom:-2px;left:calc(50% - 4px);width:8px;height:8px;background:#fff3bc;transform:rotate(45deg);box-shadow:0 0 12px #ffd376}
+#gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);height:697px;margin:0 55px;column-gap:12px;row-gap:19px}
+.tile{display:grid;grid-template-rows:269px 42px 28px;justify-items:center;align-items:center;position:relative;isolation:isolate}
+.tile:before,.stage:before{content:'';position:absolute;inset:0 0 69px;z-index:-1;background:radial-gradient(ellipse 54% 70% at 50% 74%,var(--accent),transparent);opacity:.18;transition:opacity .2s}
+.tile:after{content:'';position:absolute;top:269px;left:1%;right:1%;height:1px;background:linear-gradient(90deg,transparent,var(--accent) 35%,#ffe390,var(--accent) 65%,transparent)}
+.tile .art{align-self:end;filter:drop-shadow(0 5px 8px #05051290);transform-origin:bottom;transition:transform .17s}
+.tile:hover .art,.tile:focus-visible .art{transform:translateY(-3px) scale(1.035)}
+.tile:hover:before,.tile:focus-visible:before{opacity:.37}
+.tile:hover .actorTitle:before,.tile:focus-visible .actorTitle:before{background:#fff3bb}
+.actorTitle{display:flex;gap:14px;align-items:center;margin-top:10px}
+.actorTitle:before,.actorTitle:after{content:'';display:block;transform:rotate(45deg);background:var(--accent);box-shadow:0 0 0 2px #111325,0 0 0 3px #b4814c;height:6px;width:6px}
+.tile .role{font:18px Georgia,serif;letter-spacing:.58px;color:#d4c9c8;line-height:23px}
+footer{position:absolute;left:54px;right:54px;bottom:0;height:63px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-top:1px solid #655341;color:var(--silver);font-size:16px;letter-spacing:.3px}
+#collection{display:flex;width:31%;align-items:center;gap:23px;color:#c2aa88;font:14px Georgia,serif;letter-spacing:5px;text-transform:uppercase}
+.keys{display:flex;align-items:center;gap:11px}
+kbd{font:15px ui-monospace,Menlo,monospace;line-height:24px;height:27px;min-width:28px;display:inline-block;text-align:center;padding:0 7px;color:#f4dab1;border:1px solid #79614f;border-radius:3px;background:#161726;margin-right:2px}
+#inspect{height:696px;margin:0 64px;display:grid;grid-template-columns:635px 1fr;gap:57px;position:relative}
+.stage{display:flex;flex-direction:column;align-items:center;position:relative;isolation:isolate;justify-content:center}
+.stage:before{opacity:.2;inset:0 -43px 20px;background:radial-gradient(ellipse closest-side at 50% 58%,var(--accent),transparent)}
+.stage .art{filter:drop-shadow(0px 8px 10px #04041499)}
+.stage #mainCel{height:579px;display:flex;align-items:center;justify-content:center;width:100%}
+.celCaption{justify-content:center;display:flex;gap:20px;width:90%;align-items:center;height:63px;border-top:1px solid #bb975d77;color:#fce7bb}
+.celCaption span+span{font-size:16px;color:var(--silver);letter-spacing:1px}
+.celCaption button{border-bottom:1px solid #b08e63;font-size:17px;color:#ffcf83;height:32px}
+.celCaption button:hover{color:#fff4d2;border-color:#fff4d2}
+#actual{width:37px}
+#folio{display:flex;flex-direction:column;justify-content:center;padding:0 0 4px}
+#identity{display:flex;align-items:center;gap:28px}
+#identity .role{color:var(--accent);font:italic 24px Georgia,serif}
+#folio p{font:24px/1.38 Georgia,serif;color:#ece1d4;max-width:660px;margin:12px 0 22px;min-height:66px}
+.eyebrow{text-transform:uppercase;color:#edca8d;font-size:15px;font-weight:550;letter-spacing:3px;display:flex;align-items:center;gap:16px;margin:0 0 20px}
+.eyebrow:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,#c89a5d80,transparent)}
+#thumbs{display:grid;gap:12px;grid-template-columns:repeat(var(--cols),1fr);margin-bottom:30px}
+#thumbs button{height:134px;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;gap:6px;background:linear-gradient(#1c1e326e,#191a2d);border:1px solid #383445;padding-bottom:10px;font-size:16px;color:#ced0df}
+#thumbs button:hover,#thumbs button[aria-pressed=true]{border-color:#e0b571;color:var(--gold);background:linear-gradient(#27273a,#292335)}
+#thumbs .field{height:112px}
+#thumbs .turnaround{height:289px}
+#thumbs .portrait{height:147px}
+#swatches{display:flex;height:30px;border:1px solid #584f57}
+#swatches button{flex:1}
+#swatches button:hover,#swatches button:focus-visible{outline:2px solid #fff0cc;z-index:1}
+#color{font:16px Menlo,monospace;color:#dccdbd;letter-spacing:1px}
+#playbar.labels{gap:6px}#playbar.labels button{padding:0 13px}#playbar{display:flex;align-items:center;gap:10px}
+#playbar button,#back,#prev,#next{height:38px;padding:0 15px;color:#d0cde0;font-size:17px}
+#playbar button:hover,#back:hover,#prev:hover,#next:hover{color:#ffe8bb;background:#24243b}
+#playbar button[aria-pressed=true]{color:var(--gold);border-bottom:2px solid #e2ad6a}
+#toggle{min-width:105px;color:#ffda97!important;border:1px solid #a78057!important}
+#prev,#next{font-size:27px;padding:0 9px}
+#back{color:var(--gold)}
+#page{font:17px Georgia,serif;letter-spacing:2px}
+#hint{display:flex;align-items:center;gap:10px}
+#hint .keys{margin-left:18px}
+#err{position:absolute;inset:40% 20%;text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<main id="archive" aria-label="Stillworld character archive">
+<header><button id="logo" aria-label="Show all characters"><span class="crest">Character archive</span></button><nav aria-label="Art sets"></nav></header>
+<section id="gallery" aria-label="The eight companions"></section>
+<section id="inspect" hidden>
+<div class="stage"><div id="mainCel"></div><div class="celCaption"><span id="pose"></span><span id="res"></span><button id="actual">1×</button><button id="save" title="Save this transparent PNG">↓ &nbsp;Frame</button><button id="sheet" title="Save this full sheet">↓ &nbsp;Sheet</button></div></div>
+<div id="folio"><div id="identity"></div><p id="bio"></p>
+<div class="eyebrow" id="label"></div><div id="thumbs"></div>
+<div class="eyebrow">Portrait palette <span id="color"></span></div><div id="swatches"></div></div>
+</section>
+<footer>
+<div id="castKeys" class="keys"><kbd>1 – 8</kbd> Inspect character</div>
+<div id="paging" class="keys" hidden><button id="back">‹ &nbsp; All characters</button><button id="prev" aria-label="Previous character">‹</button><span id="page"></span><button id="next" aria-label="Next character">›</button></div>
+<div id="collection">Magnusoft</div>
+<div id="playbar" hidden></div>
+<div id="hint"></div>
+</footer>
+<div id="err" role="status">Loading the character archive…</div>
+</main>
+<script>/*TYPE*/</script>
+<script>/*EMBED*/</script>
+<script>/*VIEWER*/</script>
+</html>

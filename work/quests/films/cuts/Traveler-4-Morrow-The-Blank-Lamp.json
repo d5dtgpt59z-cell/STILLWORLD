@@ -1,0 +1,68 @@
+{
+  "id": "vow3",
+  "total": 288,
+  "fps": 24,
+  "title": "The Blank Lamp",
+  "shots": [
+    [
+      "On the way out",
+      69
+    ],
+    [
+      "Bryn’s question",
+      61
+    ],
+    [
+      "Finding the way back",
+      75
+    ],
+    [
+      "Leave it burning",
+      83
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow3"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.2707602083683014,
+    "rms": 0.04259004528705104
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "34": "ed8bd0a404380c6eb8dade636347320b456457c2254322d99efc8bff5e4f79c0",
+    "68": "55fb5fce14b373f8eea4c27b7418ff50fc57dee9b44d32fe55a17efb6d4b3d09",
+    "69": "1b0300915bffd8e3ded3a9cb337a06ae772c48dbc24fb9db49a4110af3401a0a",
+    "99": "d6ed9b656b642772c115294dff61c0ff28037132c569faaf23f12d3c35473436",
+    "129": "7bbe4f648cfce551527df60a330330f297166b678488315bfda9895c4741fe00",
+    "130": "dd0e32e679aa5669842792c497dd7c6108a2b52ed479ceb02b75540ed2684327",
+    "167": "c2651faf404782319fd0b0d5faae4147bf0af83778abcb8f37c4a6df9e36667e",
+    "204": "cbf7f7918f0658e75dae43e467a426a61501723a6cd1be1c820a23aca9cff468",
+    "205": "0811739af27550f224da0282e11f507aa7bd9507a0bf6e9bcf945fa5a4d336a1",
+    "246": "5b653a591f6f998de3a62661fed1e72eb78cf81d8b8428908505f7eb3442fdff",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "7f320392afa9e81064d962c5939c337fc0317ac9e659e1d0e045a3a995b70de3"
+}

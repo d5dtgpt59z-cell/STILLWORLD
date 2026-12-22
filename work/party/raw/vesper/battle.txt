@@ -1,0 +1,15 @@
+Use case: original game production asset, 16-bit side-view active battle character sprite sheet. Reference is the character's model and costume design. Depict ONLY this same actor at full length, 3.5 heads high with a slightly oversized head for legibility, precisely articulated poses, detailed hand-placed hard square pixel clusters and luminous amber highlights, deep violet and ink shadows, dark legible outlines. Match the reference colors and all signature features.
+WIDE landscape sheet in a 2:1 aspect ratio, genuine transparent PNG. EXACTLY FOUR equal columns, TWO rows. Eight full body pixel art sprites, one per square cell, all facing screen LEFT toward unseen opponents. Center each sprite in its own cell and maintain a generous transparent margin around each silhouette including feet and props. Each pose takes up the central 80% of its own square cell. Invisible columns centered at 12.5%, 37.5%, 62.5%, 87.5% across. Invisible rows centered at 25%, 75% from top. No overlaps, no floor shadows, no captions, no frames, no grid lines, no scenery. Keep consistent sprite body proportions across all poses.
+VESPER, elegant and slender luna moth musician with amber eyes, dark violet chitin and cream cheek fluff, golden fern antennae, a midnight indigo concert coat and trousers with gold trim, and vertical mint green moth wings with gold-rimmed eyespots. Holding a beautiful small pearwood mandolin against her front. The reference middle pose is facing RIGHT. Horizontal FLIP the profile so the head, boot tips, eyes and instrument point to screen LEFT like this ←. All profile views have wings streaming behind on screen right.
+She's a sonic virtuoso casting focused musical frequencies with stage presence.
+TOP ROW LEFT TO RIGHT:
+1. READY. Elegant wide stance, gripping the instrument ready to strum, face looking LEFT, wings folded.
+2. GUARD. Crouch, hug instrument close and raise one pale mint moth wing around the left side of the body like a shield.
+3. RECOIL. Face wincing, eyes shut, back arched as she reels backward to the right, one leg kicked up, one arm thrown upward.
+4. DOWN. Lying collapsed on her side, eyes closed, head to left and feet to right, wings limp, instrument cradled protectively. Whole pose fits inside a single cell.
+BOTTOM ROW LEFT TO RIGHT:
+5. WINDUP. Lean back, instrument angled high, plucking hand poised raised above her head, wing tips lifted.
+6. RESONANCE. Energetic strum, lunge forward to LEFT with one knee bent, wings dramatically flaring upward, bright turquoise curved SONIC WAVE ripples pulsing from the instrument toward LEFT. Small crisp effect within the cell.
+7. FOLLOW THROUGH. Kneeling low, head and shoulders bowed into a final strum. Wings streaming upward behind.
+8. VICTORY. One boot lifted, both wings opened, head thrown back in joyous smile, mandolin raised triumphantly in the air.
+All eight distinct action poses must be clearly legible at small scale including body language, arm silhouettes, leg placement, face and balance. All face to screen LEFT. No text, no motion smear, no diffuse halos, no background. Leave clear transparent separation between every sprite and every neighbor.

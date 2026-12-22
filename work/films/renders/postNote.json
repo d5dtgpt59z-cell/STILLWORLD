@@ -1,0 +1,87 @@
+{
+  "id": "postNote",
+  "total": 336,
+  "fps": 24,
+  "title": "The Fourth Note",
+  "shots": [
+    [
+      "The machine",
+      95
+    ],
+    [
+      "Fourth groove",
+      75
+    ],
+    [
+      "Upper landing dry",
+      74
+    ],
+    [
+      "Please wait",
+      92
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "threshold",
+      "trim": 0,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          300,
+          0.83
+        ],
+        [
+          336,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 672000,
+    "peak": 0.46433085203170776,
+    "rms": 0.06134408562111235
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "47": "03df5a90b947ccaa52896cae77f178f4387158e155b51d25c9c2169dc979317e",
+    "94": "9c3dc19f567ae46ae5d66d02f05200ae374d104b240347411bf6429eba9bd17a",
+    "95": "073be184f81fac49a75f6ba9b433727983fa221f2f09cd0edbbfb639fac7ae15",
+    "132": "a62a2f0d94b75a08548079afc1108425166e7d109ab7b4a95d4e6df929343dff",
+    "169": "b7457b2bc0b1f1fea0ea30c8cd75a2024c256a742b388652cf44e263760fc29f",
+    "170": "683b1666e190a2c38f2abed7c4c45ecfe285da5bba0b42db81148f7a4d673c99",
+    "207": "c5d5944e537461fea21ed6aef701f375b2725611969e9210bdf322cb92091ae7",
+    "243": "5e1f96c5bb72da40e6bb9684614570b23b3945cba24f3a5e70ead5d63486fc25",
+    "244": "43557593b06d39c5d9b1e2b56aba371ffafb40dee92d897c98d4531696ad42e6",
+    "290": "e69bfcd9469f360d218adeae4deb82835f95b515b652aea2a19884acc6fca820",
+    "335": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "14.000000",
+      "nb_frames": "336"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "14.000000",
+      "nb_frames": "658"
+    }
+  ],
+  "sha256": "6937615958db400772b1f98022719e30d7f15cdeb51db2f735be9a5dc04d4a99"
+}

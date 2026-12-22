@@ -1,0 +1,37 @@
+{
+  "htmlHash": "d49ad337fe191cdf0dac49f5acc1d5357024204406c31132ba672c5645f09352",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "stages": [
+        {
+          "stage": "ridge",
+          "tick": 28
+        },
+        {
+          "stage": "title",
+          "tick": 327
+        },
+        {
+          "stage": "bough",
+          "tick": 340
+        },
+        {
+          "stage": "title",
+          "tick": 616
+        },
+        {
+          "stage": "spire",
+          "tick": 629
+        }
+      ],
+      "activePause": {
+        "enemy": "parasol",
+        "attack": "attack",
+        "time": 0.35
+      }
+    }
+  ]
+}

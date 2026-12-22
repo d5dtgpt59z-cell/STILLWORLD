@@ -1,0 +1,247 @@
+{
+  "image": "field.png",
+  "width": 288,
+  "height": 384,
+  "cell": [
+    96,
+    96
+  ],
+  "columns": 3,
+  "rows": 4,
+  "pivot": [
+    48,
+    90
+  ],
+  "frames": [
+    {
+      "name": "south-stand",
+      "x": 0,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 21,
+        "y": 35,
+        "w": 53,
+        "h": 55
+      },
+      "flipSource": false
+    },
+    {
+      "name": "south-step-a",
+      "x": 96,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 19,
+        "y": 36,
+        "w": 55,
+        "h": 54
+      },
+      "flipSource": false
+    },
+    {
+      "name": "south-step-b",
+      "x": 192,
+      "y": 0,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 23,
+        "y": 35,
+        "w": 56,
+        "h": 55
+      },
+      "flipSource": false
+    },
+    {
+      "name": "west-stand",
+      "x": 0,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 22,
+        "y": 36,
+        "w": 51,
+        "h": 54
+      },
+      "flipSource": false
+    },
+    {
+      "name": "west-step-a",
+      "x": 96,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 15,
+        "y": 41,
+        "w": 57,
+        "h": 49
+      },
+      "flipSource": false
+    },
+    {
+      "name": "west-step-b",
+      "x": 192,
+      "y": 96,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 24,
+        "y": 32,
+        "w": 51,
+        "h": 58
+      },
+      "flipSource": false
+    },
+    {
+      "name": "north-stand",
+      "x": 0,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 23,
+        "y": 34,
+        "w": 53,
+        "h": 56
+      },
+      "flipSource": false
+    },
+    {
+      "name": "north-step-a",
+      "x": 96,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 20,
+        "y": 38,
+        "w": 55,
+        "h": 52
+      },
+      "flipSource": false
+    },
+    {
+      "name": "north-step-b",
+      "x": 192,
+      "y": 192,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 23,
+        "y": 35,
+        "w": 56,
+        "h": 55
+      },
+      "flipSource": false
+    },
+    {
+      "name": "east-stand",
+      "x": 0,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 24,
+        "y": 36,
+        "w": 51,
+        "h": 54
+      },
+      "flipSource": true
+    },
+    {
+      "name": "east-step-a",
+      "x": 96,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 25,
+        "y": 41,
+        "w": 57,
+        "h": 49
+      },
+      "flipSource": true
+    },
+    {
+      "name": "east-step-b",
+      "x": 192,
+      "y": 288,
+      "w": 96,
+      "h": 96,
+      "art": {
+        "x": 22,
+        "y": 32,
+        "w": 51,
+        "h": 58
+      },
+      "flipSource": true
+    }
+  ],
+  "clips": {
+    "south": {
+      "frames": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "ms": [
+        150,
+        100,
+        150,
+        100
+      ],
+      "loop": true
+    },
+    "west": {
+      "frames": [
+        4,
+        3,
+        5,
+        3
+      ],
+      "ms": [
+        150,
+        100,
+        150,
+        100
+      ],
+      "loop": true
+    },
+    "north": {
+      "frames": [
+        7,
+        6,
+        8,
+        6
+      ],
+      "ms": [
+        150,
+        100,
+        150,
+        100
+      ],
+      "loop": true
+    },
+    "east": {
+      "frames": [
+        10,
+        9,
+        11,
+        9
+      ],
+      "ms": [
+        150,
+        100,
+        150,
+        100
+      ],
+      "loop": true
+    }
+  }
+}

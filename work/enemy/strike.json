@@ -1,0 +1,229 @@
+{
+  "count": 219,
+  "rows": [
+    [
+      "bridge",
+      "fist",
+      0,
+      132,
+      1074
+    ],
+    [
+      "bridge",
+      "crush",
+      132,
+      219,
+      1066
+    ]
+  ],
+  "sounds": [
+    [
+      0,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      0,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      0.5833333333333334,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      0.5833333333333334,
+      "block",
+      {
+        "target": 0,
+        "foe": 0,
+        "kind": "relay"
+      },
+      "bridge"
+    ],
+    [
+      1.1666666666666667,
+      "response",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Relay counter",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 1.1166666666666651,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true,
+        "returnType": "relay",
+        "returned": true
+      },
+      "bridge"
+    ],
+    [
+      1.1666666666666667,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 243,
+        "marked": true,
+        "source": 0,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      2.2,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      2.783333333333333,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      2.783333333333333,
+      "damage",
+      {
+        "target": 1,
+        "foe": 0,
+        "guarded": false,
+        "damage": 92,
+        "down": false
+      },
+      "bridge"
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "frames": 128,
+  "views": [
+    {
+      "id": "counter",
+      "zoom": 0,
+      "playerHeight": 93,
+      "top": 85,
+      "foot": 256,
+      "deskX": 482
+    },
+    {
+      "id": "counter",
+      "zoom": 1,
+      "playerHeight": 113,
+      "top": 103,
+      "foot": 311,
+      "deskX": 481
+    },
+    {
+      "id": "counter",
+      "zoom": 2,
+      "playerHeight": 150,
+      "top": 88,
+      "foot": 365,
+      "deskX": 482
+    },
+    {
+      "id": "chandlery",
+      "zoom": 0,
+      "playerHeight": 96,
+      "top": 118,
+      "foot": 313,
+      "deskX": 479
+    },
+    {
+      "id": "chandlery",
+      "zoom": 1,
+      "playerHeight": 116,
+      "top": 128,
+      "foot": 365,
+      "deskX": 479
+    },
+    {
+      "id": "chandlery",
+      "zoom": 2,
+      "playerHeight": 155,
+      "top": 50,
+      "foot": 365,
+      "deskX": 479
+    },
+    {
+      "id": "inn",
+      "zoom": 0,
+      "playerHeight": 93,
+      "top": 130,
+      "foot": 320,
+      "deskX": 477
+    },
+    {
+      "id": "inn",
+      "zoom": 1,
+      "playerHeight": 113,
+      "top": 134,
+      "foot": 365,
+      "deskX": 476
+    },
+    {
+      "id": "inn",
+      "zoom": 2,
+      "playerHeight": 150,
+      "top": 57,
+      "foot": 365,
+      "deskX": 475
+    },
+    {
+      "id": "office",
+      "zoom": 0,
+      "playerHeight": 93,
+      "top": 126,
+      "foot": 314,
+      "deskX": 475
+    },
+    {
+      "id": "office",
+      "zoom": 1,
+      "playerHeight": 112,
+      "top": 136,
+      "foot": 365,
+      "deskX": 474
+    },
+    {
+      "id": "office",
+      "zoom": 2,
+      "playerHeight": 150,
+      "top": 61,
+      "foot": 365,
+      "deskX": 473
+    }
+  ]
+}

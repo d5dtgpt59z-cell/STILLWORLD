@@ -1,0 +1,133 @@
+{
+  "id": "lift_camp",
+  "total": 469,
+  "fps": 24,
+  "title": "Leave the Lamp",
+  "shots": [
+    [
+      "Establish · Leave the Lamp",
+      54
+    ],
+    [
+      "Pip · 0",
+      95
+    ],
+    [
+      "What remains",
+      36
+    ],
+    [
+      "Answer",
+      27
+    ],
+    [
+      "Pip · 2",
+      63
+    ],
+    [
+      "Venn · 3",
+      101
+    ],
+    [
+      "The way home",
+      93
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      147,
+      "Pip",
+      "If we take the fire upstairs,\nthe light here goes out."
+    ],
+    [
+      152,
+      210,
+      "Venn",
+      "Then we leave my lamp."
+    ],
+    [
+      215,
+      273,
+      "Pip",
+      "Your dad made it."
+    ],
+    [
+      278,
+      374,
+      "Venn",
+      "He made it so somebody walking\nhome in the dark could see."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "score",
+      "trim": 346,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          430,
+          0.72
+        ],
+        [
+          469,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 938000,
+    "peak": 0.42411622405052185,
+    "rms": 0.0483841964386708
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "c12b2e21e7821a15e0c78ef5002148e46bc7ba62aa7e7a84a5a59866f7fa8c52",
+    "53": "2f211430db389aba12c99b8a60bea875019f71a7563a1b561db3165097b87801",
+    "54": "c5d4c3f8bf82bb12ab09a9b41ef0af2fbea6e305a7d48345cad7349ec56d729d",
+    "101": "c623b76563976267df83646405d6b98b45cd7023bf4fa0a83c8e4844538bffa9",
+    "148": "a48b45f5213e150746219d027ed81d561ffc05b8fbe708d1883e73a3dc09ceb6",
+    "149": "d703058729e048e0928c93907c7809a6fbaafd421d35a380ec5c75e28734fa2f",
+    "167": "1174baa1c882ea225e53bf55aedc46b938247d038434e1d7cbba2012b1ad3ab6",
+    "184": "9ca87af7f7f6dae77309b3f610f587ead249ef339da75a0989c67919d159da99",
+    "185": "909063ff645fcfe270e80c00ad9c576f8c5c1a1441611fc13efee4433f8ecd46",
+    "198": "bdb788068719da8012928b56feb50c634fdad28a4ada9870e32461291875c548",
+    "211": "6831cc1c65faa51f63a47af01f9e31850a16140f41d19cff65d146243b22f87f",
+    "212": "76a6e3350a3668da76696f3c7a024f4e0bd51fb04b899fa177ce41ae656c5dc9",
+    "243": "63f791e4ca07bb33f949cb53dc3873d8efe1faea439633caad83fc9bc1f185f5",
+    "274": "f9962ee51f1c517923f71204f037d475c346dd9226bb6b06bf17696e7bffc23c",
+    "275": "e633ff8812eab057c4355895814aafff38d5e1bbbade517d2a2a036d7d1ec9b1",
+    "325": "9c3b32ca21b5c680bee264633a099bcbbd0f0b7aa66d9561ea92b288d51ae48c",
+    "375": "6f8fcc4901701a3370e331efbe60cd288b6000af8bf07a60f8588ecefc11f4af",
+    "376": "e03b4b2998f7e0907127892c649e04d57b1b656fb48e1511fb1fe67a8c122848",
+    "422": "c842e21457d9bab0957abdcba05d08d8a8e6814ae0653fd4f547311cc736de88",
+    "468": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "19.541667",
+      "nb_frames": "469"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "19.541000",
+      "nb_frames": "918"
+    }
+  ],
+  "sha256": "cfc7db4307330cad0e24cd2533b74b584f1545d3a8df04fcb10265907225f85c"
+}

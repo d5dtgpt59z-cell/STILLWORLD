@@ -1,0 +1,284 @@
+{
+  "sha256": "c439f374549010fdf820c406edaa24d1f2a056da062a9f82e8a280e59bc14793",
+  "bypass": false,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "seconds": 227.65,
+      "words": 1963,
+      "fights": {
+        "voyageWild0": {
+          "commands": 5,
+          "hp": [
+            169,
+            175,
+            152
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 0,
+            "total": 30,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 3,
+            "name": "Veil silk",
+            "coins": 20
+          }
+        },
+        "voyageWild1": {
+          "commands": 6,
+          "hp": [
+            139,
+            180,
+            157
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 4,
+            "name": "Shrine bell",
+            "coins": 20
+          }
+        },
+        "latch": {
+          "commands": 4,
+          "hp": [
+            177,
+            180,
+            157
+          ],
+          "reward": {
+            "xp": 40,
+            "old": 60,
+            "total": 100,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 10,
+            "name": "Wing key",
+            "coins": 35
+          }
+        },
+        "tidebell": {
+          "commands": 14,
+          "hp": [
+            162,
+            65,
+            54
+          ],
+          "reward": {
+            "xp": 75,
+            "old": 100,
+            "total": 175,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 11,
+            "name": "Tide pearl",
+            "coins": 75
+          }
+        }
+      },
+      "completed": true,
+      "coins": 295,
+      "bow": true,
+      "reload": true
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "seconds": 227.7,
+      "words": 1963,
+      "fights": {
+        "voyageWild0": {
+          "commands": 5,
+          "hp": [
+            169,
+            175,
+            152
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 0,
+            "total": 30,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 3,
+            "name": "Veil silk",
+            "coins": 20
+          }
+        },
+        "voyageWild1": {
+          "commands": 5,
+          "hp": [
+            189,
+            92,
+            125
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 5,
+            "name": "Prism lens",
+            "coins": 20
+          }
+        },
+        "latch": {
+          "commands": 4,
+          "hp": [
+            177,
+            180,
+            157
+          ],
+          "reward": {
+            "xp": 40,
+            "old": 60,
+            "total": 100,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 10,
+            "name": "Wing key",
+            "coins": 35
+          }
+        },
+        "tidebell": {
+          "commands": 14,
+          "hp": [
+            162,
+            65,
+            54
+          ],
+          "reward": {
+            "xp": 75,
+            "old": 100,
+            "total": 175,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 11,
+            "name": "Tide pearl",
+            "coins": 75
+          }
+        }
+      },
+      "completed": true,
+      "coins": 295,
+      "bow": true,
+      "reload": true
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "seconds": 229.1,
+      "words": 1963,
+      "fights": {
+        "voyageWild0": {
+          "commands": 5,
+          "hp": [
+            184,
+            87,
+            120
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 0,
+            "total": 30,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 5,
+            "name": "Prism lens",
+            "coins": 20
+          }
+        },
+        "voyageWild1": {
+          "commands": 5,
+          "hp": [
+            174,
+            133,
+            157
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 3,
+            "name": "Veil silk",
+            "coins": 20
+          }
+        },
+        "latch": {
+          "commands": 4,
+          "hp": [
+            177,
+            180,
+            157
+          ],
+          "reward": {
+            "xp": 40,
+            "old": 60,
+            "total": 100,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 10,
+            "name": "Wing key",
+            "coins": 35
+          }
+        },
+        "tidebell": {
+          "commands": 14,
+          "hp": [
+            162,
+            65,
+            54
+          ],
+          "reward": {
+            "xp": 75,
+            "old": 100,
+            "total": 175,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 11,
+            "name": "Tide pearl",
+            "coins": 75
+          }
+        }
+      },
+      "completed": true,
+      "coins": 295,
+      "bow": true,
+      "reload": true
+    }
+  ]
+}

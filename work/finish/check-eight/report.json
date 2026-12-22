@@ -1,0 +1,154 @@
+{
+  "sha256": "0679fb5dc3ce11bd974a59718b688e3cbf31bd7c7b897ba5de2540d13cc52662",
+  "alternate": false,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "slot": 8,
+      "pets": {
+        "nib": {
+          "games": 1,
+          "found": true,
+          "evolved": false
+        },
+        "purl": {
+          "games": 1,
+          "found": true,
+          "evolved": false
+        },
+        "loft": {
+          "games": 1,
+          "found": true,
+          "evolved": false
+        },
+        "sprig": {
+          "games": 1,
+          "found": false,
+          "evolved": false
+        },
+        "cinder": {
+          "games": 1,
+          "found": false,
+          "evolved": false
+        },
+        "dew": {
+          "games": 1,
+          "found": false,
+          "evolved": false
+        }
+      },
+      "coins": 1000,
+      "fights": {
+        "voyageWild10": {
+          "hp": [
+            105
+          ],
+          "commands": 4,
+          "pet": {
+            "id": "nib",
+            "name": "Nib",
+            "art": "nib",
+            "trick": "fetch",
+            "rank": 3,
+            "evolved": false,
+            "label": "Fetch",
+            "effect": "Add 3 tonics.",
+            "amount": 3,
+            "used": true,
+            "foe": 0,
+            "caller": 0
+          }
+        },
+        "voyageWild11": {
+          "hp": [
+            69,
+            147
+          ],
+          "commands": 6,
+          "pet": {
+            "id": "cinder",
+            "name": "Cinder",
+            "art": "cinder",
+            "trick": "blaze",
+            "rank": 2,
+            "evolved": false,
+            "label": "Blaze",
+            "effect": "39 fire damage to every foe.",
+            "amount": 39,
+            "used": true,
+            "foe": 0,
+            "caller": 0
+          }
+        },
+        "postmaster": {
+          "hp": [
+            27,
+            235
+          ],
+          "commands": 11,
+          "pet": {
+            "id": "loft",
+            "name": "Loft",
+            "art": "loft",
+            "trick": "pounce",
+            "rank": 3,
+            "evolved": false,
+            "label": "Pounce",
+            "effect": "60 damage to one foe.",
+            "amount": 60,
+            "used": true,
+            "foe": 0,
+            "caller": 0
+          }
+        }
+      },
+      "reloads": 5,
+      "visits": [
+        "desk",
+        "dew",
+        "gate",
+        "nib",
+        "find",
+        "east",
+        "find",
+        "gate",
+        "cabin",
+        "bag",
+        "lamp",
+        "lever",
+        "lever",
+        "tunnel",
+        "sprig",
+        "purl",
+        "lantern",
+        "door",
+        "find",
+        "clock",
+        "door",
+        "find",
+        "kettle",
+        "cinder",
+        "bench",
+        "supper",
+        "street",
+        "clock",
+        "loft",
+        "find",
+        "practice",
+        "station",
+        "train"
+      ],
+      "grants": {
+        "find_cutting": 40,
+        "find_red": 35,
+        "mailbag": 70,
+        "find_lane": 45,
+        "find_home": 50,
+        "find_platform": 80
+      },
+      "ending": true
+    }
+  ]
+}

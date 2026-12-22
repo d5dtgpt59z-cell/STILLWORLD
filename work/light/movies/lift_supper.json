@@ -1,0 +1,113 @@
+{
+  "id": "lift_supper",
+  "total": 296,
+  "fps": 24,
+  "title": "Still Warm",
+  "shots": [
+    [
+      "Establish · Still Warm",
+      54
+    ],
+    [
+      "Pip · 0",
+      67
+    ],
+    [
+      "What remains",
+      63
+    ],
+    [
+      "Pip · 2",
+      63
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      119,
+      "Pip",
+      "The soup went cold while we waited."
+    ],
+    [
+      124,
+      182,
+      "Venn",
+      "We can warm it up."
+    ],
+    [
+      187,
+      245,
+      "Pip",
+      "That’s what I wanted to hear."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "score",
+      "trim": 68,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          257,
+          0.72
+        ],
+        [
+          296,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 592000,
+    "peak": 0.3869283199310303,
+    "rms": 0.05988444426683281
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "6fb7cb9c380102bbbc1789981698e1a467aff0c2a93cd1b062b0912b93f15ff1",
+    "53": "3d86067be8a66dcd0c0151d02f520081950185aa7269a77d32fc6de7d9ff2f5b",
+    "54": "9456a964abd2ecdbc91b1d2dc702d011d04b77301659859a5b381c4a7a369e8f",
+    "87": "0bab79008a2eecfe02a1d1f326e77b413e3a8b27f3543163bb003ad2abcbd17d",
+    "120": "1b2e440127404d23dea69c6289de24856dae5d77b3a1102a92a184605b4d1b3c",
+    "121": "6e3d5a08ae015b9779221bdb5e05650614927196136a2a12bd00bc3c26f25d04",
+    "152": "ebb7daec5acb741971e1407bb53aeb5fcbcc30447a108905f39e5c03c4b68c1d",
+    "183": "0eeda7e46d69d306f340baaa538654ca46353700de08baef53397d6eb696f2cb",
+    "184": "2eab07bcad889a73f4f3bcbee3ad8dd2f59fd30838b7d0a1cf5d1af61ae63596",
+    "215": "ca6a5651e6e49d14b50783ce6980e5ddefcfdf88056694c31478e368ac945c39",
+    "246": "99003a508095db66fa712222dffcfc87b5fed92158d442b929ff3bd28f7273d6",
+    "247": "146036242e1eadecdd32caf6187988326ae88975005e123257d52f24f54906b3",
+    "271": "e86ba7b937bac55a8a048d8e0d5dcaf941880d56dd04c331ae6b631f967c5284",
+    "295": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.333333",
+      "nb_frames": "296"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.333000",
+      "nb_frames": "580"
+    }
+  ],
+  "sha256": "69804a02abc9ebe1169d555be4d22f2f95142d1d446da33b45f8aeaec1c8e453"
+}

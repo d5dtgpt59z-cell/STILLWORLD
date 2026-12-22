@@ -1,0 +1,46 @@
+{
+  "id": "pip",
+  "name": "Pip",
+  "role": "Mechanical postal courier",
+  "action": "Redirect",
+  "description": "Blue enamel, polished brass and a mailbag. Every delivery has a destination.",
+  "color": "#69acff",
+  "height": 53,
+  "palette": [
+    "#1d1121",
+    "#3e2126",
+    "#33284a",
+    "#63322b",
+    "#5c3d50",
+    "#a0352f",
+    "#874d33",
+    "#655678",
+    "#b06537",
+    "#a46c5b",
+    "#d58640",
+    "#c7957c",
+    "#eeac58",
+    "#deb290",
+    "#f9ce7c",
+    "#fcedb3"
+  ],
+  "profile": "left",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

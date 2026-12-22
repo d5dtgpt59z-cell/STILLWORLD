@@ -1,0 +1,49 @@
+{
+  "sha256": "de8d063147423288d07d201dda092091e147ac042ea345cdae506dc27ce666b5",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+        "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+      ],
+      "passed": false,
+      "clippedDisplay": true,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "separate": true,
+      "reloads": 5,
+      "wins": 14
+    }
+  ]
+}

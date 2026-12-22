@@ -1,0 +1,68 @@
+{
+  "id": "vow1",
+  "total": 288,
+  "fps": 24,
+  "title": "The Shore in Pencil",
+  "shots": [
+    [
+      "Chalk Head",
+      72
+    ],
+    [
+      "Between the shoals",
+      78
+    ],
+    [
+      "Another pair of eyes",
+      65
+    ],
+    [
+      "Leave it open",
+      73
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow1"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.384490966796875,
+    "rms": 0.054170278053108874
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "36": "ca80f9d43539414ab8a10660404431da407a7348e819041cc9a124e20fee8b82",
+    "71": "9122e94e14d133adbafe042da8c73c659be322664498a71118a7a5a83a5dbd53",
+    "72": "f78ebefc4cdd6b51613652932757e49478942ac47e7930394a126ff7853a7e39",
+    "111": "ea2f2c9e21015f0675b0a98c198a06ed295e2b5ac2f18f8142b337132ed53e84",
+    "149": "b997797d505f67a7dd7b5d849a5bce977875561cc435e1d751652c6290fcf03c",
+    "150": "09ef7956a28b0a984d0ef02f575de029b674eb22a8502bd01b2f4d6152c56928",
+    "182": "533498465904c90c70d6ccb5ebef35de9f0b7fb409f0d7328cfd72818acaf74b",
+    "214": "78d2cc68deac7641a7d09e37c2a0b6af35cce3e67745f205a9c380fc954d5556",
+    "215": "ec4d0fbe3928f7b7087e8293570c8a97961fe230dc28332113e8a51ecffe36f7",
+    "251": "d5eceb9f5df7448c4a702abae5ec5b1fe55b9590a15b97418fdec83b3c1a5e6b",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "58d64d86693a2e01ca59112a7e91cda6a60763c83104ba06b2e00f1b3f5c5831"
+}

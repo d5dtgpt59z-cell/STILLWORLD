@@ -1,0 +1,86 @@
+{
+  "cycles": 5,
+  "victories": [
+    {
+      "id": "stoker",
+      "mode": "wait",
+      "commands": 8,
+      "hp": [
+        238,
+        183,
+        160
+      ]
+    },
+    {
+      "id": "stoker",
+      "mode": "wait",
+      "commands": 7,
+      "hp": [
+        238,
+        183,
+        160
+      ]
+    },
+    {
+      "id": "stoker",
+      "mode": "wait",
+      "commands": 12,
+      "hp": [
+        119,
+        64,
+        104
+      ]
+    },
+    {
+      "id": "stoker",
+      "mode": "active",
+      "commands": 7,
+      "hp": [
+        238,
+        183,
+        160
+      ]
+    },
+    {
+      "id": "stoker",
+      "mode": "active",
+      "commands": 12,
+      "hp": [
+        119,
+        64,
+        104
+      ]
+    },
+    {
+      "id": "parasol",
+      "mode": "wait",
+      "commands": 7,
+      "hp": [
+        191,
+        136,
+        113
+      ]
+    },
+    {
+      "id": "coffin",
+      "mode": "wait",
+      "commands": 8,
+      "hp": [
+        156,
+        183,
+        78
+      ]
+    },
+    {
+      "id": "stoker",
+      "mode": "active",
+      "commands": 8,
+      "hp": [
+        238,
+        183,
+        160
+      ]
+    }
+  ],
+  "retries": true
+}

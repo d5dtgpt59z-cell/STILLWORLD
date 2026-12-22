@@ -1,0 +1,39 @@
+{
+  "browser": "chromium",
+  "sha256": "d179f912f495eef4cf5fe10655479b3fb46c68ae7fbd42fd774064c6059e52c2",
+  "route": {
+    "01-coast": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 221.20000000000073,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "02-market": {
+      "compass": true
+    },
+    "03-local": {
+      "compass": true
+    },
+    "04-fountain": {
+      "compass": true
+    },
+    "05-chart": {
+      "compass": true
+    },
+    "06-return": {
+      "compass": true
+    }
+  },
+  "errors": [
+    "Traceback (most recent call last):\n  File \"market\", line 146, in main\n  File \"market\", line 110, in sea\n  File \"market\", line 25, in position\n    self.check(self.d.get('district')=='street' and self.d['x']==before['x'] and self.d['y']==before['y'],'lost district')\n           ^^^^^^^^^^^^^^^^\nKeyError: 'x'\n"
+  ],
+  "version": "147.0.7727.15",
+  "passed": false,
+  "ticks": 135
+}

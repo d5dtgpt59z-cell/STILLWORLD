@@ -1,0 +1,44 @@
+{
+  "sha256": "10355eecdbe232225a77797e9dda46855ac350a2b8c1048dc4a9c9e8e52167e8",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "views": {
+        "default": 1,
+        "wide": 0,
+        "close": 2
+      },
+      "greeting": "Morrow! There’s a gentleman in my pantry wearing your coat.",
+      "repeat": "Beds are free while you’re out looking for the boat. Take the one\nby the window, away from the draught.",
+      "exited": true
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "errors": [],
+      "views": {
+        "default": 1,
+        "wide": 0,
+        "close": 2
+      },
+      "greeting": "Morrow! There’s a gentleman in my pantry wearing your coat.",
+      "repeat": "Beds are free while you’re out looking for the boat. Take the one\nby the window, away from the draught.",
+      "exited": true
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "errors": [],
+      "views": {
+        "default": 1,
+        "wide": 0,
+        "close": 2
+      },
+      "greeting": "Morrow! There’s a gentleman in my pantry wearing your coat.",
+      "repeat": "Beds are free while you’re out looking for the boat. Take the one\nby the window, away from the draught.",
+      "exited": true
+    }
+  ]
+}

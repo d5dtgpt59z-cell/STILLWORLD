@@ -1,0 +1,224 @@
+{
+  "count": 243,
+  "rows": [
+    [
+      "bridge",
+      "Survey",
+      0,
+      84,
+      1317
+    ],
+    [
+      "mine",
+      "North Star",
+      84,
+      156,
+      389
+    ],
+    [
+      "bridge",
+      "crush",
+      156,
+      243,
+      1066
+    ]
+  ],
+  "sounds": [
+    [
+      0,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      0.16666666666666666,
+      "begin",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      0.6666666666666666,
+      "impact",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0.508333333333334,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      0.6666666666666666,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 23,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      0.6666666666666666,
+      "status",
+      {
+        "foe": 0,
+        "target": -1,
+        "label": "Exposed \u00d73"
+      },
+      "bridge"
+    ],
+    [
+      1.4,
+      "reset",
+      {},
+      "mine"
+    ],
+    [
+      1.5666666666666667,
+      "begin",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      1.9833333333333334,
+      "impact",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      1.9833333333333334,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 43,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      2.6,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      2.6,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      3.183333333333333,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      3.183333333333333,
+      "damage",
+      {
+        "target": 1,
+        "foe": 0,
+        "guarded": false,
+        "damage": 92,
+        "down": false
+      },
+      "bridge"
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vow6",
+  "total": 288,
+  "fps": 24,
+  "title": "Property of Nobody",
+  "shots": [
+    [
+      "The bottom of the crate",
+      58
+    ],
+    [
+      "One for the pocket",
+      81
+    ],
+    [
+      "The next size down",
+      73
+    ],
+    [
+      "Anchor button",
+      76
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow6"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.277374267578125,
+    "rms": 0.044102878808629564
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "29": "e3e23036b0b21b8fde6ee53c6d22a467f2b354ec7e19129eaa4eccaecc175c2f",
+    "57": "c97ece905b5d403f719d63e531777a6dabd2940de33793d3b8b1e0d37adb4c09",
+    "58": "52604d78f3e3d70f60f085cc2a964fca7b708c191e6e9b745a2c0c411cd3f9b3",
+    "98": "e610d8929e3216ff93e2c503c9d6fc52d4ec0c328780bc53018b362c91332238",
+    "138": "8ae48a89855bbc0c356c4b6aa1a257c4408c526d131900729dbd8d7681c636ae",
+    "139": "15818236166b813501499ab75d257581478a8b9644ce87382b2cb5ffa7a09155",
+    "175": "36a0ca6b3be35843c6e087d5e89d3e53e30d29f625d5a1489f8033b90a7d8628",
+    "211": "b759243e4a242bdcd96a1334a88605d62581542cab934a6dcbc9c9c5bdca69e7",
+    "212": "156b1f4b9043b9ec8e0a06b229ad2baed8ac56bc3e543c02ab45c6d1c6930127",
+    "250": "86334a79eb7438410b0e4596c2f34f9067cb92408236da7f0ede82afd5ed0d52",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "3f7c7c0046bac80b11315e406a7e61a86e00ae1b3891aa4bfa1a6c577904f1b6"
+}

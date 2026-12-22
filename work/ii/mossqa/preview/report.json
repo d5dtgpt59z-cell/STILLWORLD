@@ -1,0 +1,18 @@
+{
+  "sha256": "48acf1c3c0c3465da1523afc54a9d062377c638fd63a323c3649d1386c4322e2",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "views": {
+        "default": 1,
+        "wide": 0,
+        "close": 2
+      },
+      "greeting": "Morrow! There’s a gentleman in my pantry wearing your coat.",
+      "repeat": "Beds are free while you’re out looking for the boat. Take the one\nby the window, away from the draught.",
+      "exited": true
+    }
+  ]
+}

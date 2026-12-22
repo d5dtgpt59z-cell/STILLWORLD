@@ -1,0 +1,26 @@
+   album,
+   turnPage(t,api,b,p,direction){
+     const count=pages(api,b,p).length;
+     return ((Math.floor(t/7)+direction+count)%count)*7+.4
+   },
+   credits(t,api,b,p){
+     const {c,im}=api,{type,banner,keys,paper,gold,mint,gradient}=MenuInk(c,im);
+     const roll=pages(api,b,p),index=Math.floor(t/7)%roll.length,phase=t%7;
+     const {art,title,line,after}=roll[index];
+     const plate=im['home_'+art]||im['plates/homes.png'];
+     c.save();c.fillStyle='#060416';c.fillRect(0,0,960,540);
+     c.globalAlpha=api.reduced?1:Math.min(1,phase*3,(7-phase)*2.4);
+     c.imageSmoothingEnabled=false;
+     c.drawImage(plate,0,0,960,540);
+     gradient(0,0,960,540,[[0,'#08031749'],[.41,'#08031700'],[.64,'#100820b0'],[.81,'#0b071ce9'],[1,'#060416']]);
+     type('STILLWORLD   /   THE ROAD HOME',43,33,gold,0,620,3);
+     type(String(index+1).padStart(2,'0')+'   /   '+roll.length,918,33,mint,1,140,2);
+     banner(title,480,365,54,paper,842,.5);
+     banner(line,480,410,29,paper,882,.5);
+     type(after,480,435,gold,.5,865);
+     c.globalAlpha=1;
+     keys([['A D','Pages'],['E','Visit Larkwell'],['N','New Game +'],['X','Title']],493);
+     c.restore()
+   }
+ }
+})();

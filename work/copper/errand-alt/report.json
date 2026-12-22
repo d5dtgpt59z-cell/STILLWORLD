@@ -1,0 +1,16 @@
+{
+  "sha256": "a3a3e30ee9edd14f4d22c63db2909bf8d6db6b0320af2615a1b242ce399db42d",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "priorBoots": true,
+      "reloads": 2,
+      "delivered": true,
+      "stage": "copper",
+      "room": "cwPump",
+      "xp": 90
+    }
+  ]
+}

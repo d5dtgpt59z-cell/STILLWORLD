@@ -1,0 +1,40 @@
+{
+  "sha256": "8c777c85eac5c793cb22441b0caa59ba9e3d7a774ccb21cada46d1a7e2c9fee2",
+  "alternate": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "slot": 8,
+      "pets": {},
+      "coins": 640,
+      "fights": {},
+      "reloads": 2,
+      "visits": [
+        "gate",
+        "cabin",
+        "lamp",
+        "lever",
+        "lever",
+        "tunnel",
+        "door",
+        "clock",
+        "door",
+        "bench",
+        "supper",
+        "street",
+        "clock",
+        "bell",
+        "parcel",
+        "box",
+        "station",
+        "train"
+      ],
+      "grants": {
+        "manifest": 125
+      },
+      "ending": true
+    }
+  ]
+}

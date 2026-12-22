@@ -1,0 +1,133 @@
+{
+  "id": "lift_field",
+  "total": 440,
+  "fps": 24,
+  "title": "Those Who Came Up",
+  "shots": [
+    [
+      "Establish · Those Who Came Up",
+      54
+    ],
+    [
+      "Venn · 0",
+      68
+    ],
+    [
+      "What remains",
+      67
+    ],
+    [
+      "Listen",
+      29
+    ],
+    [
+      "Venn · 2",
+      63
+    ],
+    [
+      "Pip · 3",
+      110
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      120,
+      "Venn",
+      "All these stones have the same date."
+    ],
+    [
+      125,
+      187,
+      "Pip",
+      "Read the little line at the bottom."
+    ],
+    [
+      221,
+      279,
+      "Venn",
+      "“Everyone who came up alive.”"
+    ],
+    [
+      284,
+      389,
+      "Pip",
+      "They put their names here so the\nnext town would trust the lift."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "score",
+      "trim": 12,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          401,
+          0.72
+        ],
+        [
+          440,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 880000,
+    "peak": 0.3869283199310303,
+    "rms": 0.053956268970278505
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "42d82dda43504ba5e81c4b20522c0909bd19f56e7892d3b0d99b7d673720e7d1",
+    "53": "ece348b4712e6fa9ae9a8ceafd89eb02856b21d2cf6808c484afad684cfe0048",
+    "54": "fe8c481903e34ce357da224ba47d3d5cff9431d90b26707ce0dbf338db47d873",
+    "88": "bef31c2455360db331fa8b6c10e54c2a8804cd81204d1dbc95fddfaa1a1a7753",
+    "121": "e5cf1b22ca1009f0a6736c25ecdb0e58527fe1473298a40b6ee35e9d53a4eef2",
+    "122": "c31ab625bafb3b9320fb62719bf9b0b0efee37ef264661d8c58b6f896f2b215b",
+    "155": "331bbae4927fea588848d65d18e0a21c352dbdda47fd7afcb566a7cce5bbd174",
+    "188": "6a600db888291c0f78d47c4aee44be5f242086dc7034b36ed2dbb4a699455d08",
+    "189": "07d34b4ac7d8c656b9187e6669dad6c7102509e412895b2e1a5042c947977e66",
+    "203": "a051dd170b6973604c8c21ef26554b93ff740eec7d314b083d496cc621edfec0",
+    "217": "1261608c6a35b9600e2138b1dc454ced76ef94cfe3d2c4c1a1aedf1f9890a034",
+    "218": "fe8c481903e34ce357da224ba47d3d5cff9431d90b26707ce0dbf338db47d873",
+    "249": "d3df7f56fb62256e46a6e96eee6308d377f926c224c1c1a9d1c5db3e9eb4e342",
+    "280": "ef67852896504931422fe85469152f0021d6e39c3cee1f40a123be0eda75e750",
+    "281": "90bc11a4e35150fe335dfaa206a5eaf8f2369f2fd06c023304aa73743e217d36",
+    "336": "c8cd2c09ba09f386eba58b364eb5fde327eafe543708600e3dc767dcd661eca1",
+    "390": "88889214501f495f248a65a29b4f42c3228bb0cb364f6b307d089e7fe2a1c9fe",
+    "391": "6680fc8e53d5db90ec983e53bcdb8f7afa6bed2f37bf47bb5483304c7c958fcb",
+    "415": "c9c34ecbebfa61865ceae36f2c4ec081cc907c3782eeb1cc2b7428a4b148012e",
+    "439": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "18.333333",
+      "nb_frames": "440"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "18.333000",
+      "nb_frames": "861"
+    }
+  ],
+  "sha256": "0bae3746d821c6e46ac5640c185a73cfa384563844efc888f78f982163e60571"
+}

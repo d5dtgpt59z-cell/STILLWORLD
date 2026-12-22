@@ -1,0 +1,41 @@
+ // The street board and the shelter register are separate from the lamp.
+ // An intact pre-flood light can guide a family back, but cannot find them.
+ const notices={
+   bay:['Nettie','Blue thread around her thumb. Last seen mending the packet nets.','The blue thread is tied to my bunk. My sister will know it.'],
+   rill:['Tom','Lost at the packet stairs. He carries a sack of sour oranges.','We ate the oranges. My sister can have all the seeds.'],
+   city:['Elin','Please ask the sorting crew. She was on the lower canal boat.','We climbed out through the parcel hatch. Tell my fathers I can swim now.'],
+   works:['Ash','My son was taking coal up to the mill when the bridge went.','The mill is empty. I wheeled the coal round to the stoves here.'],
+   wood:['Sedge','My little brother left a trail of white caps. The trail ends at the water.','I ran out of mushrooms. Will you tell my sister?'],
+   lane:['Ada','Grandmother went out to take down the flags. She wears a red scarf.','My scarf is on the bell rope. My grandson will recognise it.'],
+   abbey:['Rue','She went to collect the washing. My daughter signs with her left hand.','A handprint in blue ink. Under it, a little drawing of a clothesline.'],
+   sky:['Tern','My husband was cleaning the mirror. His lunch is still on the sill.','Tell him I saved our little mirror. He can shave when I get back.'],
+   quay:['Kitty','Two plaits, one ribbon. My niece went looking for the market boat.','I tied my ribbon to the mooring. I can see it from here.'],
+   pilgrim:['Gil','My father took the wrong train at the split. He can’t read the boards.','I can hear my girl calling the stops when it gets quiet here.']
+ };
+ function notice(r,d,b){
+   const [name,missing,reply]=notices[r.id],seen=has(r,'search'),found=has(r,'reply'),home=has(r,'home');
+   if(home){
+     const goods=TrailGrowth.catalog(p),kind=['bay','wood','abbey','lane','pilgrim'].includes(r.id)?'armor':'weapon';
+     const lot=d==='room'?6:goods.filter(i=>TrailGrowth.wares[i].kind===kind).pop();
+     const item=TrailGrowth.wares[lot];
+     return api.choose(name+' • Relief stall',[b.view,item.name+'   '+item.price+' coins','Leave'],i=>{
+       if(!i)return api.localLine(b.view,b.scene);
+       if(i!==1)return;
+       const reason=TrailGrowth.canBuy(p,lot);
+       if(reason)return api.localLine(name,reason);
+       if(TrailGrowth.buy(p,lot)){api.fx('coin');api.checkpoint();api.localLine(name,item.name+' packed. '+item.info)}
+     })
+   }
+   if(!seen&&d==='room')return api.localLine(b.view,b.scene);
+   if(d==='room'){
+     api.mark(key(r,'reply'));
+     return api.localLine(name,reply+' Take this to the notice board outside.')
+   }
+   if(!found){
+     api.mark(key(r,'search'));
+     return api.localLine('Missing • '+name,missing+' Check the register in '+r.room+'.')
+   }
+   if(!b.lit)return api.localLine('Shelter pass','The way back is too dark. Repair the lamp, then leave the reply here.');
+   api.mark(key(r,'home'),{familyPost:true});api.fx('chest');
+   api.localLine(name,'I saw the lamp from the shelter! We’re together again. We’ll sell spare gear here and tonics inside.')
+ }

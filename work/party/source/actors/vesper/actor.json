@@ -1,0 +1,46 @@
+{
+  "id": "vesper",
+  "name": "Vesper",
+  "role": "Insectoid musician",
+  "action": "Resonance",
+  "description": "A winged musician who answers the world in harmonics.",
+  "color": "#97d994",
+  "height": 78,
+  "palette": [
+    "#1c1325",
+    "#2a213b",
+    "#482b32",
+    "#463652",
+    "#683f3d",
+    "#6f575c",
+    "#925740",
+    "#8f7265",
+    "#ba7a50",
+    "#a88c7a",
+    "#6ba79e",
+    "#d89e64",
+    "#c2a593",
+    "#d3c1a6",
+    "#efc083",
+    "#f8ddaa"
+  ],
+  "profile": "right",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

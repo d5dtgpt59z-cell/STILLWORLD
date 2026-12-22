@@ -1,0 +1,77 @@
+{
+  "sha256": "4491d18eace72933861baa3cc504e67ce593060f6354a767d89fe7acd10e0e03",
+  "tests": [
+    {
+      "browser": "chromium",
+      "reduced": true,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "chromium",
+      "reduced": false,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "reduced": true,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "reduced": false,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "firefox",
+      "reduced": true,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "firefox",
+      "reduced": false,
+      "exits": [
+        "pump",
+        "trestle",
+        "seam"
+      ],
+      "reloads": 2,
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

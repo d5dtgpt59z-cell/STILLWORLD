@@ -1,0 +1,198 @@
+{
+  "image": "battle.png",
+  "width": 640,
+  "height": 288,
+  "cell": [
+    160,
+    144
+  ],
+  "columns": 4,
+  "rows": 2,
+  "pivot": [
+    80,
+    134
+  ],
+  "frames": [
+    {
+      "name": "ready",
+      "x": 0,
+      "y": 0,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 56,
+        "y": 50,
+        "w": 58,
+        "h": 84
+      },
+      "flipSource": false
+    },
+    {
+      "name": "guard",
+      "x": 160,
+      "y": 0,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 55,
+        "y": 66,
+        "w": 61,
+        "h": 68
+      },
+      "flipSource": false
+    },
+    {
+      "name": "recoil",
+      "x": 320,
+      "y": 0,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 42,
+        "y": 53,
+        "w": 77,
+        "h": 81
+      },
+      "flipSource": false
+    },
+    {
+      "name": "down",
+      "x": 480,
+      "y": 0,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 37,
+        "y": 86,
+        "w": 86,
+        "h": 48
+      },
+      "flipSource": false
+    },
+    {
+      "name": "windup",
+      "x": 0,
+      "y": 144,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 45,
+        "y": 55,
+        "w": 77,
+        "h": 79
+      },
+      "flipSource": false
+    },
+    {
+      "name": "signature",
+      "x": 160,
+      "y": 144,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 45,
+        "y": 53,
+        "w": 101,
+        "h": 81
+      },
+      "flipSource": false
+    },
+    {
+      "name": "recover",
+      "x": 320,
+      "y": 144,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 46,
+        "y": 70,
+        "w": 83,
+        "h": 64
+      },
+      "flipSource": false
+    },
+    {
+      "name": "victory",
+      "x": 480,
+      "y": 144,
+      "w": 160,
+      "h": 144,
+      "art": {
+        "x": 49,
+        "y": 48,
+        "w": 62,
+        "h": 86
+      },
+      "flipSource": false
+    }
+  ],
+  "clips": {
+    "skill": {
+      "frames": [
+        0,
+        4,
+        5,
+        6,
+        0
+      ],
+      "ms": [
+        480,
+        270,
+        175,
+        270,
+        475
+      ],
+      "loop": false
+    },
+    "guard": {
+      "frames": [
+        0,
+        1,
+        0
+      ],
+      "ms": [
+        450,
+        740,
+        420
+      ],
+      "loop": false
+    },
+    "hit": {
+      "frames": [
+        0,
+        2,
+        0
+      ],
+      "ms": [
+        540,
+        220,
+        440
+      ],
+      "loop": false
+    },
+    "fall": {
+      "frames": [
+        0,
+        2,
+        3
+      ],
+      "ms": [
+        500,
+        210,
+        1200
+      ],
+      "loop": false
+    },
+    "win": {
+      "frames": [
+        0,
+        7
+      ],
+      "ms": [
+        600,
+        1200
+      ],
+      "loop": false
+    }
+  }
+}

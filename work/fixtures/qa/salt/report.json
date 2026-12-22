@@ -1,0 +1,17 @@
+{
+  "sha256": "e52d8d77c6df00c4376ca40c26442b1756dab8bfda80ef06735483588d2aa401",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "visited": [
+        "pilgrim",
+        "saltmead",
+        "oven",
+        "capstan",
+        "lowerBell"
+      ]
+    }
+  ]
+}

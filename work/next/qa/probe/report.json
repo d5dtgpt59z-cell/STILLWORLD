@@ -1,0 +1,30 @@
+{
+  "sha256": "db1e26c20b9b1fd3abe4fef839a57ef25405019267e33909001008a8077f8218",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "labels": [
+        "Read the tide book under the clock.",
+        "Was Dad on the ferry? The orchard overlooks the bay.",
+        "Did Dad escape? Ask the courier by the lighthouse.",
+        "The mail skiff may have a message from Dad.",
+        "Show the ticket to Pip at the sorting shed.",
+        "Give Pip the time of the last bell.",
+        "Take the lower road south, then east to Redpost.",
+        "Go north through the arch. Turn east at the crossroads.",
+        "Pull the red rope to the right of the clock.",
+        "Head to Redpost   \u00b7   east   \u00b7   Y   Map",
+        "Check the passenger list at Lantern Bay.",
+        "Take the stairs down to Lantern Bay.",
+        "Climb the striped lighthouse to the west.",
+        "Set the dial at the desk.",
+        "Head to Lantern Bay   \u00b7   west   \u00b7   Y   Map",
+        "Take the south stairs to the post road.",
+        "Use A and D to find Venn\u2019s home. Press E to inspect.",
+        "Check the passenger list on the eastern pier."
+      ]
+    }
+  ]
+}

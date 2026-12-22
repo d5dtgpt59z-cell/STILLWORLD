@@ -1,0 +1,155 @@
+{
+  "htmlHash": "c8b44a804e3fe4cbc9be1afa206507621345cf3469f4d62c6fe3e96c7fd54b8a",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "cases": [
+        {
+          "case": "normal",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "normal",
+          "kind": "ray",
+          "zoom": 2
+        },
+        {
+          "case": "normal",
+          "kind": "parasol",
+          "zoom": 0
+        },
+        {
+          "case": "skip",
+          "kind": "ray",
+          "zoom": 1
+        },
+        {
+          "case": "reduced",
+          "kind": "parasol",
+          "zoom": 2
+        },
+        {
+          "case": "walk",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "growth",
+          "kind": "coffin",
+          "zoom": 1,
+          "links": [
+            "Northbound",
+            "Star Mail",
+            "Round Trip"
+          ],
+          "xp": 30,
+          "loot": "Shrine bell",
+          "level": 2,
+          "reload": true
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "cases": [
+        {
+          "case": "normal",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "normal",
+          "kind": "ray",
+          "zoom": 2
+        },
+        {
+          "case": "normal",
+          "kind": "parasol",
+          "zoom": 0
+        },
+        {
+          "case": "skip",
+          "kind": "ray",
+          "zoom": 1
+        },
+        {
+          "case": "reduced",
+          "kind": "parasol",
+          "zoom": 2
+        },
+        {
+          "case": "walk",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "growth",
+          "kind": "coffin",
+          "zoom": 1,
+          "links": [
+            "Northbound",
+            "Star Mail",
+            "Round Trip"
+          ],
+          "xp": 30,
+          "loot": "Shrine bell",
+          "level": 2,
+          "reload": true
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "cases": [
+        {
+          "case": "normal",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "normal",
+          "kind": "ray",
+          "zoom": 2
+        },
+        {
+          "case": "normal",
+          "kind": "parasol",
+          "zoom": 0
+        },
+        {
+          "case": "skip",
+          "kind": "ray",
+          "zoom": 1
+        },
+        {
+          "case": "reduced",
+          "kind": "parasol",
+          "zoom": 2
+        },
+        {
+          "case": "walk",
+          "kind": "coffin",
+          "zoom": 1
+        },
+        {
+          "case": "growth",
+          "kind": "coffin",
+          "zoom": 1,
+          "links": [
+            "Northbound",
+            "Star Mail",
+            "Round Trip"
+          ],
+          "xp": 30,
+          "loot": "Shrine bell",
+          "level": 2,
+          "reload": true
+        }
+      ]
+    }
+  ]
+}

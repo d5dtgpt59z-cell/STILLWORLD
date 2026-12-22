@@ -1,0 +1,49 @@
+- [x] 1. CREATE A PLAYABLE CHILDHOOD PROLOGUE
+- [x] 2. REWRITE AND STRENGTHEN THE OPENING HOURS
+- [x] 3. MAKE THE ARCHIVE AN UNSETTLING PRESENCE
+- [x] 4. EXPAND HUSH INTO A SIGNATURE CHARACTER
+- [x] 5. GIVE EVERY TRAVELER A DEFINING EMOTIONAL ARC
+- [x] 6. MAKE THE MIDPOINT CATASTROPHE DEVASTATING
+- [x] 7. CREATE A TRANSFORMED SECOND-HALF WORLD
+- [x] 8. EXPAND PIP’S SEVEN DELIVERIES
+- [x] 9. TRANSFORM THE LANDSHIP AND AIRSHIP INTO A HOME
+- [x] 10. EXPAND THE UNDERWORLD AND ARCHIVE HISTORY
+- [x] 11. REBUILD THE FINAL CONFRONTATION
+- [x] 12. PRESERVE AND EXPAND THE SEVEN HOUSEHOLDS
+- [x] 13. CREATE A PERSONALIZED EPILOGUE
+- [x] 14. CREATE AN ORIGINAL MUSICAL IDENTITY
+- [x] 15. PRODUCE NEW CINEMATIC ASSETS
+- [x] 01. Childhood in Larkwell.
+- [x] 02. The clock seven minutes fast.
+- [x] 03. The unfinished melody.
+- [x] 04. Adult Venn returns.
+- [x] 05. Larkwell is gone.
+- [x] 06. The first preservation anomaly.
+- [x] 07. Pip’s undelivered letter.
+- [x] 08. Hush’s first appearance.
+- [x] 09. The Archive remembers the war.
+- [x] 10. The discovery of the return requests.
+- [x] 11. One good evening.
+- [x] 12. The world breaks.
+- [x] 13. Pip wakes alone.
+- [x] 14. Seven envelopes.
+- [x] 15. Venn signs for himself.
+- [x] 16. Sable’s missing settlement.
+- [x] 17. Morrow’s memories.
+- [x] 18. Orrik’s confession.
+- [x] 19. Vesper hears the drowned voices.
+- [x] 20. Noll returns the belongings.
+- [x] 21. Hush accepts delivery.
+- [x] 22. The reunited crew.
+- [x] 23. The landship’s first flight.
+- [x] 24. The truth beneath the Spindle.
+- [x] 25. The Archive awakens.
+- [x] 26. The mechanical heart.
+- [x] 27. The last instruction.
+- [x] 28. Seven household replies.
+- [x] 29. One more minute.
+- [x] 30. Two knocks.
+- [x] 31. The morning shift.
+- [x] 32. The completed melody.
+- [x] 33. The first tick.
+- [x] 34. Personalized illustrated credits.

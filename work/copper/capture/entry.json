@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "stage": "copper",
+  "grove": null,
+  "flags": {
+    "coastStop": true,
+    "bayArrival": true,
+    "pip": true,
+    "ferry": true,
+    "boats": true,
+    "briefed": true,
+    "joined": true,
+    "taken": false,
+    "saw_ray": true,
+    "saw_coffin": true,
+    "eastStop": true,
+    "saw_parasol": true,
+    "bridgeIntro": true,
+    "bridgeWon": true,
+    "pouch": true,
+    "northStop": true,
+    "worksArrival": true,
+    "supper": true,
+    "cart": true,
+    "forge": true,
+    "wheel": true,
+    "mill": true,
+    "brake": true
+  },
+  "seed": 2488377632,
+  "tide": {
+    "read": true,
+    "solved": true,
+    "heard": true
+  },
+  "elapsed": 0,
+  "pos": null,
+  "growth": {
+    "xp": 90,
+    "steps": 1,
+    "bag": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "gear": [
+      -1,
+      -1,
+      -1
+    ],
+    "skills": [
+      0,
+      0,
+      0
+    ],
+    "clears": {
+      "bridge": "bridge"
+    },
+    "coins": 40
+  },
+  "copper": {
+    "room": "cwHall",
+    "seen": {
+      "cwHall": true
+    },
+    "devices": {},
+    "valves": 0,
+    "stoker": false,
+    "cooled": false,
+    "x": 415,
+    "y": 363,
+    "dir": "N"
+  }
+}

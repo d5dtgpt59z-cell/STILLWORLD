@@ -1,0 +1,30 @@
+[
+  {
+    "ch": "1",
+    "stops": 5,
+    "min": 104.2,
+    "critical": [
+      "start",
+      "landing"
+    ],
+    "junctions": 13,
+    "walks": 148,
+    "turns": 3730,
+    "dist": 9139,
+    "corridors": 15
+  },
+  {
+    "ch": "16",
+    "stops": 5,
+    "min": 175.9,
+    "critical": [
+      "lever",
+      "landing"
+    ],
+    "junctions": 14,
+    "walks": 170,
+    "turns": 4090,
+    "dist": 10020,
+    "corridors": 19
+  }
+]

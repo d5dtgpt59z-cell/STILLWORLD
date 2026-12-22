@@ -1,0 +1,156 @@
+{
+  "sha256": "dc1b5ac5a251e9df7387d3a84ee375f790b4accaed582abe42da46f8ab4f01b1",
+  "alternate": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "transfers": [
+        {
+          "stage": "sound",
+          "slot": 2,
+          "choices": {
+            "ferryNorth": false,
+            "boots": true,
+            "picnic": true
+          },
+          "growth": {
+            "xp": 0,
+            "bag": [
+              0,
+              1,
+              2
+            ],
+            "gear": [
+              2,
+              -1,
+              -1,
+              -1
+            ],
+            "skills": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "clears": {},
+            "coins": 200,
+            "stock": 1,
+            "trades": [
+              1,
+              7,
+              2,
+              -1
+            ],
+            "lineup": [
+              3,
+              1,
+              2
+            ],
+            "pack": [
+              1
+            ],
+            "weapon": [
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "armor": [
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "chapter2": true,
+            "grants": {
+              "pantry": 35,
+              "ferry": 25,
+              "lostPost": 45,
+              "names": 35
+            },
+            "voyage": 3
+          },
+          "reload": true
+        },
+        {
+          "stage": "cantor",
+          "slot": 2,
+          "choices": {
+            "bowFirst": false,
+            "findTicket": true
+          },
+          "growth": {
+            "xp": 0,
+            "bag": [
+              0,
+              1,
+              2
+            ],
+            "gear": [
+              2,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "skills": [
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "clears": {},
+            "coins": 280,
+            "stock": 1,
+            "trades": [
+              1,
+              7,
+              2,
+              -1,
+              8
+            ],
+            "lineup": [
+              4,
+              1,
+              2
+            ],
+            "pack": [
+              1,
+              7
+            ],
+            "weapon": [
+              -1,
+              -1,
+              -1,
+              0,
+              1
+            ],
+            "armor": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "chapter2": true,
+            "grants": {
+              "pantry": 35,
+              "ferry": 25,
+              "lostPost": 45,
+              "names": 35,
+              "ticket": 45,
+              "gauge": 65
+            },
+            "voyage": 4
+          },
+          "reload": true
+        }
+      ],
+      "independent": true,
+      "reload": true
+    }
+  ]
+}

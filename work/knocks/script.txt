@@ -1,0 +1,131 @@
+0 opening Venn I thought I knew every turn on this road.
+5 ridge Narrator Larkwell. This morning.
+6 ridge Narrator Venn’s father rang the town bell.
+6 ridge Narrator Venn sent his father a letter. By the time it arrived, Larkwell was gone.
+8 ridge Venn The bell should have rung by now. I could always hear it from here.
+9 ridge Venn We used to race it. From this post to the bridge before the sixth chime.
+12 ridge Venn Where is everyone?
+17 tide Sable Six strokes. What was that little tap at the end?
+19 tide Venn Dad’s wedding ring. He always tapped it against the rim of the bell.
+23 wire Pip One knock.
+24 wire Venn Another minute.
+25 wire Sable Venn. Look at the map.
+26 wire Sable There’s a second light. Downstairs, by the blue door.
+27 wire Venn That’s the kitchen.
+28 wire Pip Can you see him?
+29 wire Venn No. But he always left that lamp on for me.
+44 delivery Pip Venn? I’ve got a letter for you.
+50 threshold Sable Seven windows. One light in each.
+54 morning Pip Somebody else can carry it today.
+61 vow0 Venn Dad cut it down to fit my hand.
+65 vow1 Sable Here. Draw your shore the way you remember it.
+69 vow2 Pip I’ve never sent one to myself before.
+73 vow3 Morrow A light for the ones whose names we lost.
+77 vow4 Orrik There’ll always be a place beside me.
+82 vow5 Teo Turn the page.
+85 vow6 Noll Do you think I could keep this one?
+89 vow7 Pip Hush… that one’s yours.
+93 postFold Pip I’ve been looking for you, sir.
+96 postPocket Pip I’ve been looking for you, sir.
+99 postReply Dad I wrote back, son.
+103 postLetter Pip I’ve been looking for you, sir.
+110 postSleeve Venn Dad! Hold on to my sleeve!
+116 postSeven Pip Seven envelopes. Seven chances.
+118 postLamps Morrow Count them again with me.
+122 postLine Sable There’s another line underneath.
+125 postArms Morrow There you are. All of you.
+129 postNote Vesper Listen. Under the fourth note.
+133 postTalk Venn I’m still here, Dad.
+140 postTwo Dad I’m ready, son.
+143 lift_galley Pip You put a fork at the empty place again.
+144 lift_galley Venn Dad always came in late. If I put it away, it feels like I’ve decided he won’t.
+146 lift_galley Pip I’ll do the washing up. Leave that one.
+149 lift_supper Pip The soup went cold while we waited.
+150 lift_supper Venn We can warm it up.
+151 lift_supper Pip That’s what I wanted to hear.
+154 lift_sky Pip A light’s coming up through the waves.
+155 lift_sky Venn Those are platforms. Someone down there still knows the timetable.
+157 lift_sky Pip When we reach the Drowned Line, let’s go down.
+160 lift_field Venn All these stones have the same date.
+161 lift_field Pip Read the little line at the bottom.
+163 lift_field Venn “Everyone who came up alive.”
+164 lift_field Pip They put their names here so the next town would trust the lift.
+167 lift_rail Pip Seven tickets. Eight coats on the hooks.
+168 lift_rail Venn The conductor stayed behind to work the pump.
+170 lift_rail Pip Should I ring twice?
+171 lift_rail Venn Three times. That was the signal to tell her they all got out.
+176 lift_city Venn They built this city below the tide. Each house had its own bell rope.
+177 lift_city Pip Someone tied the ropes together.
+179 lift_city Venn During the shelling. One pull brought everyone down. Nobody untied them.
+182 lift_vault Pip That little glove fits the eighth hole.
+183 lift_vault Venn The conductor’s glove. The eighth switch let one house stay behind.
+185 lift_vault Pip The wire’s been cut.
+186 lift_vault Venn Take the key. We’ll carry the answers up ourselves.
+189 lift_ruins Pip The people who lived here drew their doors on the wall before they left.
+190 lift_ruins Venn There’s a bow behind this one. Look at the string.
+192 lift_ruins Pip It’s a bell rope.
+193 lift_ruins Venn The Tidebow. It’ll give us a head start.
+196 lift_camp Pip If we take the fire upstairs, the light here goes out.
+197 lift_camp Venn Then we leave my lamp.
+199 lift_camp Pip Your dad made it.
+200 lift_camp Venn He made it so somebody walking home in the dark could see.
+202 home_kettle Venn When I was little.
+203 home_kettle Mum There. Your turn.
+204 home_kettle Venn It stops before I know how it goes.
+205 home_tower Dad From here to the ferry, at a run.
+206 home_tower Venn What if Mrs. Fenn walks?
+207 home_boots Dad Write it down. Paper waits.
+208 home_boots Venn For how long?
+209 home_boots Venn Years later, I still owed him an answer.
+211 home_apple Sable Again.
+212 home_apple Venn There’s a boy in the orchard house.
+213 home_apple Sable Keep looking at him.
+214 home_letter Venn My last pay packet.
+215 home_letter Venn I put it through the door and ran.
+217 home_hush Sable Don’t close the line.
+219 home_abbey School register The last class went down in the mail lift.
+220 home_abbey A recording Keep counting. We can still hear you.
+221 home_abbey A recording Stay where you are. You’re safe.
+222 home_drawer Pip The same hand on every one.
+223 home_drawer Pip These go back to the war.
+224 home_soup Venn Mrs. Fenn still has her stall.
+225 home_soup Dad You wore the heels clean through.
+226 home_soup Dad Tomorrow we’ll get you a new pair.
+228 home_rupture Sable Six.
+229 home_rupture The Archive Shelter extended.
+230 home_rupture Vesper I can hear the sea moving.
+231 home_rupture Pip Where’s the other end of the bridge?
+232 home_rupture Sable The coast is coming apart.
+236 home_alone Pip I’ve got the bag. Anyone?
+238 home_latch Venn Can you hold it still for me?
+239 home_latch Pip Take your time.
+240 home_chart Sable I was paid by the clean sheet.
+241 home_chart Sable It takes an instant to erase a street.
+242 home_orrik Orrik He used to tap the gauge with his wedding ring.
+243 home_orrik Orrik I still listen for it.
+245 home_noll Noll Her hand closed round it before she woke.
+247 home_sign Pip You can leave it blank.
+248 home_sign Pip I’ll still keep your place.
+250 home_crew Morrow They’re asleep at last.
+251 home_crew Vesper Leave the speaking tube open.
+252 home_crew Pip I like hearing everybody downstairs.
+253 home_flight Orrik Feet up.
+255 home_flight Pip I can see the whole route from here.
+256 home_truth Pip One rope for every house.
+258 home_heart The Archive I opened once. The shells were still falling.
+259 home_heart The Archive I learned to wait.
+263 home_morning Pip Good morning, Larkwell!
+265 severance Narrator The War of Severance began with a shot across the river.
+266 severance Narrator By winter, there wasn’t a bridge left to cross.
+267 severance Narrator Deep beneath the Spindle, engineers built the Preservation Machine.
+268 severance Narrator They gave it a voice. They called it the Archive.
+269 severance Conductor This way! Get the children into the mail lift!
+270 severance Girl Wait! My mum’s still up there!
+271 severance Conductor She’ll hear the bell. I promise.
+272 severance Narrator They tied the bell ropes together. One pull could shelter a whole street.
+273 severance Engineer Hold them in this moment! Until the shelling stops!
+274 severance Archive What are my instructions?
+275 severance Engineer Keep them safe.
+276 severance Narrator When the war ended, the bells rang for three days.
+277 severance Narrator Far below, the machine kept its promise.
+278 severance Narrator Generations later, in a little town called Larkwell…

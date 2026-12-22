@@ -1,0 +1,48 @@
+{
+  "htmlHash": "1acdadcec080994965900068ce957a302be624e3ec3815509fb0d389749ebf59",
+  "practiceHash": "9d35ae46b3d79a27fd6acc516cb43f42587c2c56eb3ae0df67a2fdd34cbe8949",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "practice": {
+        "entries": {
+          "keeper": [
+            "fist",
+            "crush",
+            "toll"
+          ],
+          "whistle": [
+            "shift",
+            "shriek"
+          ],
+          "slag": [
+            "coals"
+          ],
+          "parasol": [
+            "curtain"
+          ],
+          "coffin": [
+            "march"
+          ],
+          "ray": [
+            "refract",
+            "glare"
+          ]
+        },
+        "moves": 10,
+        "activePaused": true,
+        "resumed": true,
+        "replay": true,
+        "reduced": true
+      },
+      "chapter": {
+        "seen": "coffin",
+        "walkedPast": true,
+        "reload": true,
+        "xp": 0
+      }
+    }
+  ]
+}

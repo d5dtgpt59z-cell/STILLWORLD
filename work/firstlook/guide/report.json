@@ -1,0 +1,132 @@
+{
+  "htmlHash": "1acdadcec080994965900068ce957a302be624e3ec3815509fb0d389749ebf59",
+  "practiceHash": "852ea32dda873920436a696068d9b7d731b79032cee12b2ffc54f654704c197a",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "practice": {
+        "entries": {
+          "keeper": [
+            "fist",
+            "crush",
+            "toll"
+          ],
+          "whistle": [
+            "shift",
+            "shriek"
+          ],
+          "slag": [
+            "coals"
+          ],
+          "parasol": [
+            "curtain"
+          ],
+          "coffin": [
+            "march"
+          ],
+          "ray": [
+            "refract",
+            "glare"
+          ]
+        },
+        "moves": 10,
+        "activePaused": true,
+        "resumed": true,
+        "replay": true,
+        "reduced": true
+      },
+      "chapter": {
+        "seen": "coffin",
+        "walkedPast": true,
+        "reload": true,
+        "xp": 0
+      }
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "errors": [],
+      "practice": {
+        "entries": {
+          "keeper": [
+            "fist",
+            "crush",
+            "toll"
+          ],
+          "whistle": [
+            "shift",
+            "shriek"
+          ],
+          "slag": [
+            "coals"
+          ],
+          "parasol": [
+            "curtain"
+          ],
+          "coffin": [
+            "march"
+          ],
+          "ray": [
+            "refract",
+            "glare"
+          ]
+        },
+        "moves": 10,
+        "activePaused": true,
+        "resumed": true,
+        "replay": true,
+        "reduced": true
+      },
+      "chapter": {
+        "seen": "coffin",
+        "walkedPast": true,
+        "reload": true,
+        "xp": 0
+      }
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "errors": [],
+      "practice": {
+        "entries": {
+          "keeper": [
+            "fist",
+            "crush",
+            "toll"
+          ],
+          "whistle": [
+            "shift",
+            "shriek"
+          ],
+          "slag": [
+            "coals"
+          ],
+          "parasol": [
+            "curtain"
+          ],
+          "coffin": [
+            "march"
+          ],
+          "ray": [
+            "refract",
+            "glare"
+          ]
+        },
+        "moves": 10,
+        "activePaused": true,
+        "resumed": true,
+        "replay": true,
+        "reduced": true
+      },
+      "chapter": {
+        "seen": "coffin",
+        "walkedPast": true,
+        "reload": true,
+        "xp": 0
+      }
+    }
+  ]
+}

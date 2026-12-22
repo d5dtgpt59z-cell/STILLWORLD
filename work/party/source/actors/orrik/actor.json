@@ -1,0 +1,46 @@
+{
+  "id": "orrik",
+  "name": "Orrik",
+  "role": "Crustacean clockmaker",
+  "action": "Construct",
+  "description": "A watchmaker’s patience and a carapace built for a much rougher trade.",
+  "color": "#f28b59",
+  "height": 69,
+  "palette": [
+    "#221727",
+    "#382335",
+    "#502832",
+    "#4b344c",
+    "#6a3035",
+    "#893a37",
+    "#a9473b",
+    "#6f646d",
+    "#ca563a",
+    "#c36b4a",
+    "#e67c40",
+    "#949899",
+    "#de8e64",
+    "#f7a94c",
+    "#f1b980",
+    "#f6d7a9"
+  ],
+  "profile": "right",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

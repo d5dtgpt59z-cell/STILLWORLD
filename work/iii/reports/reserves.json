@@ -1,0 +1,11 @@
+{
+  "reloads": 1459,
+  "refused": 580,
+  "lineups": {
+    "5": 60,
+    "6": 120
+  },
+  "swaps": 1440,
+  "links": 234,
+  "journalWrites": 9
+}

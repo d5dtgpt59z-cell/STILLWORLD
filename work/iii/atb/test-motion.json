@@ -1,0 +1,89 @@
+{
+  "samples": 9668,
+  "runs": {
+    "venn": {
+      "idle": 24,
+      "attack": 16,
+      "hurt": 9,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "block": 6,
+      "fall": 8,
+      "rise": 9,
+      "skill": 16,
+      "win": 10,
+      "cheer": 12
+    },
+    "sable": {
+      "idle": 24,
+      "attack": 16,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "skill": 16,
+      "block": 6,
+      "hurt": 9,
+      "fall": 8,
+      "rise": 9,
+      "win": 10,
+      "cheer": 12
+    },
+    "pip": {
+      "idle": 24,
+      "attack": 16,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "skill": 16,
+      "block": 6,
+      "hurt": 9,
+      "fall": 8,
+      "rise": 9,
+      "win": 10,
+      "cheer": 12
+    },
+    "morrow": {
+      "idle": 24,
+      "attack": 16,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "skill": 16,
+      "block": 6,
+      "hurt": 9,
+      "fall": 8,
+      "rise": 9,
+      "win": 10,
+      "cheer": 12
+    },
+    "orrik": {
+      "idle": 24,
+      "attack": 16,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "skill": 16,
+      "block": 6,
+      "hurt": 9,
+      "fall": 8,
+      "rise": 9,
+      "win": 10,
+      "cheer": 12
+    },
+    "vesper": {
+      "idle": 24,
+      "attack": 16,
+      "brace": 7,
+      "guard": 12,
+      "tonic": 14,
+      "skill": 16,
+      "block": 6,
+      "hurt": 9,
+      "fall": 8,
+      "rise": 9,
+      "win": 10,
+      "cheer": 12
+    }
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "rewards": [
+    {
+      "slot": "eastWild0",
+      "xp": 30,
+      "level": 2,
+      "item": "Veil silk"
+    },
+    {
+      "slot": "eastWild1",
+      "xp": 60,
+      "level": 2,
+      "item": "Shrine bell"
+    },
+    {
+      "slot": "eastWild2",
+      "xp": 90,
+      "level": 3,
+      "item": "Prism lens"
+    },
+    {
+      "slot": "bridge",
+      "xp": 150,
+      "level": 4,
+      "item": "Brass wheel"
+    },
+    {
+      "slot": "northWild0",
+      "xp": 180,
+      "level": 4,
+      "item": "Prism lens"
+    },
+    {
+      "slot": "northWild1",
+      "xp": 210,
+      "level": 4,
+      "item": "Veil silk"
+    },
+    {
+      "slot": "mine",
+      "xp": 265,
+      "level": 5,
+      "item": "Copper clasp"
+    }
+  ],
+  "repeatsBlocked": 12,
+  "skillDecisions": 846,
+  "gearChanges": 52,
+  "openings": 16,
+  "teamAttacks": 23,
+  "partnerChecks": 2,
+  "balance": [
+    {
+      "build": "untrained",
+      "mode": "wait",
+      "id": "bridge",
+      "result": "win",
+      "commands": 20,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        184,
+        72,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "wait",
+      "id": "mine",
+      "result": "win",
+      "commands": 11,
+      "relays": 4,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        158,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "wait",
+      "id": "parasol",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        230,
+        128,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "wait",
+      "id": "coffin",
+      "result": "win",
+      "commands": 6,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        230,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "wait",
+      "id": "ray",
+      "result": "win",
+      "commands": 5,
+      "relays": 0,
+      "duos": 0,
+      "best": 174,
+      "party": [
+        230,
+        87,
+        120
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "active",
+      "id": "bridge",
+      "result": "win",
+      "commands": 18,
+      "relays": 3,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        230,
+        118,
+        105
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "active",
+      "id": "mine",
+      "result": "win",
+      "commands": 11,
+      "relays": 4,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        158,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "active",
+      "id": "parasol",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        230,
+        128,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "active",
+      "id": "coffin",
+      "result": "win",
+      "commands": 6,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        230,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "mode": "active",
+      "id": "ray",
+      "result": "win",
+      "commands": 5,
+      "relays": 0,
+      "duos": 0,
+      "best": 174,
+      "party": [
+        230,
+        87,
+        120
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "wait",
+      "id": "bridge",
+      "result": "win",
+      "commands": 20,
+      "relays": 1,
+      "duos": 3,
+      "best": 168,
+      "party": [
+        166,
+        118,
+        106
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "wait",
+      "id": "mine",
+      "result": "win",
+      "commands": 9,
+      "relays": 2,
+      "duos": 3,
+      "best": 243,
+      "party": [
+        158,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "wait",
+      "id": "parasol",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        183,
+        128,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "wait",
+      "id": "coffin",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        148,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "wait",
+      "id": "ray",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        198,
+        87,
+        120
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "active",
+      "id": "bridge",
+      "result": "win",
+      "commands": 19,
+      "relays": 2,
+      "duos": 3,
+      "best": 243,
+      "party": [
+        166,
+        118,
+        68
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "active",
+      "id": "mine",
+      "result": "win",
+      "commands": 9,
+      "relays": 2,
+      "duos": 3,
+      "best": 243,
+      "party": [
+        158,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "active",
+      "id": "parasol",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        183,
+        128,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "active",
+      "id": "coffin",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        148,
+        175,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "mode": "active",
+      "id": "ray",
+      "result": "win",
+      "commands": 6,
+      "relays": 1,
+      "duos": 3,
+      "best": 162,
+      "party": [
+        198,
+        87,
+        120
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "wait",
+      "id": "bridge",
+      "result": "win",
+      "commands": 15,
+      "relays": 1,
+      "duos": 6,
+      "best": 261,
+      "party": [
+        112,
+        19,
+        121
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "wait",
+      "id": "mine",
+      "result": "win",
+      "commands": 9,
+      "relays": 1,
+      "duos": 6,
+      "best": 174,
+      "party": [
+        216,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "wait",
+      "id": "parasol",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 96,
+      "party": [
+        223,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "wait",
+      "id": "coffin",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 144,
+      "party": [
+        188,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "wait",
+      "id": "ray",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 144,
+      "party": [
+        238,
+        163,
+        173
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "active",
+      "id": "bridge",
+      "result": "win",
+      "commands": 15,
+      "relays": 1,
+      "duos": 6,
+      "best": 261,
+      "party": [
+        112,
+        19,
+        121
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "active",
+      "id": "mine",
+      "result": "win",
+      "commands": 9,
+      "relays": 1,
+      "duos": 6,
+      "best": 174,
+      "party": [
+        216,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "active",
+      "id": "parasol",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 96,
+      "party": [
+        223,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "active",
+      "id": "coffin",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 144,
+      "party": [
+        188,
+        195,
+        205
+      ]
+    },
+    {
+      "build": "mastered",
+      "mode": "active",
+      "id": "ray",
+      "result": "win",
+      "commands": 4,
+      "relays": 0,
+      "duos": 4,
+      "best": 144,
+      "party": [
+        238,
+        163,
+        173
+      ]
+    }
+  ],
+  "rates": [
+    30,
+    60,
+    120,
+    144
+  ],
+  "activeVariations": [
+    {
+      "build": "untrained",
+      "id": "bridge",
+      "fps": 60,
+      "result": "win",
+      "commands": 20,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        184,
+        72,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "id": "bridge",
+      "fps": 120,
+      "result": "win",
+      "commands": 20,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        184,
+        72,
+        152
+      ]
+    },
+    {
+      "build": "untrained",
+      "id": "bridge",
+      "fps": 144,
+      "result": "win",
+      "commands": 20,
+      "relays": 2,
+      "duos": 0,
+      "best": 243,
+      "party": [
+        184,
+        72,
+        152
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "id": "bridge",
+      "fps": 60,
+      "result": "win",
+      "commands": 20,
+      "relays": 1,
+      "duos": 3,
+      "best": 168,
+      "party": [
+        166,
+        118,
+        106
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "id": "bridge",
+      "fps": 120,
+      "result": "win",
+      "commands": 20,
+      "relays": 1,
+      "duos": 3,
+      "best": 168,
+      "party": [
+        166,
+        118,
+        106
+      ]
+    },
+    {
+      "build": "firstLinks",
+      "id": "bridge",
+      "fps": 144,
+      "result": "win",
+      "commands": 20,
+      "relays": 1,
+      "duos": 3,
+      "best": 168,
+      "party": [
+        166,
+        118,
+        106
+      ]
+    },
+    {
+      "build": "mastered",
+      "id": "bridge",
+      "fps": 60,
+      "result": "win",
+      "commands": 15,
+      "relays": 1,
+      "duos": 6,
+      "best": 261,
+      "party": [
+        112,
+        19,
+        121
+      ]
+    },
+    {
+      "build": "mastered",
+      "id": "bridge",
+      "fps": 120,
+      "result": "win",
+      "commands": 15,
+      "relays": 1,
+      "duos": 6,
+      "best": 261,
+      "party": [
+        112,
+        19,
+        121
+      ]
+    },
+    {
+      "build": "mastered",
+      "id": "bridge",
+      "fps": 144,
+      "result": "win",
+      "commands": 15,
+      "relays": 1,
+      "duos": 6,
+      "best": 261,
+      "party": [
+        112,
+        19,
+        121
+      ]
+    }
+  ],
+  "rateChecks": 90,
+  "repeatChecks": 120,
+  "simulations": 240
+}

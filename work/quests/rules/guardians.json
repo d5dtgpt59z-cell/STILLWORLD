@@ -1,0 +1,371 @@
+{
+  "configurations": 2736,
+  "rows": [
+    {
+      "id": "leviathan",
+      "mode": "wait",
+      "wins": 6,
+      "policies": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 23
+    },
+    {
+      "id": "leviathan",
+      "mode": "active",
+      "wins": 6,
+      "policies": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 24
+    },
+    {
+      "id": "briar",
+      "mode": "wait",
+      "wins": 24,
+      "policies": [
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      "min": 19,
+      "max": 25
+    },
+    {
+      "id": "briar",
+      "mode": "active",
+      "wins": 24,
+      "policies": [
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 26
+    },
+    {
+      "id": "diver",
+      "mode": "wait",
+      "wins": 120,
+      "policies": [
+        119,
+        1,
+        0,
+        0,
+        0
+      ],
+      "min": 18,
+      "max": 32
+    },
+    {
+      "id": "diver",
+      "mode": "active",
+      "wins": 120,
+      "policies": [
+        116,
+        2,
+        2,
+        0,
+        0
+      ],
+      "min": 18,
+      "max": 35
+    },
+    {
+      "id": "conductor",
+      "mode": "wait",
+      "wins": 210,
+      "policies": [
+        205,
+        5,
+        0,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 39
+    },
+    {
+      "id": "conductor",
+      "mode": "active",
+      "wins": 210,
+      "policies": [
+        203,
+        7,
+        0,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 42
+    },
+    {
+      "id": "bailiff",
+      "mode": "wait",
+      "wins": 336,
+      "policies": [
+        325,
+        11,
+        0,
+        0,
+        0
+      ],
+      "min": 18,
+      "max": 37
+    },
+    {
+      "id": "bailiff",
+      "mode": "active",
+      "wins": 336,
+      "policies": [
+        316,
+        20,
+        0,
+        0,
+        0
+      ],
+      "min": 19,
+      "max": 38
+    },
+    {
+      "id": "sentinel",
+      "mode": "wait",
+      "wins": 336,
+      "policies": [
+        332,
+        4,
+        0,
+        0,
+        0
+      ],
+      "min": 17,
+      "max": 38
+    },
+    {
+      "id": "sentinel",
+      "mode": "active",
+      "wins": 336,
+      "policies": [
+        323,
+        13,
+        0,
+        0,
+        0
+      ],
+      "min": 16,
+      "max": 38
+    },
+    {
+      "id": "archive",
+      "mode": "wait",
+      "wins": 336,
+      "policies": [
+        292,
+        43,
+        1,
+        0,
+        0
+      ],
+      "min": 20,
+      "max": 46
+    },
+    {
+      "id": "archive",
+      "mode": "active",
+      "wins": 336,
+      "policies": [
+        287,
+        47,
+        0,
+        2,
+        0
+      ],
+      "min": 20,
+      "max": 45
+    }
+  ],
+  "keyboard": [
+    {
+      "id": "leviathan",
+      "mode": "wait",
+      "trained": false,
+      "commands": 20
+    },
+    {
+      "id": "leviathan",
+      "mode": "wait",
+      "trained": true,
+      "commands": 18
+    },
+    {
+      "id": "leviathan",
+      "mode": "active",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "leviathan",
+      "mode": "active",
+      "trained": true,
+      "commands": 18
+    },
+    {
+      "id": "briar",
+      "mode": "wait",
+      "trained": false,
+      "commands": 21
+    },
+    {
+      "id": "briar",
+      "mode": "wait",
+      "trained": true,
+      "commands": 20
+    },
+    {
+      "id": "briar",
+      "mode": "active",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "briar",
+      "mode": "active",
+      "trained": true,
+      "commands": 19
+    },
+    {
+      "id": "diver",
+      "mode": "wait",
+      "trained": false,
+      "commands": 21
+    },
+    {
+      "id": "diver",
+      "mode": "wait",
+      "trained": true,
+      "commands": 19
+    },
+    {
+      "id": "diver",
+      "mode": "active",
+      "trained": false,
+      "commands": 20
+    },
+    {
+      "id": "diver",
+      "mode": "active",
+      "trained": true,
+      "commands": 19
+    },
+    {
+      "id": "conductor",
+      "mode": "wait",
+      "trained": false,
+      "commands": 24
+    },
+    {
+      "id": "conductor",
+      "mode": "wait",
+      "trained": true,
+      "commands": 20
+    },
+    {
+      "id": "conductor",
+      "mode": "active",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "conductor",
+      "mode": "active",
+      "trained": true,
+      "commands": 20
+    },
+    {
+      "id": "bailiff",
+      "mode": "wait",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "bailiff",
+      "mode": "wait",
+      "trained": true,
+      "commands": 19
+    },
+    {
+      "id": "bailiff",
+      "mode": "active",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "bailiff",
+      "mode": "active",
+      "trained": true,
+      "commands": 20
+    },
+    {
+      "id": "sentinel",
+      "mode": "wait",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "sentinel",
+      "mode": "wait",
+      "trained": true,
+      "commands": 23
+    },
+    {
+      "id": "sentinel",
+      "mode": "active",
+      "trained": false,
+      "commands": 23
+    },
+    {
+      "id": "sentinel",
+      "mode": "active",
+      "trained": true,
+      "commands": 20
+    },
+    {
+      "id": "archive",
+      "mode": "wait",
+      "trained": false,
+      "commands": 27
+    },
+    {
+      "id": "archive",
+      "mode": "wait",
+      "trained": true,
+      "commands": 23
+    },
+    {
+      "id": "archive",
+      "mode": "active",
+      "trained": false,
+      "commands": 24
+    },
+    {
+      "id": "archive",
+      "mode": "active",
+      "trained": true,
+      "commands": 24
+    }
+  ]
+}

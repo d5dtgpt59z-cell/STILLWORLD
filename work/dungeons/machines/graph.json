@@ -1,0 +1,44 @@
+[
+  {
+    "ch": "13",
+    "stops": 9,
+    "min": 155,
+    "critical": [
+      "start",
+      "landing"
+    ],
+    "junctions": 29,
+    "walks": 256,
+    "turns": 5746,
+    "dist": 14078,
+    "corridors": 29
+  },
+  {
+    "ch": "14",
+    "stops": 9,
+    "min": 204,
+    "critical": [
+      "device",
+      "patrol"
+    ],
+    "junctions": 25,
+    "walks": 250,
+    "turns": 6556,
+    "dist": 16053,
+    "corridors": 26
+  },
+  {
+    "ch": "15",
+    "stops": 9,
+    "min": 150,
+    "critical": [
+      "exit",
+      "patrol"
+    ],
+    "junctions": 28,
+    "walks": 248,
+    "turns": 6985,
+    "dist": 17113,
+    "corridors": 29
+  }
+]

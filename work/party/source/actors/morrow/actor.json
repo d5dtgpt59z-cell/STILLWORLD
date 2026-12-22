@@ -1,0 +1,46 @@
+{
+  "id": "morrow",
+  "name": "Morrow",
+  "role": "Colonial fungus undertaker",
+  "action": "Divide",
+  "description": "A whole funeral procession in one embroidered coat. Violet spores drift from Morrow’s sleeves.",
+  "color": "#d49deb",
+  "height": 79,
+  "palette": [
+    "#211224",
+    "#402236",
+    "#5e3142",
+    "#833f40",
+    "#774b57",
+    "#a4513f",
+    "#925e93",
+    "#996561",
+    "#c46d42",
+    "#b68272",
+    "#e49450",
+    "#cf9f89",
+    "#c59dd1",
+    "#f1b96f",
+    "#e7c0a0",
+    "#f5dab8"
+  ],
+  "profile": "right",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

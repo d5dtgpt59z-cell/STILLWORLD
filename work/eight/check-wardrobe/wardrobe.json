@@ -1,0 +1,29 @@
+{
+  "htmlHash": "d49ad337fe191cdf0dac49f5acc1d5357024204406c31132ba672c5645f09352",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "travelers": [
+        "venn",
+        "sable",
+        "pip",
+        "morrow",
+        "orrik",
+        "vesper",
+        "noll",
+        "hush"
+      ],
+      "reserveSwaps": 5,
+      "coinsAfterShop": 130,
+      "reloads": 1,
+      "activeBattle": [
+        "hush",
+        "vesper",
+        "pip"
+      ],
+      "portraits": {}
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+     // The fixture is a reusable 48px transparent stamp, registered at its feet.
+     // Each ramp goes from the sunward highlight to the shaded side.
+     function pillar(x,y,w,h,q=wood){
+       box(x,y,w,h);box(x+1,y+1,w-2,h-2,q[2]);box(x+1,y+1,w-2,1,q[0]);box(x+1,y+2,1,h-3,q[1]);box(x+w-2,y+2,1,h-3,q[3])
+     }
+     function disk(x,y,r,q=p){
+       for(const [s,k] of [[0,ink],[1,q[3]],[2,q[1]],[4,q[3]],[5,night]])if(r>=s)oval(x,y,r-s,r-s,k);
+       line(x-3,y-r+2,x+2,y-r+2,q[0])
+     }
+     function pinion(x,y,r,q){
+       disk(x,y,r,q);
+       for(let i=0;i<8;i++){
+         const a=PI*i/4,u=R((r-1)*cos(a)),v=R((r-1)*sin(a));
+         line(x,y,x+u,y+v,q[1]);dot(x+u,y+v,q[0])
+       }
+       oval(x,y,4,4);oval(x,y,3,3,copper[1]);oval(x,y,2,2,gold[2]);dot(x-1,y-1,cream)
+     }
+     function base(r=16,q=stone){pillar(24-r,39,2*r+1,7,q);box(26,42,r-3,2,q[3]);box(26-r,43,6,1,q[1])}
+     function chart(a,b){
+       box(a,b,24,16);box(a+1,b+1,22,14,stone[1]);box(a+2,b+1,20,13,cream);
+       for(let j=0;j<3;j++){
+         line(a+5+j*6,b+1,a+5+j*6,b+13,stone[1]);line(a+2,b+3+j*4,a+21,b+3+j*4,stone[1])
+       }
+       for(let j=0;j<12;j++){let u=a+3+j,v=b+10-R(3*sin(j*.48));box(u,v-3,1,4,teal[2]);dot(u,v,blue[2])}
+       box(a+17,b+3,1,7,red[2]);box(a+15,b+6,5,1,red[2]);dot(a+17,b+6,cream)
+     }
+     function bell(x,y,q){
+       oval(x,y+3,9,5);oval(x,y+4,7,4,q[1]);
+       for(let i=0;i<13;i++){const r=6+floor(i*i/30);box(x-r-1,y+4+i,2*r+3,1);box(x-r,y+4+i,2*r+1,1,q[2]);box(x-r,y+4+i,r,1,q[1]);box(x-r+2,y+4+i,2,1,q[0])}
+       band(x,y+15,13,q);oval(x,y+19,3,3);oval(x,y+19,2,2,gold[2])
+     }
+     const floor=Math.floor;
+     if(kind==='capstan'||kind==='spool'){
+       base(18,slate);
+       oval(24,38,16,5);oval(24,37,14,4,copper[1]);pillar(14,19,21,20,copper);
+       for(let j=0;j<5;j++){const v=23+j*3;oval(24,v,11,3,wood[3]);oval(24,v-1,11,2,kind==='spool'?p[1]:wood[1]);line(15,v-2,21,v-1,cream)}
+       oval(24,19,15,5);oval(24,18,13,4,copper[1]);oval(24,18,9,3,copper[3]);
+       for(const d of [-1,1]){
+         for(let j=-1;j<=1;j++)line(5,17-8*d+j,43,17+8*d+j,j===0?gold[1]:ink);
+         for(const u of [-1,1])pillar(22+18*d,14+u*8,5,6,wood)
+       }
+       oval(24,16,6,4);oval(24,15,5,3,gold[2]);box(21,13,5,2,cream)
+     }else if(kind==='oven'){
+       base(20);pillar(30,6,9,24,copper);band(34,5,6,stone);
+       oval(23,27,18,16);oval(23,26,16,14,copper[2]);box(5,25,37,14);box(6,25,35,14,copper[2]);
+       for(let j=0;j<6;j++)for(let a=-2;a<=2;a++){
+         let u=20+a*7+j%2*3,v=14+4*j;if(abs(u-20)>8+j*2)continue;
+         box(u,v,6,3,(j+a)%3?stone[1]:teal[2]);box(u,v,6,1,(j+a)%3?cream:ice)
+       }
+       oval(23,31,12,10,wood[3]);oval(23,32,9,9);box(14,31,19,8);
+       for(let i=0;i<6;i++){box(15+3*i,37-i%3,3,2,red[2]);dot(16+3*i,36-i%3,lamp)}
+       band(23,39,19,wood);for(let i=0;i<3;i++)box(7+i*5,42,4,3,teal[1])
+     }else if(kind==='survey'||kind==='ledger'||kind==='board'){
+       for(let a of [8,35])pillar(a,9,6,36);
+       pillar(5,12,38,24,wood);band(24,9,21,copper);
+       if(kind==='survey')chart(10,16);
+       else for(let i=0;i<3;i++){
+         let u=9+i*9,v=16+i%2*3;box(u,v,8,13,cream);
+         for(let j=0;j<4;j++)box(u+1,v+2+2*j,5-j%2,1,wood[1]);box(u+3,v-1,2,2,p[2])
+       }
+       if(kind==='survey'){disk(35,30,7,gold);line(32,34,38,26,red[0]);dot(35,30,cream)}
+       else {box(31,29,4,4,red[2]);dot(32,30,cream)}
+     }else if(kind==='stair'||kind==='ladder'){
+       for(let i=0;i<7;i++){
+         const a=kind==='ladder'?10:8+i,b=18+i*4;
+         pillar(24-a,b,2*a+1,5,kind==='ladder'?wood:slate);
+         for(let d of [-1,1]){box(22+a*d,b-5,4,9);box(23+a*d,b-4,2,7,copper[1]);dot(23+a*d,b-4,cream)}
+       }
+       for(const d of [-1,1]){pillar(22+d*9,5,5,14);box(23+d*9,6,3,3,gold[1])}
+       if(kind==='stair'){box(16,7,17,4);box(17,8,15,1,gold[1]);flag(33,4,p)}
+     }else if(kind==='quaybell'||kind==='sunbell'||kind==='moonbell'){
+       base(18,wood);for(const u of [7,36])pillar(u,11,6,31);
+       pillar(4,8,41,6);box(22,13,5,6);bell(24,17,p);
+       if(kind!=='quaybell'){oval(24,8,6,6);oval(24,8,5,5,p[0]);if(kind==='moonbell')oval(26,7,4,4,night);else star(24,8,gold[2])}
+     }else if(kind==='diver'){
+       base(18,wood);disk(24,10,6,copper);bell(24,15,copper);band(24,36,15,copper);
+       disk(24,26,7,gold);oval(24,26,4,4,blue[3]);line(21,26,24,23,ice)
+     }else if(kind==='organ'){
+       base(20);pillar(6,21,37,20);
+       for(let j=-3;j<=3;j++){
+         const u=22+j*5,v=4+abs(j)*4;
+         pillar(u,v,5,31-v,slate);box(u+1,v+2,1,28-v,ice);box(u+1,v+4,3,3);box(u,v+10,5,1,gold[1])
+       }
+       band(24,30,19,wood);
+       for(let j=0;j<11;j++){let u=8+j*3;box(u,34,2,6,cream);if(j%4)box(u+1,34,2,3,night)}
+     }else if(kind==='train'){
+       base(20,slate);pillar(5,10,16,26,p);band(13,8,11,copper);box(8,14,10,9);box(9,15,4,7,lamp);box(14,15,3,7,cream);
+       pillar(28,10,7,14,slate);band(31,9,5,copper);pillar(19,20,20,14,slate);
+       for(let i=0;i<3;i++)pillar(20+i*7,20,3,14,copper);
+       band(24,33,21,p);for(let j=0;j<3;j++)pinion(11+12*j,39,6,copper);
+       line(10,40,35,40,cream);box(39,24,4,5,lamp);dot(41,25,cream)
+     }else if(kind==='crane'){
+       base();pillar(8,11,8,30);pillar(5,8,39,6);line(14,25,28,12,wood[0]);line(14,26,28,13,ink);
+       box(36,12,2,16);disk(37,29,4,gold);box(34,26,2,3,cream);pinion(15,32,9,copper)
+     }else if(kind==='valve'||kind==='clockface'||kind==='seal'){
+       base(12);pillar(20,22,9,19,copper);
+       if(kind==='valve')pinion(24,24,15,p);
+       if(kind==='clockface'){disk(24,22,16,p);clock(24,22,11,gold);line(24,22,tone==='blue'?17:31,16,ink)}
+       if(kind==='seal'){disk(24,22,15,p);if(tone==='gold')star(24,22);
+         else if(tone==='green'){box(23,19,3,11,wood[1]);fir(24,29,14,green)}
+         else for(let i=0;i<5;i++)oval(24+R(5*cos(i*1.257)),22+R(5*sin(i*1.257)),3,3,red[0]);
+         dot(24,22,cream)}
+     }else if(kind==='gauge'||kind==='signal'||kind==='chain'){
+       base(11);pillar(20,5,8,36,wood);band(24,5,7,copper);
+       if(kind==='chain'){for(let i=0;i<6;i++){oval(24,11+i*5,4,5);oval(24,11+i*5,3,4,p[1]);oval(24,11+i*5,1,2)}}
+       else if(kind==='signal'){pillar(16,8,17,22,slate);oval(24,18,6,6);oval(24,18,5,5,p[1]);box(21,15,3,2,cream);haloDot()}
+       else{box(22,10,4,29,cream);for(let i=0;i<9;i++)box(22,12+3*i,i%2?2:4,1,ink);box(15,22,19,4,p[2]);box(16,22,17,1,p[0]);flag(25,3,p)}
+     }else if(kind==='lever'||kind==='press'){
+       base(16,slate);pillar(12,30,25,11,copper);
+       if(kind==='press'){for(let u of [11,33])pillar(u,11,5,26);band(24,10,16,wood);
+         pillar(21,6,7,18,slate);band(24,23,10,copper);band(24,6,12,copper);box(15,29,19,2,cream)}
+       else{for(let i=-2;i<=2;i++)line(24+i,34,12+i,13,abs(i)===2?ink:slate[1]);
+         disk(24,33,7,copper);oval(12,12,6,6);oval(12,12,5,5,p[2]);box(9,9,4,2,p[0])}

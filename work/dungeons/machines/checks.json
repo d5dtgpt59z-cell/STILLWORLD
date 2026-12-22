@@ -1,0 +1,131 @@
+{
+  "sha256": "fd6c46c2d496de1f10a5b7f478236ca215372a5553ea972bd73e6258b1e8a2ce",
+  "tests": [
+    {
+      "browser": "chromium",
+      "reduced": false,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    },
+    {
+      "browser": "chromium",
+      "reduced": true,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    },
+    {
+      "browser": "webkit",
+      "reduced": false,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    },
+    {
+      "browser": "webkit",
+      "reduced": true,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    },
+    {
+      "browser": "firefox",
+      "reduced": false,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    },
+    {
+      "browser": "firefox",
+      "reduced": true,
+      "cases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "errors": []
+    }
+  ]
+}

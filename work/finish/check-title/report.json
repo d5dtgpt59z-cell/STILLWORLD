@@ -1,0 +1,19 @@
+{
+  "sha256": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "options": [
+        "Start",
+        "Continue",
+        "Options"
+      ],
+      "start": "ridge",
+      "selectedOnReturn": "Continue",
+      "cancelReset": true,
+      "slot": 1
+    }
+  ]
+}

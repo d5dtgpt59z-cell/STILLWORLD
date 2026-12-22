@@ -1,0 +1,20 @@
+{
+  "sha256": null,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "previous": "4a36b65691f5e10bc7e2f255eaa5449beeb23085f032072e112e5ec9f9c0a7ed",
+      "clippedDisplay": true,
+      "captureOnly": true,
+      "checkpoints": {},
+      "captured": [
+        "works",
+        "mine",
+        "paid",
+        "bough"
+      ]
+    }
+  ]
+}

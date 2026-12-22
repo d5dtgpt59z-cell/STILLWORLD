@@ -1,0 +1,21 @@
+ImageGen · model.png as reference
+
+Use case: original game production asset, 16-bit side-view active battle character sprite sheet. Reference is the character's model and costume design. Depict ONLY this same actor at full length, 3.5 heads high with a slightly oversized head for legibility, precisely articulated poses, detailed hand-placed hard square pixel clusters and luminous amber highlights, deep violet and ink shadows, dark legible outlines. Match the reference colors and all signature features.
+WIDE landscape sheet in a 2:1 aspect ratio, genuine transparent PNG. EXACTLY FOUR equal columns, TWO rows. Eight full body pixel art sprites, one per square cell, all facing screen LEFT toward unseen opponents. Center each sprite in its own cell and maintain a generous transparent margin around each silhouette including feet and props. Each pose takes up the central 80% of its own square cell. Invisible columns centered at 12.5%, 37.5%, 62.5%, 87.5% across. Invisible rows centered at 25%, 75% from top. No overlaps, no floor shadows, no captions, no frames, no grid lines, no scenery. Keep consistent sprite body proportions across all poses.
+ORRIK is the stout crustacean clockmaker from the reference. Stocky, broad rust-red layered lobster shell, expressive white mouth whiskers, short red feelers and one brass loupe with blue lens, rust-red pincer hands, dark indigo work clothes and brown leather apron, shiny watch on a gold chain, large heavy boots. The reference middle pose is facing RIGHT. Horizontal FLIP the profile to make all side views face screen LEFT like this ←, loupe visible on the near side, front of the face and boot tips are at the LEFT.
+This is an acting sheet for a craftsman who invents mechanical devices with his lobster pincers. 
+TOP ROW LEFT TO RIGHT:
+1. READY. Wide-legged fighting stance facing LEFT, open pincers held low and forward, chin high, determined.
+2. GUARD. Crouched, both armored pincers crossed in front of face for protection, boots braced.
+3. RECOIL. Lean backward to the right, eyes squeezed, arms thrown back in pain, one boot off ground.
+4. DOWN. Lying collapsed on his side on ground, face toward left edge of cell, eyes shut, feet to right. Fit complete horizontal pose inside cell.
+BOTTOM ROW LEFT TO RIGHT:
+5. WINDUP. Hunched over, carefully winding a small half-built gold mechanical device between his two claws, intent look down at it.
+6. CONSTRUCT. Lunge LEFT, both arms thrust forward, presenting a brilliant polished brass clockwork automaton shaped like a beetle with round cyan glass face and articulated gold legs. Small bright pixel sparks hugging the machine.
+7. FOLLOW THROUGH. Kneeling on one knee to set the same completed clockwork beetle down near his forward boot, eyes focused, pincers lowered.
+8. VICTORY. Both lobster claws triumphantly lifted above head, laughing delightedly, left boot raised.
+All eight distinct action poses must be clearly legible at small scale including body language, arm silhouettes, leg placement, face and balance. All face to screen LEFT. No text, no motion smear, no diffuse halos, no background. Leave clear transparent separation between every sprite and every neighbor.
+
+ImageGen · background extraction on previous pass
+
+Background extraction only. Remove the entire white background from the supplied lobster clockmaker game sprite atlas. Give every pixel outside the character silhouettes zero opacity, including the spaces between claws, legs and antennae. No shadows. Genuine RGBA PNG with CLEAR transparent cutouts. Keep the same eight colorful opaque 16-bit pixel-art sprites, exactly the same poses, expressions, colors, clockwork beetle props, loupe, antennae, feet, rendering, orientation and placement. Preserve the same generous transparent space between sprites. Exactly FOUR columns and TWO rows, wide 2:1 canvas, full bodies entirely visible. Do not crop anything. No new content, no text, no frames, no backdrops. Alpha zero background.

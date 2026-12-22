@@ -1,0 +1,87 @@
+{
+  "id": "postLamps",
+  "total": 288,
+  "fps": 24,
+  "title": "Forty-three",
+  "shots": [
+    [
+      "Against the current",
+      87
+    ],
+    [
+      "No oil",
+      76
+    ],
+    [
+      "Still counting",
+      54
+    ],
+    [
+      "Forty-three",
+      71
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow3",
+      "trim": 0,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          252,
+          0.83
+        ],
+        [
+          288,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.2247309684753418,
+    "rms": 0.03492297064062649
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "43": "69037e24fe45053104f6b5fce4d2fbcf8dffd3148a438f2eb7894a3cd3ad7df3",
+    "86": "432fc8b9ce6f7718a32a9e65c1d9b2dba99e0260426379bda7ee7396be9f5476",
+    "87": "fd8a6848d88609a97687c958a2419ee46560cb4893d44d80e01ad40c9e1382a1",
+    "125": "9b304bb39ec45d3201a05c0c6ccca6210e3d3bfffe8eed869c22a478469efbc3",
+    "162": "56377fb407c41401ed79a0cd708b5779a39197e9304ae524a212a2018353c7f0",
+    "163": "3c27dc23eeafc567f427f76b677597b6da5aaaf39a9d8d57ed75f148018e0c1f",
+    "190": "f14749a1c222e2f102b70ee36750b7c696b5a860c3bf1ee8fe68a3682cc0981b",
+    "216": "c3dd64d7f9f1f72a8168f8dbf8faf212b431bafaf131f17130e57f3fb43cb324",
+    "217": "b58c6edbb08332192c58ec694ddc80aa8414ae879587864ec2519c68a551a12b",
+    "252": "0ee4a0b2dbe45ad21371c4ac1a58a94e51571b49b98ffcfe5deb484935a49394",
+    "287": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "411fb9889079e06bdd2ae94ec5d104e5e542f4bcae41658eeafdef9180c9171c"
+}

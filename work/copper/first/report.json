@@ -1,0 +1,69 @@
+{
+  "sha256": "a3a3e30ee9edd14f4d22c63db2909bf8d6db6b0320af2615a1b242ce399db42d",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "rooms": [
+        "cwHall",
+        "cwPump",
+        "cwSort",
+        "cwSpan",
+        "cwWind",
+        "cwCast",
+        "cwFoundry"
+      ],
+      "wins": [
+        {
+          "slot": "stoker",
+          "commands": 7,
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 90,
+            "total": 125,
+            "level": 3,
+            "up": false,
+            "next": 145,
+            "base": 84,
+            "item": 28,
+            "name": "Emberglass"
+          }
+        }
+      ],
+      "reloads": 3,
+      "treasures": [],
+      "growth": {
+        "xp": 234,
+        "steps": 2,
+        "bag": [
+          0,
+          1,
+          2,
+          6,
+          28,
+          7
+        ],
+        "gear": [
+          -1,
+          -1,
+          -1
+        ],
+        "skills": [
+          0,
+          0,
+          0
+        ],
+        "clears": {
+          "bridge": "bridge",
+          "stoker": "stoker",
+          "mine": "mine"
+        },
+        "coins": 135
+      },
+      "stage": "bough"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+// Attack through the thresholds using the ordinary ATB clock. Watch one
+// exposed strike spend a conduit, then exercise both ways to block Stay.
+for(const defend of ['guard','redirect','none']){
+ const g=Battle('wait',()=>{},'archive',G.bonuses(journey('archive'))),s=g.s,b=s.boss;
+ let slow=false,stay=false;
+ for(let frame=0;frame<18000&&!stay;frame++){
+   if(g.canAct()){
+     const block=b.phase===3&&s.intent.name==='Stay';
+     if(block&&defend==='guard'&&s.actor===s.intent.target&&!s.team[s.actor].guard)assert(g.choose(2));
+     else if(block&&defend==='redirect'&&s.actor===2&&!s.redirect)assert(g.choose(1));
+     else if(b.phase===2&&s.actor===1&&b.mark===0)assert(g.choose(1));
+     else assert(g.choose(0))
+   }
+   const a=s.action,cast=b.time;
+   const exposed=b.phase===2&&b.mark>0&&a?.key==='attack'&&!a.hit&&cast>.12;
+   const last=b.phase===3&&a?.actor===-1&&a.intent.name==='Stay'&&!a.hit;
+   if(last)s.team[0].ward=60;
+   g.tick(1/60);
+   if(exposed&&a.hit){
+     assert(Math.abs(b.time-cast+.12)<1e-6);slow=true
+   }
+   if(last&&a.hit){
+     assert.equal(s.team[0].ward,60);
+     assert.deepEqual(s.team.slice(1).map(p=>p.ward||0),defend==='none'?[0,0]:[24,24],defend);
+     stay=true
+   }
+ }
+ assert(slow&&stay,defend)
+}

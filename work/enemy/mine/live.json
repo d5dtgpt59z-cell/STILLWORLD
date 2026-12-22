@@ -1,0 +1,222 @@
+{
+  "count": 172,
+  "rows": [
+    [
+      "mine",
+      "shift",
+      0,
+      82,
+      353
+    ],
+    [
+      "mine",
+      "coals",
+      82,
+      172,
+      353
+    ]
+  ],
+  "sounds": [
+    [
+      0,
+      "reset",
+      {},
+      "mine"
+    ],
+    [
+      0,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 1,
+        "key": "shift",
+        "title": "Shift Change",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 1,
+          "key": "shift",
+          "name": "Shift Change",
+          "target": -1,
+          "area": false,
+          "support": true,
+          "damage": 0,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      0.5833333333333334,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 1,
+        "key": "shift",
+        "title": "Shift Change",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 1,
+          "key": "shift",
+          "name": "Shift Change",
+          "target": -1,
+          "area": false,
+          "support": true,
+          "damage": 0,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      0.5833333333333334,
+      "status",
+      {
+        "target": -1,
+        "foe": 0,
+        "label": "Haste"
+      },
+      "mine"
+    ],
+    [
+      1.2666666666666666,
+      "warning",
+      {
+        "foe": 0
+      },
+      "mine"
+    ],
+    [
+      1.3166666666666667,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      1.3666666666666667,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      1.95,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      1.95,
+      "damage",
+      {
+        "target": 0,
+        "foe": 0,
+        "guarded": false,
+        "damage": 72,
+        "down": false
+      },
+      "mine"
+    ]
+  ]
+}

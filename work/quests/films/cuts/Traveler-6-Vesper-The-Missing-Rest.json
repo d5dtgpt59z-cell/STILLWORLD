@@ -1,0 +1,75 @@
+{
+  "id": "vow5",
+  "total": 288,
+  "fps": 24,
+  "title": "The Missing Rest",
+  "shots": [
+    [
+      "The west gallery",
+      72
+    ],
+    [
+      "Lift the hands",
+      79
+    ],
+    [
+      "A page turned",
+      62
+    ],
+    [
+      "Teo’s part",
+      75
+    ]
+  ],
+  "captions": [
+    [
+      123,
+      181,
+      "Teo",
+      "Turn the page."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "vow5"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.284271240234375,
+    "rms": 0.04620220135310881
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "36": "562618f5e3efae0171d76e34070501ef2ef79f96632ef24fdf269dec77f8dd34",
+    "71": "7001596fcfc50dca8331c8a1cb9200a111b5201660a1e4343830d0f3d58e1bd4",
+    "72": "2820abe779cbfc260307e2966eee92c362c6e52431e88cae90b5432a4fd9c7a7",
+    "111": "fd153af11dedcf64bb504ad9ed97b072bbadf8d817544ce826ff304086560284",
+    "150": "8a12ae077f203b44be73809733b64a61b2fae8c1480aef8025b4030d601a1172",
+    "151": "fe3730ee39bf7dc5fb3a4064d79cbf4f7aa87cc08e4ab4f3bc02eb4d1f77a9ae",
+    "182": "8fc9ee428ca7d02c30881d9800ba5c048fc372256ab6715b90061526f88055f2",
+    "212": "b901b3ae63018bb13d0499d344c76989939c5eb638394bff5a359a438e9d034f",
+    "213": "aa4881ac43c7bea1aa6b9409a0617d0951049e4e2cf706bbf92e526c3b07874a",
+    "250": "f222c194b825ac55043df49527db1df6a87ea4b9d5fde3e0aa89a8eeba6b81db",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "e227c1b1d4d7c1b1d0b57889215aa98531f7173ff0ba9173787a8a7e2f15f878"
+}

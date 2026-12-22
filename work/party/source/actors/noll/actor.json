@@ -1,0 +1,46 @@
+{
+  "id": "noll",
+  "name": "Noll",
+  "role": "Amorphous collector",
+  "action": "Repurpose",
+  "description": "Nothing stays lost for long. Look closely at the objects suspended inside.",
+  "color": "#c296ec",
+  "height": 55,
+  "palette": [
+    "#352d5f",
+    "#443e7d",
+    "#72415d",
+    "#564f92",
+    "#5d68ab",
+    "#7d609c",
+    "#af6a68",
+    "#a46d97",
+    "#678fbe",
+    "#9c86b6",
+    "#d3908e",
+    "#79b8cf",
+    "#f4b67f",
+    "#98dfe5",
+    "#fae1a1",
+    "#eff3e5"
+  ],
+  "profile": "left",
+  "sheets": {
+    "portrait": {
+      "file": "portrait.json",
+      "image": "portrait.png"
+    },
+    "turnaround": {
+      "file": "turnaround.json",
+      "image": "turnaround.png"
+    },
+    "field": {
+      "file": "field.json",
+      "image": "field.png"
+    },
+    "battle": {
+      "file": "battle.json",
+      "image": "battle.png"
+    }
+  }
+}

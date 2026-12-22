@@ -1,0 +1,68 @@
+{
+  "id": "vow4",
+  "total": 288,
+  "fps": 24,
+  "title": "A Place at the Bench",
+  "shots": [
+    [
+      "Backlash",
+      72
+    ],
+    [
+      "Return spring",
+      76
+    ],
+    [
+      "One short tooth",
+      75
+    ],
+    [
+      "Side by side",
+      65
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow4"
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.5979186296463013,
+    "rms": 0.043292725952012674
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "36": "9b71f192ffc4dd2ada4dd59441606c66e270ff9368576c9cf88803469325e731",
+    "71": "6742191dd2285eecc52ad389d68921eaf8f024ed1a013685d6d88f5bf8695372",
+    "72": "a5c007014a3a858b5b1ebfb355eb5fc395fdfd204f6f33bfaa8227de442f9ff2",
+    "110": "c39b9fbe41a878aac07ed9f3693d2e8eb22baada22c6ba3bc7d8e566af07c0f3",
+    "147": "88e75743d99f0d5c6a2d2c5de072f428c3571572809e9257cc7d7f1364a79dad",
+    "148": "2b67fe4908d097df41bd686ef8eba6759bac8cbe957b9e072dde92bc6d6560ce",
+    "185": "076095f25da46602ec4148155681502e151cf274799950fec0db34aece4f1a7a",
+    "222": "67767253e3ce778924a781692febf42841c41801f6d9e53ef364806534b674bf",
+    "223": "1432dd26bdf258fedfc2b8054c88e3fac4bee2ba5aa7a4d48279b79a6c95e2ca",
+    "255": "410fd92582be4fa907241cdb1e0bfc94aa58d7c426d661302de216f7c5eaa631",
+    "287": "45664547bf0318ae415995e07b037e2d48964abeb2d65eae0db010943962dbf0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "c9713d074790dca861f98603b38938c7cde1ff9cec3bc2b72249001ed59bd966"
+}

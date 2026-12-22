@@ -1,0 +1,102 @@
+{
+  "clippedDisplay": false,
+  "previous": "cc40d425369dd3a3c80efb3ec381179f00972298fee770db9117cdb8a506853f",
+  "sha256": "c0ddbff8bce20e636bf269a717c403bd9eafea162f32a301ed639aa12a46d6c0",
+  "tests": [
+    {
+      "browser": "chromium",
+      "case": "before",
+      "passed": true,
+      "errors": [],
+      "room": "hall",
+      "position": [
+        1306.4301051122268,
+        354.9301051122274
+      ],
+      "slot": 2,
+      "legacyXP": 175,
+      "legacyCoins": 155,
+      "legacyReceipts": {},
+      "purchases": [
+        1,
+        7
+      ],
+      "lineup": [
+        3,
+        1,
+        2
+      ],
+      "preserved": true,
+      "crossing": "solved",
+      "nextChapter": "sound",
+      "arrival": "rill",
+      "guardianVictories": 1,
+      "mainSlotUntouched": true,
+      "secondContinue": true
+    },
+    {
+      "browser": "chromium",
+      "case": "inside",
+      "passed": true,
+      "errors": [],
+      "room": "vault",
+      "position": [
+        828,
+        738
+      ],
+      "slot": 2,
+      "legacyXP": 175,
+      "legacyCoins": 155,
+      "legacyReceipts": {},
+      "purchases": [
+        1,
+        7
+      ],
+      "lineup": [
+        3,
+        1,
+        2
+      ],
+      "preserved": true,
+      "crossing": "old return path retained",
+      "nextChapter": "sound",
+      "arrival": "rill",
+      "guardianVictories": 1,
+      "mainSlotUntouched": true,
+      "secondContinue": true
+    },
+    {
+      "browser": "chromium",
+      "case": "past",
+      "passed": true,
+      "errors": [],
+      "room": "square",
+      "position": [
+        959,
+        509
+      ],
+      "slot": 2,
+      "legacyXP": 240,
+      "legacyCoins": 215,
+      "legacyReceipts": {
+        "warden": "warden"
+      },
+      "purchases": [
+        1,
+        7
+      ],
+      "lineup": [
+        3,
+        1,
+        2
+      ],
+      "preserved": true,
+      "crossing": "guardian and gate retained",
+      "nextChapter": "sound",
+      "arrival": "rill",
+      "guardianVictories": 1,
+      "mainSlotUntouched": true,
+      "secondContinue": true
+    }
+  ]
+}

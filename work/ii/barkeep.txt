@@ -1,0 +1,64 @@
+function barkeep(x,y,f){
+ // A flour-dusted green cap with a little ear of wheat. The whole face
+ // has its own silhouette so the porter's old features never show through.
+ const leaf=['#122634','#18403e','#28624c','#468454','#82a957','#c5d87a'];
+ const copper=['#34172a','#682436','#9d3927','#c65a2e','#e2823b','#ffbf60'];
+ const cheek=['#ac4436','#e4744e','#ff9971','#ffbb80','#ffda99','#fff0bf'];
+ const shape=(cy,rows,palette)=>{
+   for(const [i,r] of rows.entries()){
+     const b=cy+i;
+     rect(x-r,b,2*r+1,1,ink);
+     if(i===0||i===rows.length-1)continue;
+     rect(x-r+1,b,2*r-1,1,palette[1]);
+     rect(x-r+2,b,2*r-4,1,palette[2]);
+     rect(x-r+2,b,2*r-7,1,palette[3])
+   }
+ };
+ shape(y+15,[6,10,12,13,14,14,14,14,14,14,14,14,14,14,14,13,13,13,12,12,11,10,9,8,6,4],copper);
+ for(const d of [-1,1]){
+   oval(x+d*13,y+27,2,3,ink);oval(x+d*13,y+27,1,2,cheek[1]);px(x+d*13,y+26,cheek[4]);
+   for(const [a,b] of [[10,31],[9,34],[6,36],[3,37]]){
+     rect(x+d*a-1,y+b,3,2,copper[2]);
+     rect(x+d*a-1,y+b-1,2,2,copper[4]);px(x+d*a-1,y+b-1,copper[5])
+   }
+ }
+ // Round cheeks. A strip of uninterrupted light separates the brows,
+ // smiling eyes, blush and beard, even at the widest walking zoom.
+ for(const [i,w] of [6,9,10,10,10,10,10,11,11,11,10,9,7,6,4].entries()){
+   const j=y+20+i;
+   rect(x-w,j,2*w+1,1,cheek[1]);
+   rect(x-w+1,j,2*w-1,1,cheek[3]);
+   rect(x-w+2,j,2*w-4,1,cheek[4])
+ }
+ for(const d of [-1,1]){
+   const p=x+d*5;
+   rect(p-2,y+22,5,1,copper[2]);px(p+3*d,y+23,copper[2]);
+   rect(p-1,y+21,3,1,copper[3]);
+   rect(p-1,y+25,3,1,ink);rect(p-2,y+26,5,1,ink);
+   rect(p-1,y+26,3,1,cheek[4]);
+   if(f===22||f===23)rect(p-2,y+26,5,1,ink);
+   rect(x+d*8-2,y+28,5,2,cheek[2]);rect(x+d*8-1,y+28,3,1,cheek[1]);
+   px(x+d*9,y+28,cheek[4]);
+   rect(x+3*d,y+30,1,1,cheek[0]);
+   rect(x+2*d,y+31,1,1,copper[0])
+ }
+ rect(x-2,y+27,5,2,cheek[2]);rect(x-1,y+29,3,1,cheek[1]);rect(x-1,y+27,2,1,cheek[5]);
+ rect(x-1,y+31,3,1,cream);rect(x-1,y+32,3,1,copper[0]);
+ rect(x-1,y+36,3,1,copper[4]);px(x-1,y+37,copper[5]);
+ // Floppy beret, falling to his left.
+ dome(x+1,y+9,[5,9,12,14,15,16,16,16,16,15,14,12],leaf);
+ line(x+6,y+11,x+10,y+15,leaf[2],2);line(x+8,y+11,x+11,y+14,leaf[4]);
+ line(x-6,y+13,x-9,y+16,leaf[3]);rect(x-11,y+13,4,1,leaf[5]);
+ for(let i=-13;i<=13;i++){
+   const j=y+16+R(2.8*(i/13)**2);
+   rect(x+i,j,1,4,ink);rect(x+i,j+1,1,2,i<5?leaf[2]:leaf[1]);
+   px(x+i,j+1,i<2?leaf[4]:leaf[3]);
+   if(i%3===0)px(x+i,j+2,brass[3]);
+ }
+ line(x-9,y+19,x-13,y+10,brass[1],2);line(x-9,y+19,x-13,y+10,brass[4]);
+ for(let j=0;j<3;j++){
+   rect(x-15+j,y+11+2*j,2,2,brass[3]);px(x-15+j,y+11+2*j,brass[5]);
+   rect(x-11+j,y+10+2*j,2,2,brass[3]);px(x-11+j,y+10+2*j,brass[5])
+ }
+ dot(x-9,y+18);
+}

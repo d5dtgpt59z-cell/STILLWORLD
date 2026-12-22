@@ -1,0 +1,3378 @@
+{
+  "fps": 60,
+  "waitSeconds": [
+    0,
+    1,
+    3
+  ],
+  "activeSeconds": [
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "relay": {
+    "commands": 3,
+    "damage": 243,
+    "party": [
+      230,
+      175,
+      152
+    ]
+  },
+  "repeatedE": {
+    "bridge": {
+      "wait": {
+        "outcome": "win",
+        "commands": 17,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            184,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            34,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            192,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            165
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            414
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    "mine": {
+      "wait": {
+        "outcome": "win",
+        "commands": 14,
+        "party": [
+          14,
+          109,
+          119
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 0,
+        "best": 58,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            0,
+            4,
+            86
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 9,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            101,
+            135
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 9
+        },
+        {
+          "outcome": "loss",
+          "commands": 8,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            137,
+            135
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 11
+        },
+        {
+          "outcome": "loss",
+          "commands": 5,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            274,
+            135
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 4,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            317,
+            135
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 11
+        }
+      ]
+    },
+    "parasol": {
+      "wait": {
+        "outcome": "win",
+        "commands": 7,
+        "party": [
+          183,
+          128,
+          105
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 58,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            136,
+            128,
+            105
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            136,
+            128,
+            105
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            136,
+            81,
+            105
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 3
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            136,
+            81,
+            105
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            136,
+            81,
+            58
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 6
+        }
+      ]
+    },
+    "coffin": {
+      "wait": {
+        "outcome": "win",
+        "commands": 8,
+        "party": [
+          148,
+          175,
+          70
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 58,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 8,
+          "party": [
+            148,
+            93,
+            70
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 8,
+          "party": [
+            148,
+            93,
+            70
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 8,
+          "party": [
+            66,
+            93,
+            70
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 8,
+          "party": [
+            66,
+            93,
+            70
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 8,
+          "party": [
+            66,
+            11,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 6
+        }
+      ]
+    },
+    "ray": {
+      "wait": {
+        "outcome": "win",
+        "commands": 7,
+        "party": [
+          198,
+          87,
+          64
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 58,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            198,
+            87,
+            64
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            166,
+            55,
+            32
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            166,
+            55,
+            32
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 3
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            166,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 6
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            166,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 58,
+          "interruptions": 6
+        }
+      ]
+    },
+    "grove": {
+      "wait": {
+        "outcome": "win",
+        "commands": 11,
+        "party": [
+          74,
+          54,
+          113
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 4,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            156,
+            54,
+            78
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 9,
+          "party": [
+            156,
+            183,
+            78
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 9,
+          "party": [
+            74,
+            54,
+            78
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 7
+        },
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            74,
+            0,
+            78
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 8
+        },
+        {
+          "outcome": "loss",
+          "commands": 4,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            0,
+            276
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 14
+        }
+      ]
+    },
+    "warden": {
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          194,
+          103,
+          80
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 5,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            110,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            194,
+            67,
+            44
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            31
+          ],
+          "relays": 1,
+          "best": 174,
+          "interruptions": 11
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            366
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            624
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    "latch": {
+      "wait": {
+        "outcome": "win",
+        "commands": 7,
+        "party": [
+          202,
+          191,
+          80
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 60,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            202,
+            191,
+            80
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 60,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            202,
+            191,
+            80
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 60,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            158,
+            191,
+            80
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 60,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            158,
+            103,
+            80
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 60,
+          "interruptions": 6
+        },
+        {
+          "outcome": "win",
+          "commands": 7,
+          "party": [
+            158,
+            103,
+            80
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 60,
+          "interruptions": 6
+        }
+      ]
+    },
+    "tidebell": {
+      "wait": {
+        "outcome": "win",
+        "commands": 12,
+        "party": [
+          170,
+          71,
+          60
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            246,
+            39,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 3
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            54,
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            14,
+            0,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 6,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            39,
+            277
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 15
+        },
+        {
+          "outcome": "loss",
+          "commands": 4,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            387,
+            184
+          ],
+          "relays": 0,
+          "best": 116,
+          "interruptions": 12
+        }
+      ]
+    },
+    "echo": {
+      "wait": {
+        "outcome": "win",
+        "commands": 10,
+        "party": [
+          166,
+          199,
+          88
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 0,
+        "best": 61,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            210,
+            155,
+            88
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 61,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            210,
+            155,
+            88
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 61,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            166,
+            78,
+            88
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 61,
+          "interruptions": 10
+        },
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            122,
+            34,
+            11
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 61,
+          "interruptions": 15
+        },
+        {
+          "outcome": "win",
+          "commands": 9,
+          "party": [
+            78,
+            1,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 61,
+          "interruptions": 20
+        }
+      ]
+    },
+    "chorus": {
+      "wait": {
+        "outcome": "win",
+        "commands": 17,
+        "party": [
+          157,
+          38,
+          55
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 4,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            177,
+            53,
+            30
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 3
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            44,
+            0,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 11,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            400,
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 8,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            574,
+            59
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 13
+        },
+        {
+          "outcome": "loss",
+          "commands": 8,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            574,
+            59
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 11
+        }
+      ]
+    },
+    "trawl": {
+      "wait": {
+        "outcome": "win",
+        "commands": 10,
+        "party": [
+          230,
+          86,
+          63
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 0,
+        "best": 62,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            198,
+            54,
+            31
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 62,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 10,
+          "party": [
+            66,
+            0,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 62,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 5,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            36,
+            135
+          ],
+          "relays": 0,
+          "best": 62,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 3,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            138,
+            135
+          ],
+          "relays": 0,
+          "best": 62,
+          "interruptions": 13
+        },
+        {
+          "outcome": "loss",
+          "commands": 3,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            138,
+            135
+          ],
+          "relays": 0,
+          "best": 62,
+          "interruptions": 13
+        }
+      ]
+    },
+    "winch": {
+      "wait": {
+        "outcome": "win",
+        "commands": 16,
+        "party": [
+          262,
+          149,
+          126
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            262,
+            149,
+            50
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            262,
+            73,
+            126
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            262,
+            0,
+            97
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            204,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 174,
+          "interruptions": 7
+        },
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            52,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 174,
+          "interruptions": 13
+        }
+      ]
+    },
+    "watch": {
+      "wait": {
+        "outcome": "win",
+        "commands": 14,
+        "party": [
+          144,
+          89,
+          66
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 0,
+        "best": 63,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 13,
+          "party": [
+            144,
+            45,
+            66
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 63,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 13,
+          "party": [
+            18,
+            45,
+            22
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 0,
+          "best": 63,
+          "interruptions": 8
+        },
+        {
+          "outcome": "loss",
+          "commands": 9,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            0,
+            189
+          ],
+          "relays": 0,
+          "best": 63,
+          "interruptions": 8
+        },
+        {
+          "outcome": "loss",
+          "commands": 4,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            143,
+            300
+          ],
+          "relays": 0,
+          "best": 63,
+          "interruptions": 11
+        },
+        {
+          "outcome": "loss",
+          "commands": 4,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            143,
+            300
+          ],
+          "relays": 0,
+          "best": 63,
+          "interruptions": 11
+        }
+      ]
+    },
+    "clerk": {
+      "wait": {
+        "outcome": "win",
+        "commands": 17,
+        "party": [
+          270,
+          131,
+          108
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            214,
+            131,
+            108
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            270,
+            68,
+            108
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            270,
+            103,
+            17
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            242,
+            40,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 8
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            88,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 15
+        }
+      ]
+    },
+    "escort": {
+      "wait": {
+        "outcome": "win",
+        "commands": 22,
+        "party": [
+          250,
+          111,
+          0
+        ],
+        "foes": [
+          0,
+          0
+        ],
+        "relays": 4,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            222,
+            0,
+            88
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 22,
+          "party": [
+            166,
+            20,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            222,
+            20,
+            0
+          ],
+          "foes": [
+            0,
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 9,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            653,
+            170
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 16
+        },
+        {
+          "outcome": "loss",
+          "commands": 9,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            653,
+            170
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 15
+        }
+      ]
+    },
+    "governor": {
+      "wait": {
+        "outcome": "win",
+        "commands": 22,
+        "party": [
+          278,
+          88,
+          65
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 4,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 21,
+          "party": [
+            278,
+            0,
+            65
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            230,
+            88,
+            65
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            230,
+            0,
+            26
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            362
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 7
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            491
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 8
+        }
+      ]
+    },
+    "postmaster": {
+      "wait": {
+        "outcome": "win",
+        "commands": 13,
+        "party": [
+          49,
+          286
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 13,
+          "party": [
+            126,
+            286
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 243,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 13,
+          "party": [
+            126,
+            209
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            126,
+            286
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            0,
+            172
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 11,
+          "party": [
+            0,
+            18
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 7
+        }
+      ]
+    },
+    "leviathan": {
+      "wait": {
+        "outcome": "win",
+        "commands": 20,
+        "party": [
+          294,
+          121,
+          98
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 249,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            253,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 249,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 21,
+          "party": [
+            294,
+            18,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 249,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            294,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 180,
+          "interruptions": 7
+        },
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            294,
+            0,
+            62
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 180,
+          "interruptions": 12
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            37,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 180,
+          "interruptions": 12
+        }
+      ]
+    },
+    "briar": {
+      "wait": {
+        "outcome": "win",
+        "commands": 21,
+        "party": [
+          302,
+          30,
+          114
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 4,
+        "best": 255,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            302,
+            97,
+            74
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 255,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 22,
+          "party": [
+            267,
+            0,
+            74
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 255,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 21,
+          "party": [
+            302,
+            0,
+            34
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 186,
+          "interruptions": 9
+        },
+        {
+          "outcome": "loss",
+          "commands": 20,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            85
+          ],
+          "relays": 0,
+          "best": 186,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 17,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            227
+          ],
+          "relays": 0,
+          "best": 186,
+          "interruptions": 12
+        }
+      ]
+    },
+    "diver": {
+      "wait": {
+        "outcome": "win",
+        "commands": 21,
+        "party": [
+          310,
+          123,
+          100
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 261,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            310,
+            75,
+            52
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 261,
+          "interruptions": 1
+        },
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            138,
+            75,
+            52
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 261,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            262,
+            27,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 261,
+          "interruptions": 7
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            310,
+            27,
+            4
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 195,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            512
+          ],
+          "relays": 0,
+          "best": 192,
+          "interruptions": 8
+        }
+      ]
+    },
+    "conductor": {
+      "wait": {
+        "outcome": "win",
+        "commands": 24,
+        "party": [
+          318,
+          131,
+          108
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 5,
+        "best": 267,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            272,
+            137,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 6,
+          "best": 267,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            213,
+            137,
+            9
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 267,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 21,
+          "party": [
+            272,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 267,
+          "interruptions": 9
+        },
+        {
+          "outcome": "win",
+          "commands": 21,
+          "party": [
+            318,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 198,
+          "interruptions": 12
+        },
+        {
+          "outcome": "loss",
+          "commands": 18,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            44
+          ],
+          "relays": 0,
+          "best": 198,
+          "interruptions": 12
+        }
+      ]
+    },
+    "bailiff": {
+      "wait": {
+        "outcome": "win",
+        "commands": 23,
+        "party": [
+          326,
+          127,
+          104
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 4,
+        "best": 273,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            276,
+            77,
+            54
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 273,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            226,
+            83,
+            60
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 273,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            326,
+            83,
+            60
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 216,
+          "interruptions": 7
+        },
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            232,
+            33,
+            10
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 216,
+          "interruptions": 11
+        },
+        {
+          "outcome": "loss",
+          "commands": 17,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            140
+          ],
+          "relays": 0,
+          "best": 216,
+          "interruptions": 14
+        }
+      ]
+    },
+    "sentinel": {
+      "wait": {
+        "outcome": "win",
+        "commands": 23,
+        "party": [
+          334,
+          132,
+          109
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 4,
+        "best": 279,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 23,
+          "party": [
+            283,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 279,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            334,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 279,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 20,
+          "party": [
+            146,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 210,
+          "interruptions": 9
+        },
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            334,
+            0,
+            64
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 210,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 12,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            1128
+          ],
+          "relays": 0,
+          "best": 210,
+          "interruptions": 11
+        }
+      ]
+    },
+    "archive": {
+      "wait": {
+        "outcome": "win",
+        "commands": 27,
+        "party": [
+          156,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 4,
+        "best": 285,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 24,
+          "party": [
+            156,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 3,
+          "best": 285,
+          "interruptions": 3
+        },
+        {
+          "outcome": "win",
+          "commands": 25,
+          "party": [
+            37,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 4,
+          "best": 285,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 19,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            559
+          ],
+          "relays": 0,
+          "best": 257,
+          "interruptions": 8
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            1042
+          ],
+          "relays": 1,
+          "best": 216,
+          "interruptions": 10
+        },
+        {
+          "outcome": "loss",
+          "commands": 11,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            1454
+          ],
+          "relays": 0,
+          "best": 216,
+          "interruptions": 11
+        }
+      ]
+    }
+  },
+  "bridgeMisses": [
+    {
+      "attackAt": 1,
+      "wait": {
+        "outcome": "win",
+        "commands": 20,
+        "party": [
+          146,
+          13,
+          4
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 168,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            100,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 0,
+          "best": 168,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            311
+          ],
+          "relays": 0,
+          "best": 138,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            228
+          ],
+          "relays": 0,
+          "best": 138,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 11,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            640
+          ],
+          "relays": 0,
+          "best": 138,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 7,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            994
+          ],
+          "relays": 0,
+          "best": 87,
+          "interruptions": 7
+        }
+      ]
+    },
+    {
+      "attackAt": 2,
+      "wait": {
+        "outcome": "win",
+        "commands": 20,
+        "party": [
+          230,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 162,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 19,
+          "party": [
+            138,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 162,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            265
+          ],
+          "relays": 2,
+          "best": 162,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            2,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 162,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            384
+          ],
+          "relays": 1,
+          "best": 162,
+          "interruptions": 9
+        },
+        {
+          "outcome": "loss",
+          "commands": 11,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            501
+          ],
+          "relays": 0,
+          "best": 116,
+          "interruptions": 10
+        }
+      ]
+    },
+    {
+      "attackAt": 3,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 0,
+        "best": 174,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "loss",
+          "commands": 17,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            20
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 3
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            34
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 14,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            63
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            99
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            414
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 4,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          146,
+          13,
+          4
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 1,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            100,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            221
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            102
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 12,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            443
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 9,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            791
+          ],
+          "relays": 0,
+          "best": 116,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 5,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            138,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            124
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            80,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            243
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            539
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 6,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 1,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            26,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            34,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            192,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            193
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            414
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 7,
+      "wait": {
+        "outcome": "loss",
+        "commands": 17,
+        "party": [
+          0,
+          0,
+          0
+        ],
+        "foes": [
+          60
+        ],
+        "relays": 2,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            138,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            147
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            94
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 12,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            426
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            617
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 8,
+      "wait": {
+        "outcome": "win",
+        "commands": 17,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 2,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            26,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            124
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "win",
+          "commands": 17,
+          "party": [
+            80,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 5
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            243
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            539
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 9,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          118,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 3,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 18,
+          "party": [
+            138,
+            0,
+            22
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 5,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            34,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "win",
+          "commands": 15,
+          "party": [
+            192,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 13,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            165
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            501
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    },
+    {
+      "attackAt": 10,
+      "wait": {
+        "outcome": "win",
+        "commands": 18,
+        "party": [
+          26,
+          0,
+          0
+        ],
+        "foes": [
+          0
+        ],
+        "relays": 2,
+        "best": 243,
+        "interruptions": 0
+      },
+      "active": [
+        {
+          "outcome": "win",
+          "commands": 16,
+          "party": [
+            138,
+            0,
+            0
+          ],
+          "foes": [
+            0
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 2
+        },
+        {
+          "outcome": "loss",
+          "commands": 15,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            130
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 16,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            47
+          ],
+          "relays": 2,
+          "best": 243,
+          "interruptions": 4
+        },
+        {
+          "outcome": "loss",
+          "commands": 12,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            323
+          ],
+          "relays": 1,
+          "best": 243,
+          "interruptions": 6
+        },
+        {
+          "outcome": "loss",
+          "commands": 10,
+          "party": [
+            0,
+            0,
+            0
+          ],
+          "foes": [
+            501
+          ],
+          "relays": 0,
+          "best": 174,
+          "interruptions": 9
+        }
+      ]
+    }
+  ],
+  "runs": 280,
+  "openingRecovery": 3,
+  "mineTarget": {
+    "interruption": "shift",
+    "actor": "Sable",
+    "target": "Tinwhistle",
+    "confirmed": true
+  }
+}

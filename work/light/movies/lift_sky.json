@@ -1,0 +1,120 @@
+{
+  "id": "lift_sky",
+  "total": 370,
+  "fps": 24,
+  "title": "A Light Below",
+  "shots": [
+    [
+      "Establish · A Light Below",
+      54
+    ],
+    [
+      "Pip · 0",
+      71
+    ],
+    [
+      "What remains",
+      48
+    ],
+    [
+      "Answer",
+      65
+    ],
+    [
+      "Pip · 2",
+      83
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      123,
+      "Pip",
+      "A light’s coming up through the waves."
+    ],
+    [
+      128,
+      236,
+      "Venn",
+      "Those are platforms. Someone down\nthere still knows the timetable."
+    ],
+    [
+      241,
+      319,
+      "Pip",
+      "When we reach the Drowned\nLine, let’s go down."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "promo",
+      "trim": 322,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          331,
+          0.72
+        ],
+        [
+          370,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 740000,
+    "peak": 0.4162500202655792,
+    "rms": 0.05175187993579153
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "63987d6202cc9496b49195f1baf242fdfdcccb54d55618899fc023577c279c9e",
+    "53": "eeb9444763a1bb4e1b7616b89e80114351a62aa37c6bffd6dd07863957e357fd",
+    "54": "254b5e7b192b16bbe1557ac7fb3f0ba23775d8714df61dc23f1f64a3a00f05cf",
+    "89": "4730ce79a1e10e96e6fdaf217fc052ecb06ae1ef53b812ea9cc8d7cdeae5d7c0",
+    "124": "5c60a47f3202ae62b4b945375e49a4e4d66c5e8e748d9acb016e70775005006a",
+    "125": "66817de3832df861f66b758371c6a217d8f485a0b3880dfc8c515131077d7b24",
+    "149": "2dd56859f110d7ef8918a4fc6050db4344b45afa5e6cae8875b62663f8b26b17",
+    "172": "3976e4a5d3e45192a0abadc6a782f61e98444af6b1a00547de278a44e015738f",
+    "173": "1e5a314ac093b18de4148b527c3da68dd24089a701d6ce054e6788f56620e6da",
+    "205": "0bbcc91e7c702aaf3150439326e2d54057be3d976d6019c508fa581e21c9ff2b",
+    "237": "97c31f25b70f1883023556dc8d7055d8642d7a2dded512f24db6832aa7bc07c8",
+    "238": "78b1c4bf48db8080bafddb68a17b679dcef1e8ff7cf1ed5a171715b02527044a",
+    "279": "0a63847cdcd35561cc116c2f645c554e03bbbdc4e6eb930b45268f2b8708ac94",
+    "320": "418495bd0dfebe13c55e068bd61b5d3715c7736a925eac48d95bad1773eddb06",
+    "321": "980fbcd3458cfe98df428b691fbc14f39518e686957afadd60023639647425e4",
+    "345": "5a85a8deef15af05fb1517c5d0eea9994a1517ebdadb99ba4e61753586e3f099",
+    "369": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "15.416667",
+      "nb_frames": "370"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "15.416000",
+      "nb_frames": "724"
+    }
+  ],
+  "sha256": "be7671b0f9798e6d04c47c4b5f3e7d0cb9134ac7ff1741e59e7ea427269c6b49"
+}

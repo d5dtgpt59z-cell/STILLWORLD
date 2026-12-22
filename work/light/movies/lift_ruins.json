@@ -1,0 +1,133 @@
+{
+  "id": "lift_ruins",
+  "total": 479,
+  "fps": 24,
+  "title": "The Door They Drew",
+  "shots": [
+    [
+      "Establish · The Door They Drew",
+      54
+    ],
+    [
+      "Pip · 0",
+      121
+    ],
+    [
+      "What remains",
+      89
+    ],
+    [
+      "Listen",
+      29
+    ],
+    [
+      "Pip · 2",
+      63
+    ],
+    [
+      "Venn · 3",
+      74
+    ],
+    [
+      "Hold",
+      49
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      173,
+      "Pip",
+      "The people who lived here drew their\ndoors on the wall before they left."
+    ],
+    [
+      178,
+      262,
+      "Venn",
+      "There’s a bow behind this\none. Look at the string."
+    ],
+    [
+      296,
+      354,
+      "Pip",
+      "It’s a bell rope."
+    ],
+    [
+      359,
+      428,
+      "Venn",
+      "The Tidebow. It’ll give us a head start."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "morning",
+      "trim": 42,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          440,
+          0.72
+        ],
+        [
+          479,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 958000,
+    "peak": 0.3136816620826721,
+    "rms": 0.04040578173939633
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "8b1f1344a56f08fc2bfa3df143d71ce3fb6890be4c1897bf2b83b3e671baf0a7",
+    "53": "7b70becba2fe0f7db6499172caa33869d4f9ac7c258b54426cd5d1b47e4853a1",
+    "54": "896f0fe3c3122bbdf098386bd16ba0f2616f16787eba19f4e94599408edbdc54",
+    "114": "f7efe10a14e8c8db3c3099e0c82881eb9aa764ff0c0073a0d550c4a44aa5f350",
+    "174": "46054d5909f45ebf5bbf893a9bc10140d909142b0d81b5e33782f47aa041dd93",
+    "175": "6621ddf6740eb822cfb99ac8f8afbfafdf6f2d12e66c7a339497be11043f1470",
+    "219": "a9c6ac4797b1b38b2ed06af6b779b7a4e49fe7f37e3f87bf0e3c9628802c8d25",
+    "263": "dbb76251de105f398cbacd82180c0c8ec2537ca664ce845408d3c6ad2ad571f3",
+    "264": "bf890758737081763c33d1eb522fc57bfb35b8b1b8dbfb039895e7be37868355",
+    "278": "d6cca108427a3cef817c47b1e7d234545b16dbb9020a6039023415ac13b19169",
+    "292": "cf609af51be73acd9fa90c82cbaa773dca427ab8efe7c568d71b169c6d8452f5",
+    "293": "27b3f3494d8d976796bfafa007f40492b795a411705dd95929e30f131a0a4407",
+    "324": "48df753041e9136ea97a0620038be0e0e83f26e5c83022e53f6090a8ebb50ad3",
+    "355": "b7a0d3ff49f3266a1defa496d31ccb79f86f4b91c402647f38af45c3ae94b49d",
+    "356": "0e34264c080ccb786067a2860826a0f5d7904429d0ee45485cdf1a451d961fa8",
+    "393": "9248e15014f5338ba5a9755d3985d3417661efe70a043afe77d4137afacb32c5",
+    "429": "0c26c424719deb539767c05501310fa2bcc8d8a70fa386cd3c8dc3dc49406d13",
+    "430": "8859dc81457b7c726b57334ca58b97d57abf7e99df26b4f0153666fd0e0c44ba",
+    "454": "f805796c9f20d0b2513fb25309b49057edb3c7a629cfb6de835271a2439ec494",
+    "478": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "19.958333",
+      "nb_frames": "479"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "19.958000",
+      "nb_frames": "937"
+    }
+  ],
+  "sha256": "fae5de47caac2c000e479d25c29bf0e0556a4aed658d39d55d49ce207ee49419"
+}

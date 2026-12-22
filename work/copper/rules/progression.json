@@ -1,0 +1,327 @@
+{
+  "rows": [
+    {
+      "chapter": 1,
+      "low": {
+        "chapter": 1,
+        "start": 1,
+        "pre": 2,
+        "end": 5,
+        "xp": 234,
+        "points": 2
+      },
+      "high": {
+        "chapter": 1,
+        "start": 1,
+        "pre": 3,
+        "end": 7,
+        "xp": 444,
+        "points": 2
+      }
+    },
+    {
+      "chapter": 2,
+      "low": {
+        "chapter": 2,
+        "start": 5,
+        "pre": 5,
+        "end": 7,
+        "xp": 430,
+        "points": 2
+      },
+      "high": {
+        "chapter": 2,
+        "start": 7,
+        "pre": 9,
+        "end": 11,
+        "xp": 865,
+        "points": 3
+      }
+    },
+    {
+      "chapter": 3,
+      "low": {
+        "chapter": 3,
+        "start": 7,
+        "pre": 8,
+        "end": 9,
+        "xp": 700,
+        "points": 3
+      },
+      "high": {
+        "chapter": 3,
+        "start": 11,
+        "pre": 12,
+        "end": 14,
+        "xp": 1270,
+        "points": 3
+      }
+    },
+    {
+      "chapter": 4,
+      "low": {
+        "chapter": 4,
+        "start": 9,
+        "pre": 10,
+        "end": 12,
+        "xp": 1005,
+        "points": 3
+      },
+      "high": {
+        "chapter": 4,
+        "start": 14,
+        "pre": 16,
+        "end": 17,
+        "xp": 1735,
+        "points": 4
+      }
+    },
+    {
+      "chapter": 5,
+      "low": {
+        "chapter": 5,
+        "start": 12,
+        "pre": 13,
+        "end": 14,
+        "xp": 1335,
+        "points": 3
+      },
+      "high": {
+        "chapter": 5,
+        "start": 17,
+        "pre": 19,
+        "end": 20,
+        "xp": 2240,
+        "points": 4
+      }
+    },
+    {
+      "chapter": 6,
+      "low": {
+        "chapter": 6,
+        "start": 14,
+        "pre": 15,
+        "end": 17,
+        "xp": 1690,
+        "points": 4
+      },
+      "high": {
+        "chapter": 6,
+        "start": 20,
+        "pre": 22,
+        "end": 23,
+        "xp": 2785,
+        "points": 5
+      }
+    },
+    {
+      "chapter": 7,
+      "low": {
+        "chapter": 7,
+        "start": 17,
+        "pre": 17,
+        "end": 19,
+        "xp": 2085,
+        "points": 4
+      },
+      "high": {
+        "chapter": 7,
+        "start": 23,
+        "pre": 25,
+        "end": 26,
+        "xp": 3385,
+        "points": 5
+      }
+    },
+    {
+      "chapter": 8,
+      "low": {
+        "chapter": 8,
+        "start": 19,
+        "pre": 20,
+        "end": 21,
+        "xp": 2500,
+        "points": 4
+      },
+      "high": {
+        "chapter": 8,
+        "start": 26,
+        "pre": 28,
+        "end": 29,
+        "xp": 4020,
+        "points": 5
+      }
+    },
+    {
+      "chapter": 9,
+      "low": {
+        "chapter": 9,
+        "start": 21,
+        "pre": 22,
+        "end": 24,
+        "xp": 2940,
+        "points": 5
+      },
+      "high": {
+        "chapter": 9,
+        "start": 29,
+        "pre": 31,
+        "end": 32,
+        "xp": 4660,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 10,
+      "low": {
+        "chapter": 10,
+        "start": 24,
+        "pre": 25,
+        "end": 26,
+        "xp": 3405,
+        "points": 5
+      },
+      "high": {
+        "chapter": 10,
+        "start": 32,
+        "pre": 34,
+        "end": 35,
+        "xp": 5335,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 11,
+      "low": {
+        "chapter": 11,
+        "start": 26,
+        "pre": 27,
+        "end": 29,
+        "xp": 3895,
+        "points": 5
+      },
+      "high": {
+        "chapter": 11,
+        "start": 35,
+        "pre": 36,
+        "end": 38,
+        "xp": 6045,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 12,
+      "low": {
+        "chapter": 12,
+        "start": 29,
+        "pre": 29,
+        "end": 31,
+        "xp": 4410,
+        "points": 6
+      },
+      "high": {
+        "chapter": 12,
+        "start": 38,
+        "pre": 39,
+        "end": 41,
+        "xp": 6790,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 13,
+      "low": {
+        "chapter": 13,
+        "start": 31,
+        "pre": 32,
+        "end": 33,
+        "xp": 4950,
+        "points": 6
+      },
+      "high": {
+        "chapter": 13,
+        "start": 41,
+        "pre": 42,
+        "end": 43,
+        "xp": 7570,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 14,
+      "low": {
+        "chapter": 14,
+        "start": 33,
+        "pre": 34,
+        "end": 36,
+        "xp": 5515,
+        "points": 6
+      },
+      "high": {
+        "chapter": 14,
+        "start": 43,
+        "pre": 45,
+        "end": 46,
+        "xp": 8385,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 15,
+      "low": {
+        "chapter": 15,
+        "start": 36,
+        "pre": 36,
+        "end": 38,
+        "xp": 6105,
+        "points": 6
+      },
+      "high": {
+        "chapter": 15,
+        "start": 46,
+        "pre": 48,
+        "end": 49,
+        "xp": 9235,
+        "points": 6
+      }
+    },
+    {
+      "chapter": 16,
+      "low": {
+        "chapter": 16,
+        "start": 38,
+        "pre": 39,
+        "end": 40,
+        "xp": 6560,
+        "points": 6
+      },
+      "high": {
+        "chapter": 16,
+        "start": 49,
+        "pre": 50,
+        "end": 50,
+        "xp": 9720,
+        "points": 6
+      }
+    }
+  ],
+  "totals": {
+    "reloaded": 75,
+    "duplicates": 602,
+    "choices": 96
+  },
+  "shopping": [
+    {
+      "travelers": 3,
+      "before": 3400,
+      "cost": 1905,
+      "left": 1495
+    },
+    {
+      "travelers": 8,
+      "before": 6550,
+      "cost": 5080,
+      "left": 1470
+    }
+  ]
+}

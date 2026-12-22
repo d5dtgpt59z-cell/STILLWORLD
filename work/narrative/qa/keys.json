@@ -1,0 +1,446 @@
+{
+ "coastStop": [
+  "writing.js",
+  9
+ ],
+ "firstPost": [
+  "homecoming.js",
+  7
+ ],
+ "joined": [
+  "writing.js",
+  7
+ ],
+ "eastStop": [
+  "writing.js",
+  12
+ ],
+ "eastTaken": [
+  "writing.js",
+  12
+ ],
+ "road01a": [
+  "game.js",
+  5
+ ],
+ "road01b": [
+  "game.js",
+  5
+ ],
+ "gFuneral": [
+  "grove/script.js",
+  17
+ ],
+ "gWon": [
+  "grove/script.js",
+  9
+ ],
+ "road02c": [
+  "game.js",
+  5
+ ],
+ "road02a": [
+  "game.js",
+  3
+ ],
+ "road02b": [
+  "game.js",
+  5
+ ],
+ "sWon": [
+  "voyage/line.js",
+  8
+ ],
+ "sLevel": [
+  "voyage/line.js",
+  13
+ ],
+ "sSisters": [
+  "voyage/line.js",
+  8
+ ],
+ "road03a": [
+  "game.js",
+  5
+ ],
+ "road03b": [
+  "game.js",
+  6
+ ],
+ "aAnswer": [
+  "voyage/rest.js",
+  11
+ ],
+ "aPast": [
+  "voyage/rest.js",
+  15
+ ],
+ "road04a": [
+  "game.js",
+  5
+ ],
+ "road04b": [
+  "game.js",
+  5
+ ],
+ "qMap": [
+  "crossing/quay.js",
+  7
+ ],
+ "qWon": [
+  "crossing/quay.js",
+  8
+ ],
+ "qDecision": [
+  "crossing/quay.js",
+  6
+ ],
+ "road05a": [
+  "game.js",
+  6
+ ],
+ "road05b": [
+  "game.js",
+  4
+ ],
+ "cRoll": [
+  "crossing/city.js",
+  12
+ ],
+ "cBelow": [
+  "crossing/city.js",
+  10
+ ],
+ "cPress": [
+  "crossing/city.js",
+  14
+ ],
+ "road06a": [
+  "game.js",
+  4
+ ],
+ "road06b": [
+  "game.js",
+  5
+ ],
+ "road06c": [
+  "game.js",
+  4
+ ],
+ "tEngine": [
+  "crossing/spire.js",
+  8
+ ],
+ "tLetter": [
+  "crossing/spire.js",
+  15
+ ],
+ "tTower": [
+  "crossing/spire.js",
+  9
+ ],
+ "tLetters": [
+  "crossing/spire.js",
+  5
+ ],
+ "forwarding": [
+  "homecoming.js",
+  3
+ ],
+ "road07a": [
+  "game.js",
+  6
+ ],
+ "road07b": [
+  "game.js",
+  6
+ ],
+ "rStart": [
+  "returns/round.js",
+  4
+ ],
+ "rInside": [
+  "returns/round.js",
+  8
+ ],
+ "rWon": [
+  "returns/round.js",
+  7
+ ],
+ "road08a": [
+  "game.js",
+  3
+ ],
+ "road08b": [
+  "game.js",
+  5
+ ],
+ "saltTrain": [
+  "sequel/early.js",
+  6
+ ],
+ "saltMap": [
+  "sequel/early.js",
+  7
+ ],
+ "sableMargin": [
+  "homecoming.js",
+  7
+ ],
+ "saltDecide": [
+  "sequel/early.js",
+  6
+ ],
+ "road09a": [
+  "game.js",
+  5
+ ],
+ "road09b": [
+  "game.js",
+  4
+ ],
+ "road09c": [
+  "game.js",
+  5
+ ],
+ "leafHands": [
+  "sequel/early.js",
+  9
+ ],
+ "leafHome": [
+  "sequel/early.js",
+  9
+ ],
+ "leafRims": [
+  "sequel/early.js",
+  7
+ ],
+ "road10a": [
+  "game.js",
+  5
+ ],
+ "road10b": [
+  "game.js",
+  4
+ ],
+ "road10c": [
+  "game.js",
+  3
+ ],
+ "deepBelow": [
+  "sequel/early.js",
+  8
+ ],
+ "deepLoss": [
+  "sequel/early.js",
+  8
+ ],
+ "deepAnswer": [
+  "sequel/early.js",
+  8
+ ],
+ "road11a": [
+  "game.js",
+  4
+ ],
+ "road11b": [
+  "game.js",
+  6
+ ],
+ "lNoll": [
+  "sequel/late.js",
+  9
+ ],
+ "lBess": [
+  "sequel/late.js",
+  9
+ ],
+ "lOffer": [
+  "sequel/late.js",
+  9
+ ],
+ "road12a": [
+  "game.js",
+  4
+ ],
+ "road12b": [
+  "game.js",
+  4
+ ],
+ "nLetter": [
+  "sequel/late.js",
+  9
+ ],
+ "ownPlace": [
+  "homecoming.js",
+  7
+ ],
+ "nClaims": [
+  "sequel/late.js",
+  11
+ ],
+ "nStamp": [
+  "sequel/late.js",
+  6
+ ],
+ "road13a": [
+  "game.js",
+  5
+ ],
+ "road13b": [
+  "game.js",
+  4
+ ],
+ "road13c": [
+  "game.js",
+  5
+ ],
+ "oGate": [
+  "sequel/late.js",
+  6
+ ],
+ "oLatch": [
+  "sequel/late.js",
+  8
+ ],
+ "oReply": [
+  "sequel/late.js",
+  10
+ ],
+ "road14a": [
+  "game.js",
+  6
+ ],
+ "road14b": [
+  "game.js",
+  5
+ ],
+ "road14c": [
+  "game.js",
+  5
+ ],
+ "mBell": [
+  "sequel/finale.js",
+  10
+ ],
+ "mEntry": [
+  "sequel/finale.js",
+  11
+ ],
+ "mWeight": [
+  "sequel/finale.js",
+  11
+ ],
+ "mSix": [
+  "sequel/finale.js",
+  7
+ ],
+ "mWait": [
+  "sequel/finale.js",
+  7
+ ],
+ "mTalk": [
+  "sequel/finale.js",
+  7
+ ],
+ "road15a": [
+  "game.js",
+  4
+ ],
+ "road15b": [
+  "game.js",
+  5
+ ],
+ "dSurvey": [
+  "sequel/morning.js",
+  8
+ ],
+ "dMusicians": [
+  "sequel/morning.js",
+  8
+ ],
+ "dCircle": [
+  "sequel/morning.js",
+  7
+ ],
+ "dPaid": [
+  "sequel/morning.js",
+  7
+ ],
+ "road16a": [
+  "game.js",
+  5
+ ],
+ "road16b": [
+  "game.js",
+  5
+ ],
+ "road16c": [
+  "game.js",
+  5
+ ],
+ "table10": [
+  "world/depths.js",
+  5
+ ],
+ "table12": [
+  "world/depths.js",
+  6
+ ],
+ "table13": [
+  "world/depths.js",
+  5
+ ],
+ "table15": [
+  "world/depths.js",
+  7
+ ],
+ "fireLeft": [
+  "world/depths.js",
+  5
+ ],
+ "fireCarried": [
+  "world/depths.js",
+  6
+ ],
+ "bay": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "works": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "wood": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "city": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "lane": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "abbey": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "quay": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "rill": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "sky": [
+  "neighborhoods/stories.js",
+  2
+ ],
+ "pilgrim": [
+  "neighborhoods/stories.js",
+  2
+ ]
+}

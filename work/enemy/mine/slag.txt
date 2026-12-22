@@ -1,0 +1,113 @@
+  // Slagback's feet lock to the ground during its breath and shoulder load.
+  // The shoulder plates move first, the jut of the nose follows. Then
+  // the forelimbs swing out separately as the hind feet leave the floor.
+  function slag(){
+    const face=[142,130,190,126,227,127,264,144,310,191,304,234,274,240,247,233,242,239,223,236,206,246,182,237,181,223,152,215,158,201,163,190,144,185];
+    const front=[101,239,120,220,139,209,148,205,157,207,155,218,152,224,170,252,162,273,154,278,174,289,175,313,108,313,94,285];
+    const feet=[36,266,65,266,77,263,100,273,115,282,161,282,174,274,193,273,212,284,230,280,228,256,283,261,284,316,32,316];
+    const plume=[14,201,44,202,60,218,66,228,55,252,55,269,22,271];
+    const dorsal=[45,178,82,111,142,68,218,74,230,142,211,152,199,164,171,158,159,161,158,167,148,163,135,170,122,164,107,178,98,175,96,183,86,181,82,188,79,194,67,199,61,205,56,210,45,216];
+    const skull=pieceHead(0,face),crest=part(0,dorsal);
+    function pieceHead(i,mask){return part(i,mask,i===0?[dorsal]:[])}
+    const chassis=part(0,[21,39,305,39,304,310,18,311],[face,front,feet,plume,dorsal]);
+    const claws=part(0,feet,[front]),plateLeg=part(0,front),tail=part(0,plume);
+    const snout=[136,202,161,190,193,190,214,196,237,211,261,247,265,278,252,284,227,278,200,281,177,274,177,255,155,248,148,234];
+    const coil=[8,92,172,63,246,115,285,242,306,271,312,301,36,302,15,227];
+    const loaded=part(1,coil,[snout]),loadedHead=part(1,snout);
+    const launchLeg=[27,256,55,237,62,219,86,212,98,213,117,224,130,264,126,286,98,315,5,315];
+    const reaching=[117,217,118,190,140,175,167,181,178,202,196,207,204,218,228,225,248,260,217,281,177,270,161,257,147,255];
+    const farPaw=[256,211,275,200,304,202,318,240,282,265,254,248,248,233];
+    const bite=[141,120,169,89,214,105,255,131,283,146,291,180,269,191,254,215,250,231,222,217,198,205,173,192,166,184,154,177];
+    const neck=part(2,bite,[reaching,farPaw]);
+    const mid=part(2,[0,21,320,21,320,320,0,320],[bite,reaching,launchLeg,farPaw]);
+    const backKick=part(2,launchLeg),pounce=part(2,reaching),stretched=part(2,farPaw);
+    const paws=[86,259,160,277,205,275,211,243,269,267,288,313,88,310];
+    const grab=[138,207,150,189,195,170,224,178,218,212,190,225,163,230,149,225];
+    const spine=part(3,[36,20,290,20,294,317,30,317],[grab,paws]);
+    const planted=part(3,paws),curl=part(3,grab);
+    const ember='#ff9935',edge='#ffef82',shade='#190e25',wool='#26192e';
+    function pinFur(c,x,y,X,Y,d){
+      c.strokeStyle=shade;c.lineWidth=d;c.lineCap='round';
+      c.beginPath();c.moveTo(R(x),R(y));c.lineTo(R(X),R(Y));c.stroke()
+    }
+    function ready(c,t,load=0,flinch=0){
+      const cycle=t*tau/2.22,up=cos(cycle),rest=sin(cycle-.56);
+      const dy=R(up*3+17*load-10*flinch),dx=R(2*rest+4*load-8*flinch);
+      const nose=2.1*rest+16*load-12*flinch;
+      put(c,claws,0,0);
+      pinFur(c,70,271,91,221+dy,32);
+      pinFur(c,199,210+dy,252,270,28);
+      put(c,tail,56,231,56+dx,231+dy,12*sin(cycle*1.92-.44)+load*19);
+      fill(c,wool,[58,234,93,169+dy,189,140+dy,226,196+dy,208,252+dy,132,270,76,234+dy]);
+      put(c,chassis,0,0,dx,dy);
+      put(c,plateLeg,136,286);
+      put(c,crest,141,172,141+dx,172+dy,1.1*sin(cycle-.32)-load*4);
+      pinFur(c,188+dx,211+dy,220+dx,186+dy,44);
+      c.save();
+      const pt=hinge(c,189,197,189+dx,197+dy+2*rest,nose);
+      put(c,skull,0,0);
+      // On the exhale hot light ebbs in the four cuts below its eye.
+      c.globalAlpha*=.24+.17*up+.16*load;
+      for(let i=0;i<4;i++){
+        const x=196+i*7,y=213+i*2;
+        fill(c,i%2?ember:edge,[x,y,x+3,y+1,x-1,y+11,x-4,y+10])
+      }
+      c.restore();
+      return {eye:pt(246,206)}
+    }
+    function compress(c,t,load){
+      // Planted toes remain outside the rocking neck mask.
+      put(c,frames[1],0,0);
+      const nod=2.5*wave(t,.24)-3*(1-load);
+      c.save();const pt=hinge(c,175,232,175,232,nod);put(c,loadedHead,0,0);c.restore();
+      return {eye:pt(226,252)}
+    }
+    function leap(c,t,q){
+      const out=step(q,-.24,.016),home=step(q,.055,.355);
+      const push=hold(q,-.242,-.112,.022,.29),swing=hold(q,-.175,-.055,.08,.215);
+      const y=8*sin(PI*home)-6*sin(PI*out);
+      const point=hinge(c,145,211,145,211+y,8*sin(home*PI)-5*sin(out*PI));
+      put(c,stretched,249,224,247,223,-9*swing+23*home);
+      put(c,backKick,100,238,100,238,-18+19*push+28*home);
+      pinFur(c,85,229,191,207,58);
+      pinFur(c,199,185,252,225,43);
+      put(c,mid,0,0);
+      const a=7-12*push-5*home;
+      put(c,neck,204,171,204,171,a);
+      put(c,pounce,151,200,151,200,-17*swing+18*home);
+      return {eye:point(242,168+a*.67)}
+    }
+    function impact(c,t,hurt,fall){
+      const crush=fall>=0?step(fall,0,.30):0;
+      const recoil=fall>=0?1:hold(hurt,-.02,.064,.139,.282);
+      const bend=-6*recoil+7.5*crush;
+      const y=R(-recoil*4+23*crush);
+      put(c,planted,0,0);
+      pinFur(c,135,286,178,242+y,46);
+      pinFur(c,233,278,196,243+y,38);
+      c.save();
+      const pt=hinge(c,170,248,170,248+y,bend);
+      put(c,spine,0,0);put(c,curl,163,209,163,209,16*wave(t,.31)+27*crush);
+      c.restore();
+      return {eye:pt(198,158)}
+    }
+    return function animate(c,{t,move,q,hurt,fall}){
+      c.save();let res;
+      if(fall>=0){
+        if(fall<.156)res=impact(c,t,hurt,fall);
+        else res=compress(c,t,1)
+      }else if(hurt>=0){
+        if(hurt<.241)res=impact(c,t,hurt,-1);
+        else res=ready(c,t,.27*hold(hurt,.27,.32,.36,.418),1-step(hurt,.241,.33))
+      }else if(move==='coals'){
+        if(q<-.43)res=ready(c,t,step(q,-.56,-.43));
+        else if(q<-.245)res=compress(c,t,step(q,-.44,-.28));
+        else if(q<.319)res=leap(c,t,q);
+        else if(q<.399)res=compress(c,t,1-step(q,.319,.399));
+        else res=ready(c,t,1-ramp(q,.397,.548))
+      }else res=ready(c,t);
+      c.restore();return res
+    }
+  }
+  return id==='whistle'?whistle():slag()
+};

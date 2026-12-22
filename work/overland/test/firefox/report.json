@@ -1,0 +1,163 @@
+{
+  "browser": "firefox",
+  "sha256": "be659a0ed17856ba1209450a89d308245ae3e2104e42523eeb2f07ff468403fa",
+  "route": {
+    "foot": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 237,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "minimap-off": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 237,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "compass": false
+    },
+    "fountain-market": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 237,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": "rill",
+      "compass": true
+    },
+    "atlas": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 237,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "compass": true
+    },
+    "foot-moving": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 241.34999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "stag-moving": {
+      "chapter": 3,
+      "mode": "stag",
+      "x": 246.5999999999981,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "boat": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 237,
+      "y": 478.00000000000546,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "battle": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 26.800528504400063,
+      "y": 468.7023547081935,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "reward": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 26.800528504400063,
+      "y": 468.7023547081935,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "boat-resumed": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 26.800528504400063,
+      "y": 468.7023547081935,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "air": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 102.09000000000833,
+      "heading": -2.7755575615628914e-17,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "compass": true
+    },
+    "air-resumed": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 327.9900000000598,
+      "heading": -2.7755575615628914e-17,
+      "near": "line",
+      "atlas": false,
+      "local": null,
+      "compass": true
+    }
+  },
+  "errors": [],
+  "version": "148.0.2",
+  "battle": {
+    "encounter": "coffin",
+    "commands": 3,
+    "reward": {
+      "xp": 14,
+      "coins": 4,
+      "old": 215,
+      "total": 229,
+      "level": 5,
+      "up": false,
+      "next": 310,
+      "base": 215,
+      "item": 60,
+      "name": "Shrine bell II"
+    }
+  },
+  "flight": {
+    "cruise": 63.49999999999682,
+    "fast": 105.40999999999485,
+    "crossings": 2
+  },
+  "passed": true,
+  "ticks": 591
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070612">
+<title>STILLWORLD · The Seventh Minute | Magnusoft</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070612;color:#f5dda1;height:100dvh;display:grid;place-items:center;overflow:hidden}
+main{width:min(100vw,177.777778dvh);aspect-ratio:16/9;position:relative;overflow:hidden;box-shadow:0 0 96px #13203d7d}
+canvas{display:block;outline:none;image-rendering:pixelated;cursor:none;width:100%;height:100%}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#0c1020;font:20px Georgia,serif;letter-spacing:4px}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+</style>
+</head>
+<body>
+<main aria-label="STILLWORLD, The Seventh Minute">
+<canvas id="view" width="960" height="540" role="application" aria-label="STILLWORLD" aria-describedby="controls" tabindex="0"></canvas>
+<div class="sr" id="controls">Desktop keyboard. Move and select with W A S D. Shift runs. E confirms. X goes back. H opens your journal and controls. M toggles sound. T switches between Wait and Active battle timing. F toggles full screen.</div>
+<div class="sr" id="live" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="loading">S T I L L W O R L D</div><noscript>Enable JavaScript to play.</noscript>
+</main>
+<script src="assets.js"></script>
+<script src="type.js"></script>
+<script src="actors.js"></script>
+<script src="dialogue.js"></script>
+<script src="ridge/cape.js"></script>
+<script src="ridge/art.js"></script>
+<script src="ridge/story.js"></script>
+<script src="ridge/interface.js"></script>
+<script src="ridge/sound.js"></script>
+<script src="tide/audio.js"></script>
+<script src="tide/scene.js"></script>
+<script src="tide/room-fx.js"></script>
+<script src="tide/atmosphere.js"></script>
+<script src="lighthouse.js"></script>
+<script src="combat/sound.js"></script>
+<script src="combat/icons.js"></script>
+<script src="combat/paint.js"></script>
+<script src="combat/field.js"></script>
+<script src="combat/battle.js"></script>
+<script src="combat/effects.js"></script>
+<script src="combat/creature-fx.js"></script>
+<script src="combat/scene.js"></script>
+<script src="combat/hud.js"></script>
+<script src="encounter.js"></script>
+<script src="towns.js"></script>
+<script src="roaming.js"></script><script src="journey.js"></script>
+<script src="writing.js"></script>
+<script src="scenes.js"></script>
+<script src="cinema/view.js"></script>
+<script src="cinema/ridge.js"></script>
+<script src="cinema/tide.js"></script>
+<script src="cinema/wire.js"></script>
+<script src="cinema/sound.js"></script>
+<script src="cinema/voices.js"></script>
+<script src="cinema/mix.js"></script>
+<script src="game.js"></script>
+</body></html>

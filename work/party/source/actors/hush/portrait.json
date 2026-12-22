@@ -1,0 +1,102 @@
+{
+  "image": "portrait.png",
+  "width": 960,
+  "height": 640,
+  "cell": [
+    320,
+    320
+  ],
+  "columns": 3,
+  "rows": 2,
+  "pivot": [
+    160,
+    320
+  ],
+  "frames": [
+    {
+      "name": "neutral",
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 13,
+        "y": 15,
+        "w": 294,
+        "h": 305
+      },
+      "flipSource": false
+    },
+    {
+      "name": "joy",
+      "x": 320,
+      "y": 0,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 7,
+        "y": 22,
+        "w": 306,
+        "h": 298
+      },
+      "flipSource": false
+    },
+    {
+      "name": "anger",
+      "x": 640,
+      "y": 0,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 6,
+        "y": 24,
+        "w": 308,
+        "h": 296
+      },
+      "flipSource": false
+    },
+    {
+      "name": "fear",
+      "x": 0,
+      "y": 320,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 9,
+        "y": 13,
+        "w": 303,
+        "h": 307
+      },
+      "flipSource": false
+    },
+    {
+      "name": "sorrow",
+      "x": 320,
+      "y": 320,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 14,
+        "y": 20,
+        "w": 293,
+        "h": 300
+      },
+      "flipSource": false
+    },
+    {
+      "name": "surprise",
+      "x": 640,
+      "y": 320,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 3,
+        "y": 9,
+        "w": 314,
+        "h": 311
+      },
+      "flipSource": false
+    }
+  ],
+  "clips": {}
+}

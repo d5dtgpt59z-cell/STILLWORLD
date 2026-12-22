@@ -1,0 +1,162 @@
+{
+  "id": "lift_rail",
+  "total": 486,
+  "fps": 24,
+  "title": "The Last Signal",
+  "shots": [
+    [
+      "Establish · The Last Signal",
+      54
+    ],
+    [
+      "Pip · 0",
+      74
+    ],
+    [
+      "What remains",
+      47
+    ],
+    [
+      "Answer",
+      35
+    ],
+    [
+      "Pip · 2",
+      63
+    ],
+    [
+      "Venn · 3",
+      107
+    ],
+    [
+      "Stroke 1",
+      24
+    ],
+    [
+      "Stroke 2",
+      24
+    ],
+    [
+      "Stroke 3",
+      58
+    ]
+  ],
+  "captions": [
+    [
+      57,
+      126,
+      "Pip",
+      "Seven tickets. Eight coats on the hooks."
+    ],
+    [
+      131,
+      208,
+      "Venn",
+      "The conductor stayed\nbehind to work the pump."
+    ],
+    [
+      213,
+      271,
+      "Pip",
+      "Should I ring twice?"
+    ],
+    [
+      276,
+      378,
+      "Venn",
+      "Three times. That was the signal\nto tell her they all got out."
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "score",
+      "trim": 241,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          19,
+          0.72
+        ],
+        [
+          447,
+          0.72
+        ],
+        [
+          486,
+          0
+        ]
+      ]
+    },
+    {
+      "src": "signalChime",
+      "at": 386,
+      "volume": 0.78
+    },
+    {
+      "src": "signalChime",
+      "at": 410,
+      "volume": 0.78
+    },
+    {
+      "src": "signalChime",
+      "at": 434,
+      "volume": 0.78
+    }
+  ],
+  "mix": {
+    "samples": 972000,
+    "peak": 0.3445666432380676,
+    "rms": 0.04876371786835848
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "27": "1c5152f7fe97b3596ae8dc760d70dcbac5697b100f5813ecc8d85d366318fb8f",
+    "53": "c23f1ad5401a3c1cba3543be5e69a0fb9b0e478b4445077aaa42a0630d98afc9",
+    "54": "78b1c4bf48db8080bafddb68a17b679dcef1e8ff7cf1ed5a171715b02527044a",
+    "91": "a9b4bfbe26b7aa908b73f052d2b04e724ebc205746e78f5189ca613f61d7ca7c",
+    "127": "afb36ef26a1a2df99acbfbb2917b621d0230c73ad557a6f2e9d03d7d426223fb",
+    "128": "5270b3d346a9b3709f6211b593dd7cb840b4349ecacd36bffcc29d36ceb31dea",
+    "151": "a92e28bbcbd35a13595293ec8a3062cd77a88f02fb842b3beb18f41900a04b1b",
+    "174": "2b8ea980002f97490558601491797684b43e287a67ed556051baf2809404464f",
+    "175": "0a5bda78c7ec3ea031306bfa0fe9cea90750e05ea5caef593e3e4e376c4f29bb",
+    "192": "6d82e40d3ade40b149ba776a5da1c8a4552cefa68fafa652e226b9f3f6738a40",
+    "209": "225acec74daf01d473bf716710afb74f26c722850a8933c4301352524a095f10",
+    "210": "c26c9d630a5ad2518eaf82668f90735f069aa29d8df8c400e7f09e0cfdbef1c8",
+    "241": "492b24a116bc8b09217dabc776b038282c396e3b8eb0042bfe42432992571094",
+    "272": "39f12c99c7febfd0111263041258299a28d9293bed6a4ed222c2ff536dfb79d6",
+    "273": "1c54ce14fb565c16beba7d2b3e3c61d8cc646fd8e9541f7ce01919cc11cd6415",
+    "326": "2995e454708c7fc53e074fba9e32f215a4854d8e5f61a6f3389a098a919b0ef8",
+    "379": "b7429610613c1ed7e12b1a614c8c1a8264c284467105d624d998a5e29807b2b4",
+    "380": "ae5d9b67a9a0b01d316000e758f8ac5256f920e44362849cae9efbd0c483387a",
+    "392": "26675e81318258c2d97155e024921722a64e5e80fe0580122d856a6efbbedb32",
+    "403": "56a581e65c165b5ae8b0d5d834d525d241c821d54648f56fd143ea0319448456",
+    "404": "ae5d9b67a9a0b01d316000e758f8ac5256f920e44362849cae9efbd0c483387a",
+    "416": "26675e81318258c2d97155e024921722a64e5e80fe0580122d856a6efbbedb32",
+    "427": "56a581e65c165b5ae8b0d5d834d525d241c821d54648f56fd143ea0319448456",
+    "428": "ae5d9b67a9a0b01d316000e758f8ac5256f920e44362849cae9efbd0c483387a",
+    "457": "2b8c9ff9efaf7424b5ad944cc34495cb40e2fd1f35fbb9074f0d6e6cb85b56d6",
+    "485": "82870a5374d367e617b5b37501c7ab01a4ca6db06c1c49b83198b921f2586a02"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "20.250000",
+      "nb_frames": "486"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "20.250000",
+      "nb_frames": "951"
+    }
+  ],
+  "sha256": "b1c7c66f023a8bb44b3fa87d2bd7a7333724b3405c5b616412abd3f9486236de"
+}
