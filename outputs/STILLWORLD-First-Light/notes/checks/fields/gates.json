@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "chapters": [
+    {
+      "chapter": 2,
+      "boss": "warden",
+      "room": "vault",
+      "gate": "gate",
+      "exit": "pier"
+    },
+    {
+      "chapter": 3,
+      "boss": "tidebell",
+      "room": "works3",
+      "gate": "gauge",
+      "exit": "farewell"
+    },
+    {
+      "chapter": 4,
+      "boss": "chorus",
+      "room": "choir",
+      "gate": "keys",
+      "exit": "glass"
+    },
+    {
+      "chapter": 5,
+      "boss": "winch",
+      "room": "wreck",
+      "gate": "spool",
+      "exit": "coach"
+    },
+    {
+      "chapter": 6,
+      "boss": "clerk",
+      "room": "hall",
+      "gate": "roll",
+      "exit": "night"
+    },
+    {
+      "chapter": 7,
+      "boss": "governor",
+      "room": "engine",
+      "gate": "wind",
+      "exit": "westGate"
+    },
+    {
+      "chapter": 8,
+      "boss": "postmaster",
+      "room": "platform",
+      "gate": "station",
+      "exit": "train"
+    },
+    {
+      "chapter": 9,
+      "boss": "leviathan",
+      "room": "saltmead",
+      "gate": "survey",
+      "exit": "platform"
+    },
+    {
+      "chapter": 10,
+      "boss": "briar",
+      "room": "crossing",
+      "gate": "families",
+      "exit": "families"
+    },
+    {
+      "chapter": 11,
+      "boss": "diver",
+      "room": "pressure",
+      "gate": "cylinder",
+      "exit": "rail"
+    },
+    {
+      "chapter": 12,
+      "boss": "conductor",
+      "room": "siding",
+      "gate": "hose",
+      "exit": "horn"
+    },
+    {
+      "chapter": 13,
+      "boss": "bailiff",
+      "room": "scales",
+      "gate": "archive",
+      "exit": "archive"
+    },
+    {
+      "chapter": 14,
+      "boss": "sentinel",
+      "room": "threshold",
+      "gate": "blue",
+      "exit": "blue"
+    },
+    {
+      "chapter": 15,
+      "boss": "archive",
+      "room": "measure",
+      "gate": "circuit",
+      "exit": "lantern"
+    }
+  ],
+  "failures": []
+}

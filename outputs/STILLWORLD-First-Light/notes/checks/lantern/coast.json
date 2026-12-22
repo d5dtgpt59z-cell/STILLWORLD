@@ -1,0 +1,44 @@
+{
+  "htmlHash": "48acf1c3c0c3465da1523afc54a9d062377c638fd63a323c3649d1386c4322e2",
+  "tests": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "errors": [],
+      "doorVisits": 3,
+      "roomReloads": 2,
+      "carriedCoins": 25,
+      "weapon": [
+        -1,
+        0,
+        -1
+      ]
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "errors": [],
+      "doorVisits": 3,
+      "roomReloads": 2,
+      "carriedCoins": 25,
+      "weapon": [
+        -1,
+        0,
+        -1
+      ]
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "errors": [],
+      "doorVisits": 3,
+      "roomReloads": 2,
+      "carriedCoins": 25,
+      "weapon": [
+        -1,
+        0,
+        -1
+      ]
+    }
+  ]
+}

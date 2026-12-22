@@ -1,0 +1,108 @@
+{
+  "id": "postLetter",
+  "total": 624,
+  "fps": 24,
+  "title": "The Letter",
+  "shots": [
+    [
+      "Left a little",
+      96
+    ],
+    [
+      "From the pouch",
+      120
+    ],
+    [
+      "The fold",
+      96
+    ],
+    [
+      "Wait for an answer",
+      78
+    ],
+    [
+      "Ready",
+      42
+    ],
+    [
+      "One bowl too many",
+      120
+    ],
+    [
+      "A kiss at the bottom",
+      72
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "score",
+      "trim": 30,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          588,
+          0.83
+        ],
+        [
+          624,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 1248000,
+    "peak": 0.44604232907295227,
+    "rms": 0.05504424173344125
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "48": "7c26f0e89d02c81d5666db7aa1d63683c4cfd64059062e090f51c991e4c7955a",
+    "95": "af60ab5346477d21f5919e1abb73bdab2eb2df7f6a5a3ec62eecbc3e5784af0e",
+    "96": "c601e079835b08b34cfd5e04934bf85786843ffa188aabbe41f71a1771a7a245",
+    "156": "822e1946fd3a3363f01311ddb4b0cd63f11c343a22eca1b23b0b86c2db462cd3",
+    "215": "e7677e9962183dc880a25ac934ef998018060705b2a4623bac36cac9d5d6cf3e",
+    "216": "04b86277cba7ba7e3615c772abb2449ba70df72c89d1f7f0c898001bb6785ed0",
+    "264": "7041f5dba45fb006d7df220b7b02cdefca087a564aca8b23e3f9d14084c0759c",
+    "311": "2c9dc257630a070cc5fe64e982f4d5a209ed0bd6066e3255baf349a8ee05df8d",
+    "312": "4234b881085c974df052e4f837f2db4f558ba07b3ab6b5664ff32a57e2fd2e18",
+    "351": "a2b091938452b179826a34678ff84c7331c92c92beb3fd956762483845c40f98",
+    "389": "6b1519c8bc2f913536dc03b1c7ce61ec038e87d5e6d33bf420ed9535c1935c71",
+    "390": "213c1666dbefe610d9f7aa9f1cf4c9a66af0716ea89c6dff5028e2f28eb3ba6d",
+    "411": "254de9fd150c8eaca8840228c1fd2f0634079c906b45ffc1c081cc4cd1a987a6",
+    "431": "07af0f2a4e5be3de6c7a6a7ab67dfcaba7b9bf8226526a7ef76fc894555ae38f",
+    "432": "b0d23d8be03a54ae57b419d578c612d6b249a0aa1e30e26644b732267797dadb",
+    "492": "5da0c3aaa79f4f55ac73db8505eac332dc71e63e8ffc32521ebc90f3dbdbce60",
+    "551": "3338873935fa577b34c1f44c6c9da560466086db793116211de79256b30b1d56",
+    "552": "9d8fc204100e4bb324b39a144f131996fe095cd4d8a4187c139fc948d1e40acb",
+    "588": "bc3c103141786b4e5a3f91ee6db65464d4d882b40a7c3357552b4eeb7cbbaaf1",
+    "623": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "26.000000",
+      "nb_frames": "624"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "26.000000",
+      "nb_frames": "1220"
+    }
+  ],
+  "sha256": "efa024435e8d83df70737dd099688092816391ebad88cf411a9b0166ed84f93b"
+}

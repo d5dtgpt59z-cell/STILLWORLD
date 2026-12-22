@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Town walks · STILLWORLD</title>
+<style>
+:root{color-scheme:dark;--gold:#ffda98;--green:#92eedb;--line:#423751;--ink:#0b0a1b;--cream:#f8ead1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.5 Georgia,serif}
+main{max-width:1800px;width:94%;margin:auto;padding:24px 0}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.line,.pair,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px}
+header,footer,.line{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}
+b,.small,figcaption,button,footer{font:600 13px/1.4 system-ui,sans-serif}
+b,.small,figcaption{letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+header b{font-family:Georgia,serif;font-weight:400;font-size:19px;letter-spacing:.2em}
+h1{font-weight:400;font-size:clamp(32px,3.8vw,62px);line-height:1;margin:0 0 8px}
+.line{margin:1.4rem 0 .8rem}
+button{cursor:pointer;border:1px solid transparent;background:none;color:#d4c8dd;padding:9px 12px}
+button[aria-pressed=true]{background:#231d38;border-color:#856649;color:var(--gold)}
+button:hover,button:focus-visible{color:#fff;border-color:var(--green)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#towns{gap:5px;padding:15px 0 0}
+#time{gap:5px}
+p{margin:.4em 0 .9em;max-width:68em;color:#e9dbc7}
+.pair{gap:18px;flex-wrap:nowrap;align-items:start;margin:24px 0}
+figure{margin:0;flex:1;min-width:0}img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#070616}
+figure a:hover img{border-color:var(--gold)}
+figcaption{margin-bottom:9px;color:var(--green);letter-spacing:.1em}
+footer{font-weight:400;color:#c0b3cd;border-top:1px solid var(--line);padding:19px 0}
+@media(max-width:975px){.pair{display:block}figure{margin-bottom:20px}button{padding:7px 9px}main{width:93%}header b{font-size:15px}}
+</style>
+<main>
+<header><b>Stillworld &nbsp; ✧ &nbsp; Town walks</b><nav><a href="checks/towns/Lantern-Bay.mp4">Watch the Lantern Bay walk</a><a href="../../STILLWORLD-First-Light.html">Play campaign ↗</a></nav></header>
+<nav id="towns" aria-label="Town"></nav>
+<section aria-live="polite">
+<div class="line"><h1 id="place"></h1><nav id="time" aria-label="Chapter visit"></nav></div>
+<p id="route"></p>
+<div class="pair">
+<figure><figcaption id="outside"></figcaption><a id="left"><img alt="" width="960" height="540"></a></figure>
+<figure><figcaption id="inside"></figcaption><a id="right"><img alt="" width="960" height="540"></a></figure>
+</div>
+</section>
+<footer><span>Choose a map to see it full size. The blue diamond marks the party’s starting point in this view.</span><span>In the game, press E at a lantern or Y for the map.</span></footer>
+</main>
+<script>
+const stops=[
+ ['Lantern Bay','Lantern Reach','Nell’s stockroom',[
+  ['bay','I · III','Start at the lighthouse steps. Follow the planks down to the tide pool, then double back to the blue door. The west stairs lead to Nell’s counter.'],
+  ['bayAfter','XI','Return by the tower road. Look for the ferry at the ring, then cut through the stockroom to the high street.']]],
+ ['Cinderwick','Ore Yard','The mill floor',[['forge','I','Follow the kitchen path to the ore cart. Take the mill door and look for a pay envelope in the pocket of an empty coat.']]],
+ ['Underbough','Sporelight Pool','Copper Cap loft',[
+  ['forest','II','Take the market path to the pool. The loft above it connects Tansy’s workshop with the Copper Cap.'],
+  ['forestAfter','X','The old mooring is underwater. Take the relief pier across the pool or go through the loft to reach the west path.']]],
+ ['Rillport','Fountain Market','The citrus arcade',[['rill','III','Follow the spring steps to the fruit stalls. The arcade has a view of the boat and a passage from Post Road to Market Walk.']]],
+ ['Cantor Abbey','Washing Green','String workshop',[['abbey','IV','Walk between the two bridges by the fountain. Cut through the workshop to Linnet’s music shop or the sun court.']]],
+ ['Skyglass','The Winter Orrery','Post cottage',[['sky','IV','Take the west terrace toward the brass globe. Read the sky clock to open the route through the cottage to the observatory.']]],
+ ['Pearl Quay','Silk Wharf','Tea warehouse',[['port','V','Follow the crane pier to the tea freight. Help out on the pier to open Kit’s side door. The other exit leads to the crab market.']]],
+ ['Orison','Orange Court','The sorting floor',[
+  ['city','VI','Follow the canal steps toward the orange trees. Find Hush in the arch before taking the sorting floor shortcut to Ivo’s.'],
+  ['cityAfter','XIII','Visit the canal again. Look for the clock in the water, then follow the mail through the sorting floor to Clock Lane.']]],
+ ['Larkwell','Bunting Lane','The letter room',[
+  ['autumn','VII','Cross from Clock Path to the garden beneath the bunting. Visit Mrs. Fenn before taking the door to Number Eight.'],
+  ['snow','VIII','Look for the unlit lamp and the coat in the letter room. Use the postmark at the front door first.'],
+  ['morning','XVI','Return to the same shelves in the morning light. Finish the three deliveries to open the way home.']]],
+ ['Pilgrim Sound','The Split Rails','Parcel depot',[['pilgrim','IX','Take the platform past the winch. The depot connects the lower platform to Kit’s outfitter, with a view of the drowned tracks.']]]
+];
+const el=id=>document.getElementById(id);
+function choice(parent,label,hash,selected){
+ const b=document.createElement('button');
+ b.textContent=label;b.setAttribute('aria-pressed',String(selected));b.onclick=()=>{location.hash=hash};parent.append(b)
+}
+function render(){
+ const key=location.hash.slice(1);
+ const town=stops.find(a=>a[3].some(x=>x[0]===key))||stops[0];
+ const [name,street,room,dates]=town,active=dates.find(a=>a[0]===key)||dates[0];
+ const [v,chapter,copy]=active;
+ const prev=document.activeElement,focus=prev.tagName==='BUTTON'?prev.textContent:null;
+ el('towns').replaceChildren();el('time').replaceChildren();
+ for(const t of stops)choice(el('towns'),t[0],t[3][0][0],t===town);
+ for(const date of dates)choice(el('time'),'Ch. '+date[1],date[0],active===date);
+ if(focus)[...document.querySelectorAll('button')].find(b=>b.textContent===focus)?.focus({preventScroll:true});
+ el('place').textContent=name;el('route').textContent=copy;
+ for(const [id,caption,side,title] of [['left','outside','street',street],['right','inside','room',room]]){
+  const a=el(id),im=a.firstElementChild;
+  el(caption).textContent=title;
+  im.alt=title+' · Chapter '+chapter+' local map and numbered stops';
+  im.src=a.href='checks/towns/maps/'+v+'-'+side+'-map.jpg'
+ }
+}
+addEventListener('hashchange',render);render()
+</script>
+</html>

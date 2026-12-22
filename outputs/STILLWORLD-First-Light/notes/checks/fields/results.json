@@ -1,0 +1,78 @@
+{
+  "sha256": "c0ddbff8bce20e636bf269a717c403bd9eafea162f32a301ed639aa12a46d6c0",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "wins": [
+        {
+          "stage": "east",
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 5,
+            "name": "Prism lens"
+          },
+          "elapsed": 4.38
+        },
+        {
+          "stage": "bridge",
+          "reward": {
+            "xp": 60,
+            "coins": 40,
+            "old": 60,
+            "total": 120,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 6,
+            "name": "Brass wheel"
+          },
+          "elapsed": 4.36
+        },
+        {
+          "stage": "copper",
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 120,
+            "total": 155,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 28,
+            "name": "Emberglass"
+          },
+          "elapsed": 4.36
+        },
+        {
+          "stage": "mine",
+          "reward": {
+            "xp": 55,
+            "coins": 60,
+            "old": 155,
+            "total": 210,
+            "level": 4,
+            "up": false,
+            "next": 215,
+            "base": 145,
+            "item": 7,
+            "name": "Copper clasp"
+          },
+          "elapsed": 4.39
+        }
+      ],
+      "stage": "end"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "sha256": "d5cbcd5bc31b43b747d0e8da5c59f59862ed2d2dc1e0bf2bffb525c59bf8be99",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "roads": 3,
+      "wins": [
+        {
+          "xp": 30,
+          "coins": 20,
+          "seconds": 7.2,
+          "encounter": "ray",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            234,
+            91,
+            124
+          ],
+          "maxHp": [
+            234,
+            179,
+            156
+          ],
+          "commands": 5,
+          "summon": false
+        },
+        {
+          "xp": 30,
+          "coins": 20,
+          "seconds": 9.03,
+          "encounter": "parasol",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            234,
+            132,
+            156
+          ],
+          "maxHp": [
+            234,
+            179,
+            156
+          ],
+          "commands": 6,
+          "summon": false
+        },
+        {
+          "xp": 60,
+          "coins": 40,
+          "seconds": 37.52,
+          "encounter": "bridge",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            192,
+            80,
+            160
+          ],
+          "maxHp": [
+            238,
+            183,
+            160
+          ],
+          "commands": 20,
+          "summon": false
+        },
+        {
+          "xp": 30,
+          "coins": 20,
+          "seconds": 9.03,
+          "encounter": "parasol",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            242,
+            140,
+            164
+          ],
+          "maxHp": [
+            242,
+            187,
+            164
+          ],
+          "commands": 6,
+          "summon": false
+        },
+        {
+          "xp": 30,
+          "coins": 20,
+          "seconds": 7.2,
+          "encounter": "ray",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            242,
+            99,
+            132
+          ],
+          "maxHp": [
+            242,
+            187,
+            164
+          ],
+          "commands": 5,
+          "summon": false
+        }
+      ]
+    }
+  ]
+}

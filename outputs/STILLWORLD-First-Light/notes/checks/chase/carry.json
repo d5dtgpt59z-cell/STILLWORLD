@@ -1,0 +1,65 @@
+{
+  "sha256": "d5cbcd5bc31b43b747d0e8da5c59f59862ed2d2dc1e0bf2bffb525c59bf8be99",
+  "bytes": 52093342,
+  "tests": [
+    {
+      "migration": false,
+      "readyMs": 768,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 547,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "passed": true,
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": []
+    },
+    {
+      "migration": true,
+      "readyMs": 778,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 639,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "passed": true,
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": []
+    }
+  ],
+  "previous": "33c26354b17505584dd7f86348ebdf0aa1995938981d5367086d10f8820a6473"
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STILLWORLD · Tile library</title>
+<style>
+*{box-sizing:border-box}html{background:#100e1a;color:#ffefd6;font:15px/1.5 system-ui,sans-serif}
+body{max-width:1560px;margin:auto;padding:34px 4vw 64px}header,.rail,.line{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #504054;padding-bottom:20px}h1,h2{font:normal 36px/1.1 Georgia,serif;margin:7px 0}h2{font-size:28px}small,label,#readout{color:#cac2c7}
+.brand,.eyebrow{font:700 12px ui-monospace,monospace;letter-spacing:.18em;color:#f7c87d}a{color:#97e9d9;text-underline-offset:4px}
+input,button{font:inherit;color:inherit;accent-color:#95f6e1}input[type=search]{min-width:240px;border:1px solid #65556b;border-radius:5px;background:#1e192c;padding:9px 14px}
+button{cursor:pointer;background:transparent;border:1px solid transparent;border-radius:4px;padding:6px 10px}button:hover{background:#30283d}
+button[aria-pressed=true]{border-color:#f5c47a;color:#ffdb9b;background:#2f2531}button:focus-visible{outline:2px solid #95ffe6}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin:20px 0 24px;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(330px,1fr);gap:3vw}
+#cards{display:grid;gap:17px 12px;grid-template-columns:repeat(auto-fill,minmax(144px,1fr));align-content:start}
+#cards button{padding:5px;text-align:left}#cards span,#cards small{display:block;margin:5px 5px 0}#cards small{margin-top:0}
+canvas{display:block;width:100%;image-rendering:pixelated}aside{position:sticky;top:18px;align-self:start}
+#view{background:#090711;margin:12px 0;outline:1px solid #53475e}
+#map{margin-top:14px}p{color:#cfc6d2}#snippet{display:block;word-break:break-all;background:#211b2e;color:#baf1df;padding:12px;user-select:all;font-size:13px}
+@media(max-width:780px){main{display:flex;flex-direction:column-reverse}aside{position:static;width:100%}#map{max-height:200px;object-fit:contain}body{padding:22px}#cards{grid-template-columns:1fr 1fr}}
+</style>
+<header><div><div class="brand">STILLWORLD &nbsp; / &nbsp; MAGNUSOFT</div><h1>Tile library</h1></div>
+<div class="rail"><input id="search" type="search" placeholder="Find a place or a detail" aria-label="Filter tiles"><a href="../index.html">Open game</a></div></header>
+<nav aria-label="Region" id="regions"></nav>
+<main><section><div class="line"><span id="readout" role="status">Loading tiles…</span></div><div id="cards"></div></section>
+<aside><div class="line"><span class="eyebrow" id="location"></span><label><input type="checkbox" id="grid"> Tile grid</label></div><h2 id="title"></h2>
+<canvas width="640" height="368" id="view"></canvas><div class="line"><small id="size"></small><button id="copy">Copy draw call</button></div><code id="snippet"></code>
+<canvas width="640" height="360" id="map"></canvas><p>Gold marks the source rectangle. Each stamp includes its surrounding scenery. Reusing a stamp adds no image to the game.</p></aside></main>
+<script src="../assets.js"></script>
+<script src="../compact/stamps.js"></script>
+<script>
+(async()=>{
+const el=id=>document.getElementById(id),{stamps,sizes,rect,draw}=TileStamps,imgs={},queue={};
+const region=k=>sizes[stamps[k][0]][3],keys=Object.keys(stamps),nav=['all',...new Set(keys.map(region))];
+let active=keys.includes(location.hash.slice(1))?location.hash.slice(1):keys[0],filter='all';
+const name=s=>s.replace(/([a-z])([A-Z])/g,'$1 $2').replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
+const label=k=>name(k.split('.')[1]),pretty=id=>/^path\d+$/.test(id)?'Crossing '+id.slice(4):name(id);
+if(window.StillTiles)await StillTiles.load(imgs);
+async function ready(k){
+ const id=stamps[k][0];
+ if(window.StillTiles||imgs[id])return;
+ if(!queue[id])queue[id]=new Promise((resolve,reject)=>{
+   const pic=new Image();
+   pic.onload=()=>{imgs[id]=pic;resolve()};
+   pic.onerror=()=>reject(new Error('Missing source '+id));
+   pic.src='../'+ArtFiles[id]
+ });
+ await queue[id]
+}
+function stamp(c,k,grid=false){
+ const [im,x,y,w,h]=rect(imgs,k),g=c.getContext('2d');
+ const zoom=Math.min((c.width-12)/w,(c.height-12)/h,4),a=Math.round((c.width-w*zoom)/2),b=Math.round((c.height-h*zoom)/2);
+ g.fillStyle='#090711';g.fillRect(0,0,c.width,c.height);g.imageSmoothingEnabled=zoom<1;
+ draw(g,imgs,k,a,b,zoom);c.dataset.ready='yes';
+ if(grid){
+   const [,,,cols,rows]=stamps[k];g.fillStyle='#fffbee77';
+   for(let j=0;j<=cols;j++)g.fillRect(a+Math.round(w*zoom*j/cols),b,1,h*zoom);
+   for(let j=0;j<=rows;j++)g.fillRect(a,b+Math.round(h*zoom*j/rows),w*zoom,1)
+ }
+}
+async function select(k){
+ active=k;await ready(k);if(active!==k)return;
+ const [id,,,cols,rows]=stamps[k],[im,x,y,w,h]=rect(imgs,k);
+ el('title').textContent=label(k);
+ el('location').textContent=(name(region(k))+'  /  '+pretty(id)).toUpperCase();
+ el('size').textContent=cols+' × '+rows+' tiles   ·   '+w+' × '+h+' px';
+ el('snippet').textContent="TileStamps.draw(c, im, '"+k+"', x, y)";
+ el('copy').textContent='Copy draw call';stamp(el('view'),k,el('grid').checked);
+ const map=el('map'),g=map.getContext('2d'),scale=640/im.width;
+ map.height=Math.round(im.height*scale);g.drawImage(im,0,0,640,map.height);
+ g.beginPath();g.rect(0,0,640,map.height);g.rect(x*scale,y*scale,w*scale,h*scale);g.fillStyle='#07051388';g.fill('evenodd');
+ g.strokeStyle='#ffd67f';g.lineWidth=2;g.strokeRect(x*scale,y*scale,w*scale,h*scale);
+ for(const b of document.querySelectorAll('#cards button'))b.setAttribute('aria-pressed',b.dataset.key===k)
+}
+const watch=new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){
+   watch.unobserve(e.target);const k=e.target.dataset.key;
+   ready(k).then(()=>{if(e.target.isConnected)stamp(e.target,k)})
+ }
+},{rootMargin:'200px'});
+function list(){
+ const term=el('search').value.toLowerCase().trim();
+ const found=keys.filter(k=>(filter==='all'||filter===region(k))&&(k+' '+label(k)+' '+pretty(stamps[k][0])).toLowerCase().includes(term));
+ el('readout').textContent=found.length?found.length+' of '+keys.length+' stamps':'No stamps found. Try a different place or region.';
+ for(const b of el('regions').children)b.setAttribute('aria-pressed',b.dataset.region===filter);
+ watch.disconnect();el('cards').replaceChildren();
+ for(const k of found){
+   const b=document.createElement('button'),pic=document.createElement('canvas'),title=document.createElement('span'),note=document.createElement('small');
+   b.dataset.key=pic.dataset.key=k;pic.width=292;pic.height=186;
+   title.textContent=label(k);note.textContent=pretty(stamps[k][0]);
+   b.append(pic,title,note);b.onclick=()=>{select(k);location.hash=k};
+   el('cards').append(b);watch.observe(pic)
+ }
+ if(found.length)select(found.includes(active)?active:found[0])
+}
+for(const item of nav){
+ const b=document.createElement('button');b.textContent=name(item);b.dataset.region=item;
+ b.onclick=()=>{filter=item;list()};el('regions').append(b)
+}
+el('grid').onchange=()=>select(active);
+el('search').oninput=list;
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('snippet').textContent);el('copy').textContent='Copied'}
+ catch{const s=getSelection();s.selectAllChildren(el('snippet'));el('copy').textContent='Press ⌘C or Ctrl+C'}
+};
+list()
+})().catch(e=>{document.getElementById('readout').textContent=e.message;throw e})
+</script></html>

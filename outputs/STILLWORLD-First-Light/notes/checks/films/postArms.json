@@ -1,0 +1,80 @@
+{
+  "id": "postArms",
+  "total": 288,
+  "fps": 24,
+  "title": "Arms Down",
+  "shots": [
+    [
+      "Three doorways",
+      108
+    ],
+    [
+      "The weight lifts",
+      101
+    ],
+    [
+      "Sign here",
+      79
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow3",
+      "trim": 0,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          252,
+          0.83
+        ],
+        [
+          288,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 576000,
+    "peak": 0.2247309684753418,
+    "rms": 0.03492297064062649
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "54": "b489d10fb34370a417c563434cc3062c733d3bfc38946cf4b64d2e4202088747",
+    "107": "f709b41804c43799105da2fadf1f2c1e1ac1997c187cedcf3b11d51e9dbcbe34",
+    "108": "eb8dcd9b8589f012d70fac7cb1de9dda0692f3b757705a568abc8faaefd182fc",
+    "158": "310e26899fcc1cc934b9ca8d7e0f49247bace8fda6df9abae8c9f6fd1d0933da",
+    "208": "25ceae2a4ff0f911128cfd53215651e7381af444b610d7eb6a315e11192f7e9b",
+    "209": "e731d16b14928c77b81879576dcf32517d26c9379ffec878e3eec0fa47e23ce9",
+    "248": "9cc07166575e11b6c78f2ec9940e969f0c098b0ba0e526aabfae5bbfcc1ee26a",
+    "287": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "12.000000",
+      "nb_frames": "288"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "12.000000",
+      "nb_frames": "564"
+    }
+  ],
+  "sha256": "0c67cf4d3053c7ee7e8f0c29eab5e05ef0266b039f210acfac35b201a1ed278c"
+}

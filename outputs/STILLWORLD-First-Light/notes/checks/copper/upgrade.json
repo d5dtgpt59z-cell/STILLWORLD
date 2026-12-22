@@ -1,0 +1,82 @@
+{
+  "sha256": "cc40d425369dd3a3c80efb3ec381179f00972298fee770db9117cdb8a506853f",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "previous": "4a36b65691f5e10bc7e2f255eaa5449beeb23085f032072e112e5ec9f9c0a7ed",
+      "clippedDisplay": true,
+      "captureOnly": false,
+      "checkpoints": {
+        "works": {
+          "resumed": "works",
+          "continued": "copper",
+          "mode": "walk",
+          "room": "cwHall",
+          "xp": 90,
+          "coins": 40,
+          "gear": [
+            3,
+            -1,
+            -1
+          ],
+          "lineup": null
+        },
+        "mine": {
+          "resumed": "mine",
+          "continued": "wire",
+          "mode": "dialogue",
+          "room": null,
+          "xp": 145,
+          "coins": 100,
+          "gear": [
+            3,
+            -1,
+            -1
+          ],
+          "lineup": null
+        },
+        "paid": {
+          "resumed": "mine",
+          "continued": "wire",
+          "mode": "dialogue",
+          "room": null,
+          "xp": 145,
+          "coins": 100,
+          "gear": [
+            3,
+            -1,
+            -1
+          ],
+          "lineup": null
+        },
+        "bough": {
+          "resumed": "bough",
+          "continued": "bough",
+          "mode": "walk",
+          "room": "square",
+          "xp": 199,
+          "coins": 165,
+          "gear": [
+            3,
+            -1,
+            -1,
+            -1
+          ],
+          "lineup": [
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      "captured": [
+        "works",
+        "mine",
+        "paid",
+        "bough"
+      ]
+    }
+  ]
+}

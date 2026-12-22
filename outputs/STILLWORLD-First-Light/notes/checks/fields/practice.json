@@ -1,0 +1,93 @@
+{
+  "htmlHash": "b65a70f99cd5d50d229f79893ec9079a8763432967e3c9fccd75df01bf63dc25",
+  "browser": "chromium",
+  "errors": [],
+  "sound": {
+    "state": "running",
+    "peak": 0.0002716984017752111,
+    "output": "silent"
+  },
+  "wins": [
+    {
+      "id": "bridge",
+      "next": "mine",
+      "state": "win",
+      "commands": 20,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "fist",
+        "attack",
+        "crush",
+        "toll",
+        "phase",
+        "tonic"
+      ]
+    },
+    {
+      "id": "mine",
+      "next": "parasol",
+      "state": "win",
+      "commands": 9,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "shift",
+        "coals",
+        "shriek",
+        "attack"
+      ]
+    },
+    {
+      "id": "parasol",
+      "next": "coffin",
+      "state": "win",
+      "commands": 6,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "curtain",
+        "attack"
+      ]
+    },
+    {
+      "id": "coffin",
+      "next": "ray",
+      "state": "win",
+      "commands": 6,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "march",
+        "attack"
+      ]
+    },
+    {
+      "id": "ray",
+      "next": "bridge",
+      "state": "win",
+      "commands": 5,
+      "seen": [
+        "counter",
+        "map",
+        "attack",
+        "refract",
+        "glare"
+      ]
+    }
+  ],
+  "opening": [
+    "counter",
+    "map",
+    "redirect"
+  ],
+  "relayDamage": 243,
+  "score": [
+    "boss",
+    "fight"
+  ]
+}

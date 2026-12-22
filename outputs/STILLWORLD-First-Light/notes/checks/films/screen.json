@@ -1,0 +1,42 @@
+[
+  {
+    "id": "postLamps",
+    "total": 288,
+    "fps": 24
+  },
+  {
+    "id": "postLine",
+    "total": 264,
+    "fps": 24
+  },
+  {
+    "id": "postLetter",
+    "total": 624,
+    "fps": 24
+  },
+  {
+    "id": "postSleeve",
+    "total": 432,
+    "fps": 24
+  },
+  {
+    "id": "postSeven",
+    "total": 264,
+    "fps": 24
+  },
+  {
+    "id": "postArms",
+    "total": 288,
+    "fps": 24
+  },
+  {
+    "id": "postNote",
+    "total": 336,
+    "fps": 24
+  },
+  {
+    "id": "postTwo",
+    "total": 384,
+    "fps": 24
+  }
+]

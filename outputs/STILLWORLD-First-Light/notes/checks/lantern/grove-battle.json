@@ -1,0 +1,130 @@
+{
+  "formations": 24,
+  "battles": 192,
+  "rows": [
+    {
+      "id": "grove",
+      "mode": "wait",
+      "trained": false,
+      "wins": 24,
+      "losses": 0,
+      "min": 8,
+      "max": 13
+    },
+    {
+      "id": "grove",
+      "mode": "active",
+      "trained": false,
+      "wins": 24,
+      "losses": 0,
+      "min": 9,
+      "max": 11
+    },
+    {
+      "id": "warden",
+      "mode": "wait",
+      "trained": false,
+      "wins": 24,
+      "losses": 0,
+      "min": 17,
+      "max": 23
+    },
+    {
+      "id": "warden",
+      "mode": "active",
+      "trained": false,
+      "wins": 24,
+      "losses": 0,
+      "min": 16,
+      "max": 25
+    },
+    {
+      "id": "grove",
+      "mode": "wait",
+      "trained": true,
+      "wins": 24,
+      "losses": 0,
+      "min": 7,
+      "max": 11
+    },
+    {
+      "id": "grove",
+      "mode": "active",
+      "trained": true,
+      "wins": 24,
+      "losses": 0,
+      "min": 6,
+      "max": 11
+    },
+    {
+      "id": "warden",
+      "mode": "wait",
+      "trained": true,
+      "wins": 24,
+      "losses": 0,
+      "min": 14,
+      "max": 21
+    },
+    {
+      "id": "warden",
+      "mode": "active",
+      "trained": true,
+      "wins": 24,
+      "losses": 0,
+      "min": 15,
+      "max": 22
+    }
+  ],
+  "tally": {
+    "split": 446,
+    "attack": 890,
+    "redirect": 488,
+    "borrow": 295,
+    "block-mail": 264,
+    "return-Return to sender": 264,
+    "night": 262,
+    "block-split": 443,
+    "return-Briar return": 341,
+    "guard": 1,
+    "counter": 503,
+    "block-counter": 259,
+    "return-Double counter": 102,
+    "map": 325,
+    "curtain": 189,
+    "block-relay": 224,
+    "return-Relay counter": 224,
+    "march": 354,
+    "return-Counter": 157,
+    "tonic": 69,
+    "snuff": 231,
+    "phase": 96,
+    "Northbound": 48,
+    "Star Mail": 48,
+    "Round Trip": 48,
+    "Night Bloom": 48
+  },
+  "keyboard": [
+    {
+      "id": "grove",
+      "exits": [
+        true,
+        false
+      ],
+      "rewards": [
+        "grove"
+      ],
+      "coins": 40
+    },
+    {
+      "id": "warden",
+      "exits": [
+        true,
+        false
+      ],
+      "rewards": [
+        "warden"
+      ],
+      "coins": 60
+    }
+  ]
+}

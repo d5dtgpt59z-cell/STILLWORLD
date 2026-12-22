@@ -1,0 +1,157 @@
+{
+  "sha256": "48acf1c3c0c3465da1523afc54a9d062377c638fd63a323c3649d1386c4322e2",
+  "bypass": false,
+  "pace": 0,
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "seconds": 231.65,
+      "words": 2498,
+      "fights": {
+        "grove": {
+          "commands": 10,
+          "hp": [
+            119,
+            46,
+            105
+          ],
+          "reward": {
+            "xp": 60,
+            "old": 0,
+            "total": 60,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 8,
+            "name": "Glow amber",
+            "coins": 40
+          }
+        },
+        "warden": {
+          "commands": 21,
+          "hp": [
+            82,
+            56,
+            69
+          ],
+          "reward": {
+            "xp": 65,
+            "old": 60,
+            "total": 125,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 9,
+            "name": "Wickstone",
+            "coins": 60
+          }
+        }
+      },
+      "completed": true,
+      "coins": 315
+    },
+    {
+      "browser": "webkit",
+      "passed": true,
+      "seconds": 231.65,
+      "words": 2498,
+      "fights": {
+        "grove": {
+          "commands": 10,
+          "hp": [
+            119,
+            46,
+            105
+          ],
+          "reward": {
+            "xp": 60,
+            "old": 0,
+            "total": 60,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 8,
+            "name": "Glow amber",
+            "coins": 40
+          }
+        },
+        "warden": {
+          "commands": 21,
+          "hp": [
+            82,
+            56,
+            69
+          ],
+          "reward": {
+            "xp": 65,
+            "old": 60,
+            "total": 125,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 9,
+            "name": "Wickstone",
+            "coins": 60
+          }
+        }
+      },
+      "completed": true,
+      "coins": 315
+    },
+    {
+      "browser": "firefox",
+      "passed": true,
+      "seconds": 231.65,
+      "words": 2498,
+      "fights": {
+        "grove": {
+          "commands": 10,
+          "hp": [
+            119,
+            46,
+            105
+          ],
+          "reward": {
+            "xp": 60,
+            "old": 0,
+            "total": 60,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 8,
+            "name": "Glow amber",
+            "coins": 40
+          }
+        },
+        "warden": {
+          "commands": 21,
+          "hp": [
+            82,
+            56,
+            69
+          ],
+          "reward": {
+            "xp": 65,
+            "old": 60,
+            "total": 125,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 9,
+            "name": "Wickstone",
+            "coins": 60
+          }
+        }
+      },
+      "completed": true,
+      "coins": 315
+    }
+  ]
+}

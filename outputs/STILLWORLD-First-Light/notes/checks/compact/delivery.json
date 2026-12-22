@@ -1,0 +1,18 @@
+{
+  "outputs/STILLWORLD-First-Light.html": {
+    "sha256": "ef6267bac6da147ec67867101b0c225011a9ba4b377cc716a9c9a8bb7b218908",
+    "bytes": 49969974
+  },
+  "outputs/STILLWORLD-First-Light.zip": {
+    "sha256": "50effa560c50ca34fd21707818af7fa051183e208cd4c3ee5a6771b6eab94800",
+    "bytes": 37016514
+  },
+  "outputs/STILLWORLD-Compact-Source.zip": {
+    "sha256": "b7a6e4f29c77166e965cffdec08ee9d068295e532b93dbd19abaf414eec850f2",
+    "bytes": 37099857
+  },
+  "work/dungeons/STILLWORLD-First-Light.html": {
+    "sha256": "23e60821e1cee0a63bc7ac8de5913a55cf73a382142acd78cf346851c687905a",
+    "bytes": 728050751
+  }
+}

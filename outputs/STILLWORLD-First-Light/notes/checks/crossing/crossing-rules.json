@@ -1,0 +1,18 @@
+{
+  "rooms": 15,
+  "stops": 71,
+  "shops": 3,
+  "monsters": 12,
+  "dialogues": 107,
+  "lines": 610,
+  "routes": 12,
+  "solutions": 24,
+  "hintStates": {
+    "ballast": 15,
+    "splice": 5,
+    "twins": 144,
+    "press": 3,
+    "gears": 31,
+    "load": 3
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "postSeven",
+  "total": 264,
+  "fps": 24,
+  "title": "Seven Envelopes",
+  "shots": [
+    [
+      "The clasp",
+      74
+    ],
+    [
+      "Seven",
+      111
+    ],
+    [
+      "Number eight",
+      79
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "vow2",
+      "trim": 0,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          228,
+          0.83
+        ],
+        [
+          264,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 528000,
+    "peak": 0.33630096912384033,
+    "rms": 0.035776663914973035
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "37": "31a1ae6ed7169998bdd9f21ed7703659d2e9d8a82e52da6f5d46bf5507b010e0",
+    "73": "32426ce3c4d6f3aa7da90c290304484ab6ab5e58240f7623a0d9d76f1e5f53ca",
+    "74": "daa027374d88f37c1c8fb553b11db37b7643913b4e84d0340439d955b8a0d391",
+    "129": "dda9df55c85494d376180547939a675beb9941ecbef2b29f7c62b4fefda1f69f",
+    "184": "462c0c3e5b060d548afdfb892943eaea4067cc9b5b32e33b37bcbd9cb1fe14c1",
+    "185": "273dd6bb18bfb4a60e042f6a52a544931beff7b94dd4f6919862d39127473852",
+    "224": "7d415c7cd10a2f3fdc861dd4e7794ac2c2b8908b72010b36284a60a81cf23728",
+    "263": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "11.000000",
+      "nb_frames": "264"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "11.000000",
+      "nb_frames": "517"
+    }
+  ],
+  "sha256": "054f0beefe42c5c1ed0d0d42e908a1120b3b44268470f233c87b8ce2985ddef7"
+}

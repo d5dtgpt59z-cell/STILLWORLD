@@ -1,0 +1,263 @@
+{
+  "id": "ridge",
+  "total": 1152,
+  "fps": 24,
+  "title": "The Road Home",
+  "shots": [
+    [
+      "Larkwell at first light",
+      82
+    ],
+    [
+      "His father’s bell",
+      111
+    ],
+    [
+      "Number Eight, Mill Lane",
+      95
+    ],
+    [
+      "Footsteps",
+      180
+    ],
+    [
+      "The missing streets",
+      216
+    ],
+    [
+      "Recognition",
+      132
+    ],
+    [
+      "The missing chime",
+      156
+    ],
+    [
+      "STILLWORLD",
+      180
+    ]
+  ],
+  "captions": [
+    [
+      11,
+      79,
+      "Narrator",
+      "Larkwell. This morning."
+    ],
+    [
+      88,
+      186,
+      "Narrator",
+      "Venn’s father rang the town bell."
+    ],
+    [
+      195,
+      283,
+      "Narrator",
+      "Venn sent his father a letter.\nBy the time it arrived, Larkwell was gone."
+    ],
+    [
+      340,
+      422,
+      "Venn",
+      "The bell should have rung by now.\nI could always hear it from here."
+    ],
+    [
+      487,
+      578,
+      "Venn",
+      "We used to race it. From this post to the bridge\nbefore the sixth chime."
+    ],
+    [
+      716,
+      766,
+      "Venn",
+      "Where is everyone?"
+    ]
+  ],
+  "tracks": [
+    {
+      "src": "score",
+      "to": 89,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          0.68
+        ],
+        [
+          63,
+          0.68
+        ],
+        [
+          89,
+          0
+        ]
+      ]
+    },
+    {
+      "src": "tide",
+      "at": 66,
+      "trim": 24,
+      "to": 288,
+      "volume": [
+        [
+          66,
+          0
+        ],
+        [
+          81,
+          0.92
+        ],
+        [
+          216,
+          0.92
+        ],
+        [
+          265,
+          0.37
+        ],
+        [
+          281,
+          0
+        ]
+      ]
+    },
+    {
+      "src": "score",
+      "at": 288,
+      "volume": [
+        [
+          288,
+          1
+        ],
+        [
+          335,
+          1
+        ],
+        [
+          339,
+          0.47
+        ],
+        [
+          422,
+          0.47
+        ],
+        [
+          438,
+          1
+        ],
+        [
+          482,
+          1
+        ],
+        [
+          487,
+          0.46
+        ],
+        [
+          579,
+          0.46
+        ],
+        [
+          599,
+          1
+        ],
+        [
+          707,
+          1
+        ],
+        [
+          715,
+          0.44
+        ],
+        [
+          759,
+          0.44
+        ],
+        [
+          779,
+          1
+        ]
+      ]
+    },
+    {
+      "src": "sound",
+      "at": 288
+    },
+    {
+      "src": "voice-ridge",
+      "voice": true,
+      "at": 340,
+      "trim": 10,
+      "to": 424
+    },
+    {
+      "src": "voice-ridge",
+      "voice": true,
+      "at": 487,
+      "trim": 95,
+      "to": 580
+    },
+    {
+      "src": "voice-ridge",
+      "voice": true,
+      "at": 716,
+      "trim": 275,
+      "to": 766
+    }
+  ],
+  "mix": {
+    "samples": 2304000,
+    "peak": 0.596923828125,
+    "rms": 0.0733444490771477
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "41": "fca160afff303cda6d4537ac61f9a1de4efad2e525f0e9ff4f275dc3e01c4742",
+    "81": "a82f0233d9a0280ed7aa750adb9f0cf8494f7c376c6209c6ffc4b90a4b4d0207",
+    "82": "0c1419e8c61d7511965c761cc5b054b652df22ce80c55b5a7097d0309b2af1e5",
+    "137": "cf6f051fa56e3fa3b0a20ee5b756cd0affbfd34e620c2ef6080ef2d395d33301",
+    "192": "3adb014588040c2d394cbe751a1aaefd48b166efe88a1cf64eb0c9eec3735db9",
+    "193": "11dd2e51df438c8e7a0b1bdc3abb075ccd8bfdb473845544c3f462fd306ab1b2",
+    "240": "36085d1885f2d6d4f95772bbcbdf7fe08c76667ca930ed7ac3aad9d27432ab07",
+    "287": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "288": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "378": "7c9af514f99861803b8ff0e1e30d037d8f239aeb143d76c270d3cd38e290b9d2",
+    "467": "fac67b2bf2ec903514b5ecb9c4ac3d0c1cb0b7f65db2c6577ff296523ef6b140",
+    "468": "65c6cc21bd1cdc1f39f68faca9d72fe7f35635f0669872bb36f52b57d82c7c90",
+    "576": "f842ccd17353f68565deb2faaa2a7eb369bde12779f24fde32afa2007b93cb63",
+    "683": "a3f484689438e3f6f89466453e666a2209e5983b81a703260e913a676fb2db79",
+    "684": "cbbb2f94ccf89d6b93c08c6e13757b84752246b073970b0a21cf898192801b32",
+    "750": "d20ac4d283c3cd847d60508a44cfbf878749097837ae514f1c98913337e26f55",
+    "815": "0a81bbe483a58349a3b9d11d39dc6aea390fa00f7a0531902cbfa851f7baa101",
+    "816": "aaf305d485c449b7e4af3d7161ab40eeb67559541d8dfecb007cf8327d03d0fc",
+    "894": "8e6d87e9010acf44eec9b4e518fa48fbdf0d4c2fc4835dc174b5a05e4f39b642",
+    "971": "3a5bcdabd05e735bd5b4829a3b5e753303e30b6d8b821be68a74540f71af2339",
+    "972": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "1062": "1607d471e2ba71e04cc336072dab723f7ae5b11cb82641b38888956864b47f77",
+    "1151": "4d21ce10db74c00f64c00cdf86e76298a5b88717551352f9a5c65dcf4faba2c0"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "48.000000",
+      "nb_frames": "1152"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "48.000000",
+      "nb_frames": "2251"
+    }
+  ],
+  "sha256": "84bd430a1c2f062ec10ced54a3d638537f5de15948bb763289ca382fa57482b0"
+}

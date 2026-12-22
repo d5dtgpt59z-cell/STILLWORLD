@@ -1,0 +1,107 @@
+{
+  "puzzles": [
+    {
+      "chapter": 2,
+      "name": "Root lights",
+      "reachable": 80,
+      "solutions": 5,
+      "shortest": 7
+    },
+    {
+      "chapter": 3,
+      "name": "Shoal passage",
+      "reachable": 36,
+      "solutions": 6,
+      "shortest": 10
+    },
+    {
+      "chapter": 4,
+      "name": "Bell canon",
+      "reachable": 5460,
+      "solutions": 4,
+      "shortest": 13
+    },
+    {
+      "chapter": 5,
+      "name": "Salvage crane",
+      "reachable": 162,
+      "solutions": 3,
+      "shortest": 28
+    },
+    {
+      "chapter": 6,
+      "name": "Night file",
+      "reachable": 480,
+      "solutions": 4,
+      "shortest": 13
+    },
+    {
+      "chapter": 7,
+      "name": "Drive belts",
+      "reachable": 64,
+      "solutions": 4,
+      "shortest": 7
+    },
+    {
+      "chapter": 8,
+      "name": "Post route",
+      "reachable": 47,
+      "solutions": 1,
+      "shortest": 13
+    },
+    {
+      "chapter": 9,
+      "name": "Mooring line",
+      "reachable": 399,
+      "solutions": 21,
+      "shortest": 16
+    },
+    {
+      "chapter": 10,
+      "name": "Sun graft",
+      "reachable": 64,
+      "solutions": 4,
+      "shortest": 8
+    },
+    {
+      "chapter": 11,
+      "name": "Depth trace",
+      "reachable": 128,
+      "solutions": 2,
+      "shortest": 6
+    },
+    {
+      "chapter": 12,
+      "name": "Shunting yard",
+      "reachable": 11,
+      "solutions": 1,
+      "shortest": 8
+    },
+    {
+      "chapter": 13,
+      "name": "Witness marks",
+      "reachable": 324,
+      "solutions": 4,
+      "shortest": 8
+    },
+    {
+      "chapter": 14,
+      "name": "Twin locks",
+      "reachable": 153,
+      "solutions": 1,
+      "shortest": 9
+    },
+    {
+      "chapter": 15,
+      "name": "Seven minutes",
+      "reachable": 846,
+      "solutions": 2,
+      "shortest": 7
+    }
+  ],
+  "saves": 73418,
+  "solved": 218,
+  "reloads": 156,
+  "undo": 17216,
+  "passed": true
+}

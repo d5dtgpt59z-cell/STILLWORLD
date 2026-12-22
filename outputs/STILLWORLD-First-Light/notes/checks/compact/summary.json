@@ -1,0 +1,53 @@
+{
+  "sha256": "ef6267bac6da147ec67867101b0c225011a9ba4b377cc716a9c9a8bb7b218908",
+  "bytes": 49969974,
+  "browserTests": [
+    {
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "titleAndVoice": true,
+      "sameDoor": true
+    },
+    {
+      "browser": "webkit",
+      "version": "26.4",
+      "titleAndVoice": true,
+      "sameDoor": true
+    },
+    {
+      "browser": "firefox",
+      "version": "148.0.2",
+      "titleAndVoice": true,
+      "sameDoor": true
+    },
+    {
+      "browser": "webkit",
+      "version": "26.5",
+      "revision": "webkit-2336",
+      "titleAndVoice": true,
+      "sameDoor": true
+    }
+  ],
+  "oldRelease": "23e60821e1cee0a63bc7ac8de5913a55cf73a382142acd78cf346851c687905a",
+  "oldShopSaveContinued": true,
+  "chapterStartsVerified": 16,
+  "freshLoadObservationMs": {
+    "previous": 6812,
+    "compact": 1476
+  },
+  "liveMovement": {
+    "underboughStops": 14
+  },
+  "expandedCampaign": {
+    "accelerated": true,
+    "clippedDisplay": true,
+    "skippedFilms": true,
+    "chapters": 16,
+    "ending": true,
+    "victories": 33,
+    "quests": 8,
+    "charts": 106,
+    "level": 42,
+    "reloads": 1
+  }
+}

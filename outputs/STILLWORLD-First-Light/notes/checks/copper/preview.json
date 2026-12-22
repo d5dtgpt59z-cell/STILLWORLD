@@ -1,0 +1,236 @@
+{
+  "sha256": "2e6823b332be253c50334fa0ba4dd0047c4356989bcd5ea1d059bda1698ec4a9",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "rooms": [
+        "cwHall",
+        "cwLamp",
+        "cwAssay",
+        "cwPump",
+        "cwSort",
+        "cwSeam",
+        "cwSpan",
+        "cwWind",
+        "cwCast",
+        "cwFoundry",
+        "cwValve"
+      ],
+      "wins": [
+        {
+          "slot": "copperWild0",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 90,
+            "total": 120,
+            "level": 3,
+            "up": false,
+            "next": 145,
+            "base": 84,
+            "item": 3,
+            "name": "Veil silk"
+          }
+        },
+        {
+          "slot": "copperWild1",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 120,
+            "total": 150,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 4,
+            "name": "Shrine bell"
+          }
+        },
+        {
+          "slot": "stoker",
+          "commands": 8,
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 150,
+            "total": 185,
+            "level": 4,
+            "up": false,
+            "next": 215,
+            "base": 145,
+            "item": 28,
+            "name": "Emberglass"
+          }
+        }
+      ],
+      "reloads": 3,
+      "treasures": [
+        "purse",
+        "badge",
+        "spring"
+      ],
+      "separate": true,
+      "stage": "mine"
+    },
+    {
+      "browser": "webkit",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "rooms": [
+        "cwHall",
+        "cwLamp",
+        "cwAssay",
+        "cwPump",
+        "cwSort",
+        "cwSeam",
+        "cwSpan",
+        "cwWind",
+        "cwCast",
+        "cwFoundry",
+        "cwValve"
+      ],
+      "wins": [
+        {
+          "slot": "copperWild0",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 90,
+            "total": 120,
+            "level": 3,
+            "up": false,
+            "next": 145,
+            "base": 84,
+            "item": 3,
+            "name": "Veil silk"
+          }
+        },
+        {
+          "slot": "copperWild1",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 120,
+            "total": 150,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 4,
+            "name": "Shrine bell"
+          }
+        },
+        {
+          "slot": "stoker",
+          "commands": 8,
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 150,
+            "total": 185,
+            "level": 4,
+            "up": false,
+            "next": 215,
+            "base": 145,
+            "item": 28,
+            "name": "Emberglass"
+          }
+        }
+      ],
+      "reloads": 3,
+      "treasures": [
+        "purse",
+        "badge",
+        "spring"
+      ],
+      "separate": true,
+      "stage": "mine"
+    },
+    {
+      "browser": "firefox",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "rooms": [
+        "cwHall",
+        "cwLamp",
+        "cwAssay",
+        "cwPump",
+        "cwSort",
+        "cwSeam",
+        "cwSpan",
+        "cwWind",
+        "cwCast",
+        "cwFoundry",
+        "cwValve"
+      ],
+      "wins": [
+        {
+          "slot": "copperWild0",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 90,
+            "total": 120,
+            "level": 3,
+            "up": false,
+            "next": 145,
+            "base": 84,
+            "item": 3,
+            "name": "Veil silk"
+          }
+        },
+        {
+          "slot": "copperWild1",
+          "commands": 6,
+          "reward": {
+            "xp": 30,
+            "coins": 20,
+            "old": 120,
+            "total": 150,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 4,
+            "name": "Shrine bell"
+          }
+        },
+        {
+          "slot": "stoker",
+          "commands": 8,
+          "reward": {
+            "xp": 35,
+            "coins": 35,
+            "old": 150,
+            "total": 185,
+            "level": 4,
+            "up": false,
+            "next": 215,
+            "base": 145,
+            "item": 28,
+            "name": "Emberglass"
+          }
+        }
+      ],
+      "reloads": 3,
+      "treasures": [
+        "purse",
+        "badge",
+        "spring"
+      ],
+      "separate": true,
+      "stage": "mine"
+    }
+  ]
+}

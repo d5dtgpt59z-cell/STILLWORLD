@@ -1,0 +1,57 @@
+{
+  "previous": "c439f374549010fdf820c406edaa24d1f2a056da062a9f82e8a280e59bc14793",
+  "sha256": "a6d2bd8746b305ada38e1244226715a63aa8ca10f55877fd2ad7f2aa2612b49c",
+  "tests": [
+    {
+      "passed": true,
+      "browser": "chromium",
+      "errors": [],
+      "priorCoins": 400,
+      "priorGear": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "priorClears": {
+        "voyageWild2": "parasol",
+        "voyageWild3": "ray",
+        "echo": "echo",
+        "chorus": "chorus"
+      },
+      "transfer": {
+        "chapter": 5,
+        "slot": 4,
+        "coins": 490,
+        "choice": "voice",
+        "selected": true,
+        "reply": "He heard me."
+      }
+    },
+    {
+      "passed": true,
+      "browser": "chromium",
+      "errors": [],
+      "priorCoins": 225,
+      "priorGear": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      "priorClears": {},
+      "transfer": {
+        "chapter": 5,
+        "slot": 4,
+        "coins": 315,
+        "choice": "voice",
+        "selected": false,
+        "reply": "I kept drawing till the light went out."
+      }
+    }
+  ]
+}

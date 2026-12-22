@@ -1,0 +1,12 @@
+{
+  "rail": {
+    "reachable": 36,
+    "withExit": 36,
+    "solved": 6
+  },
+  "pump": {
+    "reachable": 122,
+    "withExit": 122,
+    "solved": 2
+  }
+}

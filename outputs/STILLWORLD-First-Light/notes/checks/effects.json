@@ -1,0 +1,913 @@
+{
+  "sha256": {
+    "STILLWORLD-First-Light.html": "d25f518d01d11996d13ff7facea945daf327c7baa85dfe1225946b91839337af"
+  },
+  "tests": [
+    {
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "areaSlots": {
+        "toll/1": 8,
+        "toll/2": 8,
+        "toll/0": 6,
+        "refract/1": 4,
+        "refract/2": 4,
+        "refract/0": 4
+      },
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 13,
+          "p95": 18.1,
+          "max": 80.5
+        },
+        "reduced": {
+          "median": 7.7,
+          "p95": 10.5,
+          "max": 15
+        }
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.4",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "areaSlots": {
+        "toll/1": 8,
+        "toll/2": 8,
+        "toll/0": 6,
+        "refract/1": 4,
+        "refract/2": 4,
+        "refract/0": 4
+      },
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 23,
+          "p95": 33,
+          "max": 56
+        },
+        "reduced": {
+          "median": 12,
+          "p95": 16,
+          "max": 19
+        }
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "148.0.2",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "areaSlots": {
+        "toll/1": 8,
+        "toll/2": 8,
+        "toll/0": 6,
+        "refract/1": 4,
+        "refract/2": 4,
+        "refract/0": 4
+      },
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 12,
+          "p95": 20,
+          "max": 30
+        },
+        "reduced": {
+          "median": 7,
+          "p95": 11,
+          "max": 15
+        }
+      }
+    }
+  ]
+}

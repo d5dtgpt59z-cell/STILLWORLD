@@ -1,0 +1,94 @@
+{
+  "id": "postSleeve",
+  "total": 432,
+  "fps": 24,
+  "title": "The Sleeve",
+  "shots": [
+    [
+      "Take my sleeve",
+      96
+    ],
+    [
+      "The railway",
+      120
+    ],
+    [
+      "Through the cloth",
+      96
+    ],
+    [
+      "Let go",
+      72
+    ],
+    [
+      "Anybody",
+      48
+    ]
+  ],
+  "captions": [],
+  "tracks": [
+    {
+      "src": "promo",
+      "trim": 310,
+      "volume": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0.83
+        ],
+        [
+          396,
+          0.83
+        ],
+        [
+          432,
+          0
+        ]
+      ]
+    }
+  ],
+  "mix": {
+    "samples": 864000,
+    "peak": 0.49100375175476074,
+    "rms": 0.0704570002126585
+  },
+  "checkedFrames": {
+    "0": "7e28a7fbea96532765f6c987c5ac4dc4f461f8daf1e91fa35f4afe14d911575e",
+    "48": "166fdab51f3cf6e2f131b21cb611d3d86ef757baea6265af3d3c0cbecefc3fa9",
+    "95": "4b7506eddfb74aaafe0ae200f5640c965d0459d2dffcc718fc98c97195941367",
+    "96": "0d18b634670fe30766f65d7c7b4964469dd4aa1143a6b3e9a4301bdde120d8d4",
+    "156": "350bb01a4a27cbf785be4483db4d66cb2d642e557b3cda83920ffc97b1c98fea",
+    "215": "035b3f0c4af5a80c0783fc9802447856e3d66fbe0fcab28ae5127142aaa0c82a",
+    "216": "a535bd5841b05b12a3c3b5a121589b264b60097c60eb01f8930333e70aa359b5",
+    "264": "96beaaa4ef09eb822835466ebe6865f7085d3111cb5b374ee9d3cc5a944b4c51",
+    "311": "8093d8f099a6d0741e06cf5f526df1847861728fca1903ac6449d176cbafcf8f",
+    "312": "bdcc793e6eeab847db5e3745929457e1fe186497e6c4a68b8da4d44114726d5c",
+    "348": "62d0e7540c520c6ed794ed5c8a1c35c3620d539b8075a305f0302ed15ce9de8e",
+    "383": "5b1f743f45c1b85101982bf0e5b80dd32ee7ef6c2df9ed8599c3bb4e479cdc7f",
+    "384": "523bd2af737f871cc768afa4cbae8645ea1e0751efa2a81e88f27113216fce40",
+    "408": "e28e6309674fe191393f2220153bc795bb0822c8705390a053fa4c8b57372bd2",
+    "431": "a076e747fcd16db7bf55c4a3e46c10d38fac945392c6eae4a86aab62b3af2717"
+  },
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "18.000000",
+      "nb_frames": "432"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "18.000000",
+      "nb_frames": "845"
+    }
+  ],
+  "sha256": "5d6591795eb1d77ef8bb1a5d4435ac8c9c022ea3f410649179ce612b92f7510a"
+}

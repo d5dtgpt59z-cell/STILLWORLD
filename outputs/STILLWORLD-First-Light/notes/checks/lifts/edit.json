@@ -1,0 +1,551 @@
+{
+  "galley": {
+    "title": "A Place Kept",
+    "total": 382,
+    "mix": {
+      "samples": 764000,
+      "peak": 0.2958928346633911,
+      "rms": 0.045335974483178346
+    },
+    "shots": [
+      [
+        "Establish · A Place Kept",
+        54
+      ],
+      [
+        "Pip · 0",
+        74
+      ],
+      [
+        "What remains",
+        48
+      ],
+      [
+        "Answer",
+        84
+      ],
+      [
+        "Pip · 2",
+        73
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        126,
+        "Pip",
+        "You put a fork at the empty place again."
+      ],
+      [
+        131,
+        258,
+        "Venn",
+        "Dad always came in late. If I put it away,\nit feels like I’ve decided he won’t."
+      ],
+      [
+        263,
+        331,
+        "Pip",
+        "I’ll do the washing up. Leave that one."
+      ]
+    ]
+  },
+  "supper": {
+    "title": "Still Warm",
+    "total": 296,
+    "mix": {
+      "samples": 592000,
+      "peak": 0.3869283199310303,
+      "rms": 0.05988444426683281
+    },
+    "shots": [
+      [
+        "Establish · Still Warm",
+        54
+      ],
+      [
+        "Pip · 0",
+        67
+      ],
+      [
+        "What remains",
+        63
+      ],
+      [
+        "Pip · 2",
+        63
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        119,
+        "Pip",
+        "The soup went cold while we waited."
+      ],
+      [
+        124,
+        182,
+        "Venn",
+        "We can warm it up."
+      ],
+      [
+        187,
+        245,
+        "Pip",
+        "That’s what I wanted to hear."
+      ]
+    ]
+  },
+  "sky": {
+    "title": "A Light Below",
+    "total": 370,
+    "mix": {
+      "samples": 740000,
+      "peak": 0.4162500202655792,
+      "rms": 0.05175187993579153
+    },
+    "shots": [
+      [
+        "Establish · A Light Below",
+        54
+      ],
+      [
+        "Pip · 0",
+        71
+      ],
+      [
+        "What remains",
+        48
+      ],
+      [
+        "Answer",
+        65
+      ],
+      [
+        "Pip · 2",
+        83
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        123,
+        "Pip",
+        "A light’s coming up through the waves."
+      ],
+      [
+        128,
+        236,
+        "Venn",
+        "Those are platforms. Someone down\nthere still knows the timetable."
+      ],
+      [
+        241,
+        319,
+        "Pip",
+        "When we reach the Drowned\nLine, let’s go down."
+      ]
+    ]
+  },
+  "field": {
+    "title": "Those Who Came Up",
+    "total": 440,
+    "mix": {
+      "samples": 880000,
+      "peak": 0.3869283199310303,
+      "rms": 0.053956268970278505
+    },
+    "shots": [
+      [
+        "Establish · Those Who Came Up",
+        54
+      ],
+      [
+        "Venn · 0",
+        68
+      ],
+      [
+        "What remains",
+        67
+      ],
+      [
+        "Listen",
+        29
+      ],
+      [
+        "Venn · 2",
+        63
+      ],
+      [
+        "Pip · 3",
+        110
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        120,
+        "Venn",
+        "All these stones have the same date."
+      ],
+      [
+        125,
+        187,
+        "Pip",
+        "Read the little line at the bottom."
+      ],
+      [
+        221,
+        279,
+        "Venn",
+        "“Everyone who came up alive.”"
+      ],
+      [
+        284,
+        389,
+        "Pip",
+        "They put their names here so the\nnext town would trust the lift."
+      ]
+    ]
+  },
+  "rail": {
+    "title": "The Last Signal",
+    "total": 486,
+    "mix": {
+      "samples": 972000,
+      "peak": 0.3445666432380676,
+      "rms": 0.04876371786835848
+    },
+    "shots": [
+      [
+        "Establish · The Last Signal",
+        54
+      ],
+      [
+        "Pip · 0",
+        74
+      ],
+      [
+        "What remains",
+        47
+      ],
+      [
+        "Answer",
+        35
+      ],
+      [
+        "Pip · 2",
+        63
+      ],
+      [
+        "Venn · 3",
+        107
+      ],
+      [
+        "Stroke 1",
+        24
+      ],
+      [
+        "Stroke 2",
+        24
+      ],
+      [
+        "Stroke 3",
+        58
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        126,
+        "Pip",
+        "Seven tickets. Eight coats on the hooks."
+      ],
+      [
+        131,
+        208,
+        "Venn",
+        "The conductor stayed\nbehind to work the pump."
+      ],
+      [
+        213,
+        271,
+        "Pip",
+        "Should I ring twice?"
+      ],
+      [
+        276,
+        378,
+        "Venn",
+        "Three times. That was the signal\nto tell her they all got out."
+      ]
+    ]
+  },
+  "city": {
+    "title": "One Pull",
+    "total": 405,
+    "mix": {
+      "samples": 810000,
+      "peak": 0.2721835970878601,
+      "rms": 0.052082194048014806
+    },
+    "shots": [
+      [
+        "Establish · One Pull",
+        54
+      ],
+      [
+        "Venn · 0",
+        118
+      ],
+      [
+        "What remains",
+        36
+      ],
+      [
+        "Answer",
+        27
+      ],
+      [
+        "Venn · 2",
+        121
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        170,
+        "Venn",
+        "They built this city below the tide.\nEach house had its own bell rope."
+      ],
+      [
+        175,
+        233,
+        "Pip",
+        "Someone tied the ropes together."
+      ],
+      [
+        238,
+        354,
+        "Venn",
+        "During the shelling. One pull brought\neveryone down. Nobody untied them."
+      ]
+    ]
+  },
+  "ruins": {
+    "title": "The Door They Drew",
+    "total": 479,
+    "mix": {
+      "samples": 958000,
+      "peak": 0.3136816620826721,
+      "rms": 0.04040578173939633
+    },
+    "shots": [
+      [
+        "Establish · The Door They Drew",
+        54
+      ],
+      [
+        "Pip · 0",
+        121
+      ],
+      [
+        "What remains",
+        89
+      ],
+      [
+        "Listen",
+        29
+      ],
+      [
+        "Pip · 2",
+        63
+      ],
+      [
+        "Venn · 3",
+        74
+      ],
+      [
+        "Hold",
+        49
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        173,
+        "Pip",
+        "The people who lived here drew their\ndoors on the wall before they left."
+      ],
+      [
+        178,
+        262,
+        "Venn",
+        "There’s a bow behind this\none. Look at the string."
+      ],
+      [
+        296,
+        354,
+        "Pip",
+        "It’s a bell rope."
+      ],
+      [
+        359,
+        428,
+        "Venn",
+        "The Tidebow. It’ll give us a head start."
+      ]
+    ]
+  },
+  "vault": {
+    "title": "The Eighth Key",
+    "total": 493,
+    "mix": {
+      "samples": 986000,
+      "peak": 0.4259309768676758,
+      "rms": 0.05671875989265
+    },
+    "shots": [
+      [
+        "Establish · The Eighth Key",
+        54
+      ],
+      [
+        "Pip · 0",
+        73
+      ],
+      [
+        "What remains",
+        114
+      ],
+      [
+        "Listen",
+        29
+      ],
+      [
+        "Pip · 2",
+        63
+      ],
+      [
+        "Venn · 3",
+        90
+      ],
+      [
+        "Unlock",
+        70
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        125,
+        "Pip",
+        "That little glove fits the eighth hole."
+      ],
+      [
+        130,
+        239,
+        "Venn",
+        "The conductor’s glove. The eighth\nswitch let one house stay behind."
+      ],
+      [
+        273,
+        331,
+        "Pip",
+        "The wire’s been cut."
+      ],
+      [
+        336,
+        421,
+        "Venn",
+        "Take the key. We’ll carry\nthe answers up ourselves."
+      ]
+    ]
+  },
+  "camp": {
+    "title": "Leave the Lamp",
+    "total": 469,
+    "mix": {
+      "samples": 938000,
+      "peak": 0.42411622405052185,
+      "rms": 0.0483841964386708
+    },
+    "shots": [
+      [
+        "Establish · Leave the Lamp",
+        54
+      ],
+      [
+        "Pip · 0",
+        95
+      ],
+      [
+        "What remains",
+        36
+      ],
+      [
+        "Answer",
+        27
+      ],
+      [
+        "Pip · 2",
+        63
+      ],
+      [
+        "Venn · 3",
+        101
+      ],
+      [
+        "The way home",
+        93
+      ]
+    ],
+    "captions": [
+      [
+        57,
+        147,
+        "Pip",
+        "If we take the fire upstairs,\nthe light here goes out."
+      ],
+      [
+        152,
+        210,
+        "Venn",
+        "Then we leave my lamp."
+      ],
+      [
+        215,
+        273,
+        "Pip",
+        "Your dad made it."
+      ],
+      [
+        278,
+        374,
+        "Venn",
+        "He made it so somebody walking\nhome in the dark could see."
+      ]
+    ]
+  }
+}

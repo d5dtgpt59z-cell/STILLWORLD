@@ -1,0 +1,576 @@
+{
+  "sha256": "a6d2bd8746b305ada38e1244226715a63aa8ca10f55877fd2ad7f2aa2612b49c",
+  "chapter": 0,
+  "bypass": false,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 918.45,
+      "words": 5176,
+      "chapters": [
+        {
+          "chapter": 5,
+          "seconds": 255.55,
+          "words": 1535,
+          "coins": 495,
+          "payments": {
+            "freight": 55,
+            "salvage": 90
+          },
+          "fights": [
+            "trawl",
+            "winch",
+            "voyageWild4",
+            "voyageWild5"
+          ],
+          "visits": [
+            "noll",
+            "crate",
+            "store",
+            "kit",
+            "bottle",
+            "hose",
+            "out",
+            "lunch",
+            "dock",
+            "winchLock",
+            "winchLock",
+            "old",
+            "chain",
+            "bell",
+            "chest",
+            "spool",
+            "up",
+            "pier",
+            "coach"
+          ],
+          "decision": "owner",
+          "selected": true
+        },
+        {
+          "chapter": 6,
+          "seconds": 268.85,
+          "words": 1578,
+          "coins": 760,
+          "payments": {
+            "pension": 65,
+            "register": 100
+          },
+          "fights": [
+            "watch",
+            "clerk",
+            "voyageWild6",
+            "voyageWild7"
+          ],
+          "visits": [
+            "hush",
+            "clock",
+            "paper",
+            "ivo",
+            "pen",
+            "parcel",
+            "out",
+            "widow",
+            "stairs",
+            "west",
+            "east",
+            "view",
+            "noon",
+            "noon",
+            "hall",
+            "pension",
+            "roll",
+            "desk",
+            "arch",
+            "return",
+            "night"
+          ],
+          "decision": "name",
+          "selected": true
+        },
+        {
+          "chapter": 7,
+          "seconds": 393.8,
+          "words": 2063,
+          "coins": 1055,
+          "payments": {
+            "provisions": 70,
+            "regulator": 120
+          },
+          "fights": [
+            "escort",
+            "governor",
+            "voyageWild8",
+            "voyageWild9"
+          ],
+          "visits": [
+            "kitBoat",
+            "kit",
+            "screw",
+            "supper",
+            "out",
+            "tide",
+            "horn",
+            "lock",
+            "catwalk",
+            "ivory",
+            "jade",
+            "scarlet",
+            "scarlet",
+            "north",
+            "wind",
+            "fenn",
+            "pie",
+            "home",
+            "dad",
+            "kettle",
+            "soup",
+            "street",
+            "tower",
+            "letters",
+            "box",
+            "westGate"
+          ],
+          "decision": "warn",
+          "selected": true
+        }
+      ],
+      "fights": {
+        "voyageWild4": {
+          "commands": 6,
+          "hp": [
+            154,
+            128,
+            152
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 0,
+            "total": 30,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 5,
+            "name": "Prism lens",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "voyageWild5": {
+          "commands": 6,
+          "hp": [
+            191,
+            221,
+            157
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 4,
+            "name": "Shrine bell",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "trawl": {
+          "commands": 10,
+          "hp": [
+            127,
+            185,
+            125
+          ],
+          "reward": {
+            "xp": 60,
+            "old": 60,
+            "total": 120,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 14,
+            "name": "Net float",
+            "coins": 55
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "winch": {
+          "commands": 20,
+          "hp": [
+            196,
+            197,
+            162
+          ],
+          "reward": {
+            "xp": 95,
+            "old": 120,
+            "total": 215,
+            "level": 5,
+            "up": true,
+            "next": 310,
+            "base": 215,
+            "item": 15,
+            "name": "Deep coral",
+            "coins": 95
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "voyageWild6": {
+          "commands": 6,
+          "hp": [
+            206,
+            236,
+            172
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 215,
+            "total": 245,
+            "level": 5,
+            "up": false,
+            "next": 310,
+            "base": 215,
+            "item": 4,
+            "name": "Shrine bell",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "voyageWild7": {
+          "commands": 6,
+          "hp": [
+            174,
+            148,
+            172
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 245,
+            "total": 275,
+            "level": 5,
+            "up": false,
+            "next": 310,
+            "base": 215,
+            "item": 5,
+            "name": "Prism lens",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "watch": {
+          "commands": 12,
+          "hp": [
+            206,
+            236,
+            172
+          ],
+          "reward": {
+            "xp": 65,
+            "old": 275,
+            "total": 340,
+            "level": 6,
+            "up": true,
+            "next": 0,
+            "base": 310,
+            "item": 16,
+            "name": "Watch chain",
+            "coins": 65
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage",
+            "tonic"
+          ]
+        },
+        "clerk": {
+          "commands": 21,
+          "hp": [
+            176,
+            199,
+            149
+          ],
+          "reward": {
+            "xp": 100,
+            "old": 340,
+            "total": 440,
+            "level": 6,
+            "up": false,
+            "next": 0,
+            "base": 310,
+            "item": 17,
+            "name": "Night seal",
+            "coins": 105
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "voyageWild8": {
+          "commands": 5,
+          "hp": [
+            179,
+            153,
+            177
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 440,
+            "total": 470,
+            "level": 6,
+            "up": false,
+            "next": 0,
+            "base": 310,
+            "item": 5,
+            "name": "Prism lens",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "salvage"
+          ]
+        },
+        "voyageWild9": {
+          "commands": 6,
+          "hp": [
+            211,
+            194,
+            177
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 470,
+            "total": 500,
+            "level": 6,
+            "up": false,
+            "next": 0,
+            "base": 310,
+            "item": 3,
+            "name": "Veil silk",
+            "coins": 20
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "escort": {
+          "commands": 26,
+          "hp": [
+            141,
+            192,
+            135
+          ],
+          "reward": {
+            "xp": 70,
+            "old": 500,
+            "total": 570,
+            "level": 6,
+            "up": false,
+            "next": 0,
+            "base": 310,
+            "item": 18,
+            "name": "Gate key",
+            "coins": 75
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        },
+        "governor": {
+          "commands": 28,
+          "hp": [
+            211,
+            213,
+            177
+          ],
+          "reward": {
+            "xp": 120,
+            "old": 570,
+            "total": 690,
+            "level": 6,
+            "up": false,
+            "next": 0,
+            "base": 310,
+            "item": 19,
+            "name": "Heart spring",
+            "coins": 125
+          },
+          "heroes": [
+            "noll",
+            "orrik",
+            "pip"
+          ],
+          "link": "Flotsam",
+          "moves": [
+            "attack",
+            "build",
+            "redirect",
+            "salvage"
+          ]
+        }
+      },
+      "coins": 1055,
+      "completed": true,
+      "reload": true,
+      "reloads": 11,
+      "transfers": [
+        {
+          "chapter": 6,
+          "slot": 5,
+          "coins": 585,
+          "choice": "owner",
+          "selected": true,
+          "reply": "The box was empty by the third street."
+        },
+        {
+          "chapter": 7,
+          "slot": 5,
+          "coins": 850,
+          "choice": "name",
+          "selected": true,
+          "reply": "Hush, may I see your signature again?"
+        }
+      ],
+      "purchases": [
+        {
+          "chapter": 5,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 175,
+          "coins": 215
+        },
+        {
+          "chapter": 6,
+          "merchant": "ivo",
+          "traveler": "noll",
+          "price": 200,
+          "coins": 385
+        },
+        {
+          "chapter": 7,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 225,
+          "coins": 625
+        }
+      ],
+      "slot": 5
+    }
+  ]
+}
