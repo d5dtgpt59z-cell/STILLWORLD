@@ -1,0 +1,471 @@
+{
+  "player_sha256": "dce1840d154df8d852acb1a0f705fc285cda4a98ce35a616b01d7bc61d112444",
+  "clips": {
+    "rillport": {
+      "stream": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "7.333333",
+        "nb_frames": "220"
+      },
+      "bytes": 2116506,
+      "sha256": "a2261554a6d5c3ef306af1fe30dfbe0acc52140cc3c356cd583649699b2bbe47",
+      "faststart": true,
+      "posterTime": 6.95,
+      "distinctFrames": 220
+    },
+    "sea": {
+      "stream": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "6.066667",
+        "nb_frames": "182"
+      },
+      "bytes": 4594344,
+      "sha256": "1b03a6ab3068e530b61f3365471ffe7044ea6412c2a9b92a5a2e908b64a168ff",
+      "faststart": true,
+      "posterTime": 0.5,
+      "distinctFrames": 182
+    },
+    "ray": {
+      "stream": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "8.666016",
+        "nb_frames": "260"
+      },
+      "bytes": 3327660,
+      "sha256": "c18eec41e2ef9f241f4d153ed350998024dbd23e08d1f302b9380e50f07afb08",
+      "faststart": true,
+      "posterTime": 0.1,
+      "distinctFrames": 260
+    }
+  },
+  "route": [
+    [
+      "wait",
+      4
+    ],
+    [
+      "tap",
+      "Digit3"
+    ],
+    [
+      "wait",
+      13
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "tap",
+      "Tab"
+    ],
+    [
+      "wait",
+      3
+    ],
+    [
+      "tap",
+      "KeyE"
+    ],
+    [
+      "wait",
+      22
+    ],
+    [
+      "down",
+      "KeyW"
+    ],
+    [
+      "wait",
+      67
+    ],
+    [
+      "up",
+      "KeyW"
+    ],
+    [
+      "down",
+      "KeyD"
+    ],
+    [
+      "wait",
+      108
+    ],
+    [
+      "up",
+      "KeyD"
+    ],
+    [
+      "down",
+      "KeyW"
+    ],
+    [
+      "wait",
+      16
+    ],
+    [
+      "up",
+      "KeyW"
+    ],
+    [
+      "down",
+      "KeyD"
+    ],
+    [
+      "wait",
+      5
+    ],
+    [
+      "up",
+      "KeyD"
+    ],
+    [
+      "wait",
+      17
+    ],
+    [
+      "tap",
+      "KeyX"
+    ],
+    [
+      "wait",
+      4
+    ],
+    [
+      "tap",
+      "KeyB"
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "down",
+      "KeyW"
+    ],
+    [
+      "wait",
+      12
+    ],
+    [
+      "up",
+      "KeyW"
+    ],
+    [
+      "down",
+      "KeyD"
+    ],
+    [
+      "wait",
+      7
+    ],
+    [
+      "up",
+      "KeyD"
+    ],
+    [
+      "down",
+      "KeyD"
+    ],
+    [
+      "wait",
+      15
+    ],
+    [
+      "up",
+      "KeyD"
+    ],
+    [
+      "down",
+      "KeyW"
+    ],
+    [
+      "wait",
+      114
+    ],
+    [
+      "up",
+      "KeyW"
+    ],
+    [
+      "down",
+      "KeyD"
+    ],
+    [
+      "wait",
+      9
+    ],
+    [
+      "up",
+      "KeyD"
+    ],
+    [
+      "down",
+      "KeyW"
+    ],
+    [
+      "wait",
+      44
+    ],
+    [
+      "up",
+      "KeyW"
+    ],
+    [
+      "wait",
+      15
+    ],
+    [
+      "tap",
+      "Digit2"
+    ],
+    [
+      "wait",
+      65
+    ],
+    [
+      "tap",
+      "Digit2"
+    ],
+    [
+      "wait",
+      86
+    ],
+    [
+      "tap",
+      "Digit1"
+    ],
+    [
+      "wait",
+      94
+    ]
+  ],
+  "reward": {
+    "xp": 14,
+    "coins": 4,
+    "old": 215,
+    "total": 229,
+    "level": 5,
+    "up": false,
+    "next": 310,
+    "base": 215,
+    "item": 61,
+    "name": "Prism lens II"
+  }
+}
