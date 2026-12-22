@@ -1,0 +1,22 @@
+Generate a NEW premium cinematics prop atlas asset for the fantasy JRPG STILLWORLD. A square sprite sheet on REAL TRANSPARENT alpha, 4 equal columns, 4 equal rows, sixteen fully separate richly illustrated objects. Each tile is a perfect square, the prop centered within its tile, occupying about 77% of both dimensions with plenty of empty transparent breathing room between objects. Tile centers aligned at 12.5%, 37.5%, 62.5%, 87.5% on both axes. There must be NO grid lines, labels, captions, numbers, panel frames, floor shadows or backgrounds. These are large CLOSE-UP props for a hand animated period anime film built out of high-fidelity 16-bit SNES era pixel art. Exquisite sculptural shading in clusters of slightly chunky sharply squared pixels, restrained stippling, richly detailed naturally worn textures, edges crisp and readable with deep plum dark contours and thin selective honey highlights. Warm amber rim light from upper left, blue violet shadows, ink-black details, dented brass, dark mahogany, creamy ivories. Individual silhouettes, NO outline sticker effect, NO lettering. Do not repeat or rearrange these 16 different isolated objects.
+Row 1 left to right
+1 A humble well-worn child's SHORT handled metal carpenter's claw hammer, handle upright pointing straight DOWN with leather wrap and wood grain, head horizontal, dangling from a tiny tied leather hanging loop. Full isolated side view.
+2 An empty primitive wall-mounted tool rack with two thick wooden pegs and a twisted old nail on a single long horizontal plank. No tools.
+3 An unrolled ivory nautical map showing an intricate turquoise coastline, small islands, brown contour lines and a faded compass rose, flat overhead slightly crumpled corners. No writing or route.
+4 A slim sharpened ochre drafting pencil with graphite tip at LOWER LEFT and eraser at upper right.
+Row 2 left to right
+1 Horizontal aged ivory postcard, straight-on view, deckled edges, red and blue airmail border, dark stamp in top right and black circular cancellation and short ink lines. No readable text.
+2 A big antique copper round coat button with a simple engraved anchor and four stitching holes, straight on face view.
+3 A gorgeous antique small pilgrim's lantern, copper frame and golden luminous window and loop above, front view, one lamp only, no outer halo.
+4 A horizontal blank dark old wooden name plaque with gilded acorn corner detail. Center completely blank, no letters.
+Row 3 left to right
+1 An old ratcheting wrench with a brass ring gear head, vertical dark steel handle pointing down. Entire hand tool, side view.
+2 A single large heavy circular industrial cogwheel of weathered warm brass with teeth and spoked wheel, direct face-on.
+3 A single very detailed curvaceous bottle-green organ pipe with a gold mouth and leafy engraving, standing vertical.
+4 A solitary long ivory feather with a rich amber ochre tip, softly curling towards the right.
+Row 4 left to right
+1 A carefully folded, secondhand deep cobalt BLUE oilskin diver's peacoat with one button missing, collar up, gold anchor buttons and small stitched patches.
+2 An adorable VERY SMALL old-fashioned copper deep sea diving helmet with a big round teal glass viewport, three-quarter view.
+3 A blank warm ivory sheet of paper, portrait orientation, flat overhead, rough paper grain, NO markings whatsoever.
+4 A cropped close up of a BLACK GLOVED right hand holding an elegant fountain pen, tip at the BOTTOM LEFT of the tile and sleeve cuff reaching to the right, in the act of writing with a gold nib. The hand enters from the right. Just hand and pen, NO paper.
+A complete set of 16, each asset fully visible within its exact grid cell, separated on clean alpha.
