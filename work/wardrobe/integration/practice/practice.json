@@ -1,0 +1,89 @@
+{
+  "htmlHash": "8d10a38e1f778db16ba23539eeb9d12f40e553a42b716391f806aab7321c8b32",
+  "browser": "chromium",
+  "errors": [],
+  "sound": {
+    "state": "running",
+    "peak": 0,
+    "output": "silent"
+  },
+  "wins": [
+    {
+      "id": "bridge",
+      "next": "mine",
+      "state": "win",
+      "commands": 20,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "fist",
+        "attack",
+        "crush",
+        "toll",
+        "phase",
+        "tonic"
+      ]
+    },
+    {
+      "id": "mine",
+      "next": "parasol",
+      "state": "win",
+      "commands": 9,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "shift",
+        "coals",
+        "shriek",
+        "attack"
+      ]
+    },
+    {
+      "id": "parasol",
+      "next": "coffin",
+      "state": "win",
+      "commands": 6,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "curtain",
+        "attack"
+      ]
+    },
+    {
+      "id": "coffin",
+      "next": "ray",
+      "state": "win",
+      "commands": 6,
+      "seen": [
+        "counter",
+        "map",
+        "redirect",
+        "march",
+        "attack"
+      ]
+    },
+    {
+      "id": "ray",
+      "next": "bridge",
+      "state": "win",
+      "commands": 5,
+      "seen": [
+        "counter",
+        "map",
+        "attack",
+        "refract",
+        "glare"
+      ]
+    }
+  ],
+  "opening": [
+    "counter",
+    "map",
+    "redirect"
+  ],
+  "relayDamage": 243
+}

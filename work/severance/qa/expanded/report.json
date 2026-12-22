@@ -1,0 +1,1849 @@
+{
+  "sha256": "f369e57f557dc13c65637be80e01fa63605b8f964b0c0cd0bf79ee0c84d9157a",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "ending": true,
+      "slot": 1,
+      "chapters": 16,
+      "stages": [
+        "title",
+        "ridge",
+        "coast",
+        "bay",
+        "tide",
+        "post",
+        "east",
+        "bridge",
+        "register",
+        "north",
+        "works",
+        "copper",
+        "mine",
+        "wire",
+        "end",
+        "bough",
+        "sound",
+        "cantor",
+        "quay",
+        "city",
+        "spire",
+        "round",
+        "title",
+        "round",
+        "soundings",
+        "soundings",
+        "branches",
+        "branches",
+        "depths",
+        "depths",
+        "station",
+        "station",
+        "sender",
+        "doorway",
+        "minutes",
+        "morning",
+        "title",
+        "morning"
+      ],
+      "elapsed": 3647.7000000045045,
+      "choices": {
+        "coastStop": true,
+        "bayArrival": true,
+        "pip": true,
+        "ferry": true,
+        "boats": true,
+        "briefed": true,
+        "joined": true,
+        "taken": true,
+        "saw_ray": true,
+        "eastWild0": true,
+        "fights": 36,
+        "met_ray": true,
+        "saw_parasol": true,
+        "eastWild1": true,
+        "met_parasol": true,
+        "eastStop": true,
+        "saw_coffin": true,
+        "eastWild2": true,
+        "met_coffin": true,
+        "bridgeIntro": true,
+        "bridgeWon": true,
+        "pouch": true,
+        "northWild0": true,
+        "northStop": true,
+        "worksArrival": true,
+        "supper": true,
+        "cart": true,
+        "forge": true,
+        "wheel": true,
+        "mill": true,
+        "brake": true,
+        "saw_stoker": true,
+        "stoker": true,
+        "met_stoker": true,
+        "mineIntro": true,
+        "mineWon": true,
+        "grove": true,
+        "met_grove": true,
+        "saw_lacewing": true,
+        "deep2": true,
+        "met_deep2": true,
+        "saw_warden": true,
+        "warden": true,
+        "met_warden": true,
+        "ferryNorth": false,
+        "boots": true,
+        "picnic": true,
+        "voyageWild0": true,
+        "latch": true,
+        "met_latch": true,
+        "tidebell": true,
+        "met_tidebell": true,
+        "bowFirst": false,
+        "findTicket": true,
+        "saw_whistle": true,
+        "saw_choir": true,
+        "chorus": true,
+        "met_chorus": true,
+        "echo": true,
+        "met_echo": true,
+        "voice": false,
+        "voyageWild4": true,
+        "trawl": true,
+        "met_trawl": true,
+        "saw_breaker": true,
+        "winch": true,
+        "met_winch": true,
+        "owner": false,
+        "voyageWild7": true,
+        "watch": true,
+        "met_watch": true,
+        "deep6": true,
+        "met_deep6": true,
+        "saw_inspector": true,
+        "clerk": true,
+        "met_clerk": true,
+        "name": false,
+        "escort": true,
+        "met_escort": true,
+        "saw_regent": true,
+        "governor": true,
+        "met_governor": true,
+        "broken": true,
+        "warnPilots": false,
+        "voyageWild10": true,
+        "voyageWild11": true,
+        "saw_postmaster": true,
+        "postmaster": true,
+        "met_postmaster": true,
+        "scarf": true,
+        "returnedPost": true,
+        "saw_leviathan": true,
+        "voyageWild13": true,
+        "leviathan": true,
+        "met_leviathan": true,
+        "chartPublic": false,
+        "saw_briar": true,
+        "briar": true,
+        "met_briar": true,
+        "childrenFirst": false,
+        "deep11": true,
+        "met_deep11": true,
+        "saw_diver": true,
+        "diver": true,
+        "met_diver": true,
+        "carFirst": false,
+        "saw_conductor": true,
+        "conductor": true,
+        "met_conductor": true,
+        "witnessFirst": false,
+        "voyageWild20": true,
+        "saw_bailiff": true,
+        "bailiff": true,
+        "met_bailiff": true,
+        "handRoute": false,
+        "deep14": true,
+        "met_deep14": true,
+        "saw_sentinel": true,
+        "sentinel": true,
+        "met_sentinel": true,
+        "stairsFirst": false,
+        "voyageWild25": true,
+        "saw_archive": true,
+        "archive": true,
+        "met_archive": true,
+        "heardRelays": true,
+        "waited": false,
+        "preparedArchive": true,
+        "locksBroken": true,
+        "millReplies": [
+          "stairs",
+          "ferry",
+          "wait",
+          "ferry",
+          "wait",
+          "stairs",
+          "stairs"
+        ]
+      },
+      "companions": [
+        "cinder"
+      ],
+      "party": [
+        2,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "receipts": [
+        1,
+        7,
+        8,
+        12,
+        16
+      ],
+      "lines": 2360,
+      "route": "expanded",
+      "progression": [
+        {
+          "chapter": 1,
+          "stage": "end",
+          "xp": 354,
+          "earnedXp": 354,
+          "level": 6,
+          "skillPoints": 2,
+          "storySteps": 2,
+          "storyXp": 84,
+          "earnedStoryXp": 84,
+          "requiredBattles": [
+            "bridge",
+            "stoker",
+            "mine"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0
+          },
+          "coins": 215,
+          "netCoins": 215,
+          "trades": [],
+          "battleCount": 7,
+          "battles": [
+            {
+              "slot": "eastWild0",
+              "kind": "ray",
+              "xp": 30,
+              "coins": 20,
+              "seconds": 7.2,
+              "encounter": "ray",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                234,
+                91,
+                124
+              ],
+              "maxHp": [
+                234,
+                179,
+                156
+              ],
+              "commands": 5,
+              "summon": false
+            },
+            {
+              "slot": "eastWild1",
+              "kind": "parasol",
+              "xp": 30,
+              "coins": 20,
+              "seconds": 9.03,
+              "encounter": "parasol",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                234,
+                132,
+                156
+              ],
+              "maxHp": [
+                234,
+                179,
+                156
+              ],
+              "commands": 6,
+              "summon": false
+            },
+            {
+              "slot": "eastWild2",
+              "kind": "coffin",
+              "xp": 30,
+              "coins": 20,
+              "seconds": 8.17,
+              "encounter": "coffin",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                238,
+                183,
+                160
+              ],
+              "maxHp": [
+                238,
+                183,
+                160
+              ],
+              "commands": 6,
+              "summon": false
+            },
+            {
+              "slot": "bridge",
+              "kind": "bridge",
+              "xp": 60,
+              "coins": 40,
+              "seconds": 37.52,
+              "encounter": "bridge",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                192,
+                80,
+                160
+              ],
+              "maxHp": [
+                238,
+                183,
+                160
+              ],
+              "commands": 20,
+              "summon": false
+            },
+            {
+              "slot": "northWild0",
+              "kind": "coffin",
+              "xp": 30,
+              "coins": 20,
+              "seconds": 8.17,
+              "encounter": "coffin",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                242,
+                187,
+                164
+              ],
+              "maxHp": [
+                242,
+                187,
+                164
+              ],
+              "commands": 6,
+              "summon": false
+            },
+            {
+              "slot": "stoker",
+              "kind": "stoker",
+              "xp": 35,
+              "coins": 35,
+              "seconds": 11.71,
+              "encounter": "stoker",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                242,
+                187,
+                164
+              ],
+              "maxHp": [
+                242,
+                187,
+                164
+              ],
+              "commands": 7,
+              "summon": false
+            },
+            {
+              "slot": "mine",
+              "kind": "mine",
+              "xp": 55,
+              "coins": 60,
+              "seconds": 13.47,
+              "encounter": "mine",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                174,
+                191,
+                168
+              ],
+              "maxHp": [
+                246,
+                191,
+                168
+              ],
+              "commands": 9,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [],
+          "companion": null
+        },
+        {
+          "chapter": 2,
+          "stage": "bough",
+          "xp": 655,
+          "earnedXp": 301,
+          "level": 9,
+          "skillPoints": 3,
+          "storySteps": 4,
+          "storyXp": 215,
+          "earnedStoryXp": 131,
+          "requiredBattles": [
+            "warden"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1
+          },
+          "coins": 555,
+          "netCoins": 340,
+          "trades": [
+            {
+              "type": "buy",
+              "name": "Thorn grip",
+              "coins": -40
+            },
+            {
+              "type": "buy",
+              "name": "Tonic flask",
+              "coins": -10
+            }
+          ],
+          "battleCount": 3,
+          "battles": [
+            {
+              "slot": "grove",
+              "kind": "grove",
+              "xp": 60,
+              "coins": 40,
+              "seconds": 20.98,
+              "encounter": "grove",
+              "heroes": [
+                "morrow",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                225,
+                152,
+                129
+              ],
+              "maxHp": [
+                225,
+                199,
+                176
+              ],
+              "commands": 11,
+              "summon": false
+            },
+            {
+              "slot": "deep2",
+              "kind": "deep2",
+              "xp": 0,
+              "coins": 25,
+              "seconds": 13.3,
+              "encounter": "deep2",
+              "heroes": [
+                "morrow",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                229,
+                203,
+                136
+              ],
+              "maxHp": [
+                229,
+                203,
+                180
+              ],
+              "commands": 9,
+              "summon": false
+            },
+            {
+              "slot": "warden",
+              "kind": "warden",
+              "xp": 65,
+              "coins": 60,
+              "seconds": 36.6,
+              "encounter": "warden",
+              "heroes": [
+                "morrow",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                105,
+                123,
+                136
+              ],
+              "maxHp": [
+                229,
+                203,
+                180
+              ],
+              "commands": 22,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Morrow",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 3,
+          "stage": "sound",
+          "xp": 1025,
+          "earnedXp": 370,
+          "level": 12,
+          "skillPoints": 3,
+          "storySteps": 6,
+          "storyXp": 410,
+          "earnedStoryXp": 195,
+          "requiredBattles": [
+            "tidebell"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1
+          },
+          "coins": 765,
+          "netCoins": 210,
+          "trades": [
+            {
+              "type": "buy",
+              "name": "Ratchet",
+              "coins": -120
+            }
+          ],
+          "battleCount": 3,
+          "battles": [
+            {
+              "slot": "voyageWild0",
+              "kind": "parasol",
+              "xp": 35,
+              "coins": 20,
+              "seconds": 6.35,
+              "encounter": "parasol",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                252,
+                211,
+                188
+              ],
+              "maxHp": [
+                252,
+                211,
+                188
+              ],
+              "commands": 4,
+              "summon": false
+            },
+            {
+              "slot": "latch",
+              "kind": "latch",
+              "xp": 40,
+              "coins": 35,
+              "seconds": 6.35,
+              "encounter": "latch",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                252,
+                211,
+                188
+              ],
+              "maxHp": [
+                252,
+                211,
+                188
+              ],
+              "commands": 4,
+              "summon": false
+            },
+            {
+              "slot": "tidebell",
+              "kind": "tidebell",
+              "xp": 75,
+              "coins": 75,
+              "seconds": 30.5,
+              "encounter": "tidebell",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                156,
+                157,
+                141
+              ],
+              "maxHp": [
+                252,
+                211,
+                188
+              ],
+              "commands": 17,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Orrik",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn",
+            "Morrow"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 4,
+          "stage": "cantor",
+          "xp": 1410,
+          "earnedXp": 385,
+          "level": 15,
+          "skillPoints": 4,
+          "storySteps": 8,
+          "storyXp": 625,
+          "earnedStoryXp": 215,
+          "requiredBattles": [
+            "chorus"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0
+          },
+          "coins": 1120,
+          "netCoins": 355,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "chorus",
+              "kind": "chorus",
+              "xp": 90,
+              "coins": 90,
+              "seconds": 40.98,
+              "encounter": "chorus",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                135,
+                146,
+                123
+              ],
+              "maxHp": [
+                264,
+                223,
+                200
+              ],
+              "commands": 22,
+              "summon": false
+            },
+            {
+              "slot": "echo",
+              "kind": "echo",
+              "xp": 55,
+              "coins": 45,
+              "seconds": 12.7,
+              "encounter": "echo",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                264,
+                223,
+                156
+              ],
+              "maxHp": [
+                264,
+                223,
+                200
+              ],
+              "commands": 8,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Orrik",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn",
+            "Morrow",
+            "Vesper"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 5,
+          "stage": "quay",
+          "xp": 1845,
+          "earnedXp": 435,
+          "level": 18,
+          "skillPoints": 4,
+          "storySteps": 10,
+          "storyXp": 860,
+          "earnedStoryXp": 235,
+          "requiredBattles": [
+            "winch"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0
+          },
+          "coins": 1295,
+          "netCoins": 175,
+          "trades": [
+            {
+              "type": "buy",
+              "name": "Coral hook",
+              "coins": -175
+            }
+          ],
+          "battleCount": 3,
+          "battles": [
+            {
+              "slot": "voyageWild4",
+              "kind": "ray",
+              "xp": 45,
+              "coins": 20,
+              "seconds": 6.35,
+              "encounter": "ray",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                240,
+                199,
+                176
+              ],
+              "maxHp": [
+                272,
+                231,
+                208
+              ],
+              "commands": 4,
+              "summon": false
+            },
+            {
+              "slot": "trawl",
+              "kind": "trawl",
+              "xp": 60,
+              "coins": 55,
+              "seconds": 12.4,
+              "encounter": "trawl",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                244,
+                147,
+                180
+              ],
+              "maxHp": [
+                276,
+                235,
+                212
+              ],
+              "commands": 7,
+              "summon": false
+            },
+            {
+              "slot": "winch",
+              "kind": "winch",
+              "xp": 95,
+              "coins": 95,
+              "seconds": 31.75,
+              "encounter": "winch",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                218,
+                177,
+                154
+              ],
+              "maxHp": [
+                276,
+                235,
+                212
+              ],
+              "commands": 19,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Orrik",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn",
+            "Morrow",
+            "Vesper",
+            "Noll"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 6,
+          "stage": "city",
+          "xp": 2315,
+          "earnedXp": 470,
+          "level": 20,
+          "skillPoints": 4,
+          "storySteps": 12,
+          "storyXp": 1115,
+          "earnedStoryXp": 255,
+          "requiredBattles": [
+            "clerk"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 1710,
+          "netCoins": 415,
+          "trades": [],
+          "battleCount": 4,
+          "battles": [
+            {
+              "slot": "voyageWild7",
+              "kind": "ray",
+              "xp": 50,
+              "coins": 20,
+              "seconds": 7.2,
+              "encounter": "ray",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                252,
+                211,
+                188
+              ],
+              "maxHp": [
+                284,
+                243,
+                220
+              ],
+              "commands": 5,
+              "summon": false
+            },
+            {
+              "slot": "watch",
+              "kind": "watch",
+              "xp": 65,
+              "coins": 65,
+              "seconds": 13.3,
+              "encounter": "watch",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                284,
+                243,
+                138
+              ],
+              "maxHp": [
+                284,
+                243,
+                220
+              ],
+              "commands": 9,
+              "summon": false
+            },
+            {
+              "slot": "deep6",
+              "kind": "deep6",
+              "xp": 0,
+              "coins": 35,
+              "seconds": 25.19,
+              "encounter": "deep6",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                288,
+                203,
+                180
+              ],
+              "maxHp": [
+                288,
+                247,
+                224
+              ],
+              "commands": 13,
+              "summon": false
+            },
+            {
+              "slot": "clerk",
+              "kind": "clerk",
+              "xp": 100,
+              "coins": 105,
+              "seconds": 35.67,
+              "encounter": "clerk",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                204,
+                163,
+                140
+              ],
+              "maxHp": [
+                288,
+                247,
+                224
+              ],
+              "commands": 20,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Orrik",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn",
+            "Morrow",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 7,
+          "stage": "spire",
+          "xp": 2805,
+          "earnedXp": 490,
+          "level": 23,
+          "skillPoints": 5,
+          "storySteps": 14,
+          "storyXp": 1390,
+          "earnedStoryXp": 275,
+          "requiredBattles": [
+            "governor"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 1965,
+          "netCoins": 255,
+          "trades": [
+            {
+              "type": "buy",
+              "name": "Sun lance",
+              "coins": -225
+            }
+          ],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "escort",
+              "kind": "escort",
+              "xp": 70,
+              "coins": 75,
+              "seconds": 44.45,
+              "encounter": "escort",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                184,
+                80,
+                182
+              ],
+              "maxHp": [
+                296,
+                255,
+                232
+              ],
+              "commands": 25,
+              "summon": false
+            },
+            {
+              "slot": "governor",
+              "kind": "governor",
+              "xp": 120,
+              "coins": 125,
+              "seconds": 39.13,
+              "encounter": "governor",
+              "heroes": [
+                "orrik",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                165,
+                124,
+                101
+              ],
+              "maxHp": [
+                300,
+                259,
+                236
+              ],
+              "commands": 22,
+              "summon": false
+            }
+          ],
+          "party": [
+            "Orrik",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Venn",
+            "Morrow",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": null
+        },
+        {
+          "chapter": 8,
+          "stage": "round",
+          "xp": 3340,
+          "earnedXp": 535,
+          "level": 26,
+          "skillPoints": 5,
+          "storySteps": 16,
+          "storyXp": 1685,
+          "earnedStoryXp": 295,
+          "requiredBattles": [
+            "postmaster"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 2255,
+          "netCoins": 290,
+          "trades": [],
+          "battleCount": 3,
+          "battles": [
+            {
+              "slot": "voyageWild10",
+              "kind": "parasol",
+              "xp": 60,
+              "coins": 20,
+              "seconds": 17.43,
+              "encounter": "parasol",
+              "heroes": [
+                "pip"
+              ],
+              "hp": [
+                193
+              ],
+              "maxHp": [
+                240
+              ],
+              "commands": 4,
+              "summon": false
+            },
+            {
+              "slot": "voyageWild11",
+              "kind": "ray",
+              "xp": 60,
+              "coins": 20,
+              "seconds": 12.27,
+              "encounter": "ray",
+              "heroes": [
+                "pip",
+                "venn"
+              ],
+              "hp": [
+                124,
+                322
+              ],
+              "maxHp": [
+                244,
+                322
+              ],
+              "commands": 5,
+              "summon": false
+            },
+            {
+              "slot": "postmaster",
+              "kind": "postmaster",
+              "xp": 120,
+              "coins": 125,
+              "seconds": 28.63,
+              "encounter": "postmaster",
+              "heroes": [
+                "pip",
+                "venn"
+              ],
+              "hp": [
+                166,
+                326
+              ],
+              "maxHp": [
+                248,
+                326
+              ],
+              "commands": 12,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Pip",
+            "Venn"
+          ],
+          "reserves": [],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 9,
+          "stage": "soundings",
+          "xp": 3845,
+          "earnedXp": 505,
+          "level": 28,
+          "skillPoints": 5,
+          "storySteps": 18,
+          "storyXp": 2000,
+          "earnedStoryXp": 315,
+          "requiredBattles": [
+            "leviathan"
+          ],
+          "spent": {
+            "Venn": 0,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 2540,
+          "netCoins": 285,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "voyageWild13",
+              "kind": "ray",
+              "xp": 65,
+              "coins": 20,
+              "seconds": 8.12,
+              "encounter": "ray",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                334,
+                247,
+                224
+              ],
+              "maxHp": [
+                334,
+                279,
+                256
+              ],
+              "commands": 6,
+              "summon": false
+            },
+            {
+              "slot": "leviathan",
+              "kind": "leviathan",
+              "xp": 125,
+              "coins": 130,
+              "seconds": 32.52,
+              "encounter": "leviathan",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                334,
+                202,
+                179
+              ],
+              "maxHp": [
+                334,
+                279,
+                256
+              ],
+              "commands": 19,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 10,
+          "stage": "branches",
+          "xp": 4310,
+          "earnedXp": 465,
+          "level": 31,
+          "skillPoints": 6,
+          "storySteps": 20,
+          "storyXp": 2335,
+          "earnedStoryXp": 335,
+          "requiredBattles": [
+            "briar"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 2820,
+          "netCoins": 280,
+          "trades": [],
+          "battleCount": 1,
+          "battles": [
+            {
+              "slot": "briar",
+              "kind": "briar",
+              "xp": 130,
+              "coins": 140,
+              "seconds": 36.42,
+              "encounter": "briar",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                362,
+                172,
+                149
+              ],
+              "maxHp": [
+                362,
+                287,
+                264
+              ],
+              "commands": 21,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 11,
+          "stage": "depths",
+          "xp": 4800,
+          "earnedXp": 490,
+          "level": 33,
+          "skillPoints": 6,
+          "storySteps": 22,
+          "storyXp": 2690,
+          "earnedStoryXp": 355,
+          "requiredBattles": [
+            "diver"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 3160,
+          "netCoins": 340,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "deep11",
+              "kind": "deep11",
+              "xp": 0,
+              "coins": 45,
+              "seconds": 28.25,
+              "encounter": "deep11",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                174,
+                182,
+                215
+              ],
+              "maxHp": [
+                370,
+                295,
+                272
+              ],
+              "commands": 17,
+              "summon": false
+            },
+            {
+              "slot": "diver",
+              "kind": "diver",
+              "xp": 135,
+              "coins": 150,
+              "seconds": 30.5,
+              "encounter": "diver",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                370,
+                157,
+                134
+              ],
+              "maxHp": [
+                370,
+                295,
+                272
+              ],
+              "commands": 18,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 12,
+          "stage": "station",
+          "xp": 5355,
+          "earnedXp": 555,
+          "level": 35,
+          "skillPoints": 6,
+          "storySteps": 24,
+          "storyXp": 3065,
+          "earnedStoryXp": 375,
+          "requiredBattles": [
+            "conductor"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 3570,
+          "netCoins": 410,
+          "trades": [],
+          "battleCount": 1,
+          "battles": [
+            {
+              "slot": "conductor",
+              "kind": "conductor",
+              "xp": 140,
+              "coins": 160,
+              "seconds": 35.67,
+              "encounter": "conductor",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                382,
+                221,
+                198
+              ],
+              "maxHp": [
+                382,
+                307,
+                284
+              ],
+              "commands": 21,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper",
+            "Noll"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 13,
+          "stage": "sender",
+          "xp": 6020,
+          "earnedXp": 665,
+          "level": 38,
+          "skillPoints": 6,
+          "storySteps": 26,
+          "storyXp": 3460,
+          "earnedStoryXp": 395,
+          "requiredBattles": [
+            "bailiff"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 4020,
+          "netCoins": 450,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "voyageWild20",
+              "kind": "parasol",
+              "xp": 85,
+              "coins": 20,
+              "seconds": 8.34,
+              "encounter": "parasol",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                390,
+                315,
+                292
+              ],
+              "maxHp": [
+                390,
+                315,
+                292
+              ],
+              "commands": 6,
+              "summon": false
+            },
+            {
+              "slot": "bailiff",
+              "kind": "bailiff",
+              "xp": 145,
+              "coins": 170,
+              "seconds": 37.42,
+              "encounter": "bailiff",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                340,
+                171,
+                148
+              ],
+              "maxHp": [
+                390,
+                315,
+                292
+              ],
+              "commands": 22,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 14,
+          "stage": "doorway",
+          "xp": 6625,
+          "earnedXp": 605,
+          "level": 40,
+          "skillPoints": 6,
+          "storySteps": 28,
+          "storyXp": 3875,
+          "earnedStoryXp": 415,
+          "requiredBattles": [
+            "sentinel"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 4525,
+          "netCoins": 505,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "deep14",
+              "kind": "deep14",
+              "xp": 0,
+              "coins": 55,
+              "seconds": 22.96,
+              "encounter": "deep14",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                320,
+                327,
+                178
+              ],
+              "maxHp": [
+                402,
+                327,
+                304
+              ],
+              "commands": 14,
+              "summon": false
+            },
+            {
+              "slot": "sentinel",
+              "kind": "sentinel",
+              "xp": 150,
+              "coins": 180,
+              "seconds": 35.67,
+              "encounter": "sentinel",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                402,
+                231,
+                208
+              ],
+              "maxHp": [
+                402,
+                327,
+                304
+              ],
+              "commands": 21,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 15,
+          "stage": "minutes",
+          "xp": 7310,
+          "earnedXp": 685,
+          "level": 42,
+          "skillPoints": 6,
+          "storySteps": 30,
+          "storyXp": 4310,
+          "earnedStoryXp": 435,
+          "requiredBattles": [
+            "archive"
+          ],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 4900,
+          "netCoins": 375,
+          "trades": [],
+          "battleCount": 2,
+          "battles": [
+            {
+              "slot": "voyageWild25",
+              "kind": "coffin",
+              "xp": 95,
+              "coins": 20,
+              "seconds": 7.2,
+              "encounter": "coffin",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                406,
+                331,
+                308
+              ],
+              "maxHp": [
+                406,
+                331,
+                308
+              ],
+              "commands": 5,
+              "summon": false
+            },
+            {
+              "slot": "archive",
+              "kind": "archive",
+              "xp": 155,
+              "coins": 190,
+              "seconds": 41.12,
+              "encounter": "archive",
+              "heroes": [
+                "venn",
+                "sable",
+                "pip"
+              ],
+              "hp": [
+                410,
+                190,
+                167
+              ],
+              "maxHp": [
+                410,
+                335,
+                312
+              ],
+              "commands": 24,
+              "summon": true
+            }
+          ],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": "cinder"
+        },
+        {
+          "chapter": 16,
+          "stage": "morning",
+          "xp": 7765,
+          "earnedXp": 455,
+          "level": 44,
+          "skillPoints": 6,
+          "storySteps": 32,
+          "storyXp": 4765,
+          "earnedStoryXp": 455,
+          "requiredBattles": [],
+          "spent": {
+            "Venn": 2,
+            "Sable": 0,
+            "Pip": 0,
+            "Morrow": 1,
+            "Orrik": 1,
+            "Vesper": 0,
+            "Noll": 0,
+            "Hush": 0
+          },
+          "coins": 4900,
+          "netCoins": 0,
+          "trades": [],
+          "battleCount": 0,
+          "battles": [],
+          "party": [
+            "Venn",
+            "Sable",
+            "Pip"
+          ],
+          "reserves": [
+            "Morrow",
+            "Orrik",
+            "Vesper",
+            "Noll",
+            "Hush"
+          ],
+          "companion": "cinder"
+        }
+      ],
+      "battles": 39,
+      "reloads": 1
+    }
+  ]
+}

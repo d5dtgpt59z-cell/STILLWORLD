@@ -1,0 +1,142 @@
+{
+  "sha256": "634305e4408ff838336b09a37d2d7c3a8e014f449489924b6b752f61125f332d",
+  "fps": 20,
+  "size": [
+    960,
+    540
+  ],
+  "sound": false,
+  "cues": [
+    {
+      "seconds": 0.0,
+      "label": "Lantern Bay",
+      "stage": "bay",
+      "mode": "town"
+    },
+    {
+      "seconds": 5.9,
+      "label": "Eastern pier",
+      "stage": "bay",
+      "mode": "town"
+    },
+    {
+      "seconds": 7.15,
+      "label": "Lantern Reach local map",
+      "stage": "bay",
+      "mode": "walk"
+    },
+    {
+      "seconds": 15.05,
+      "label": "Through the blue door",
+      "stage": "bay",
+      "mode": "walk"
+    },
+    {
+      "seconds": 22.55,
+      "label": "West stairs",
+      "stage": "bay",
+      "mode": "walk"
+    },
+    {
+      "seconds": 28.65,
+      "label": "Nell's counter",
+      "stage": "bay",
+      "mode": "dialogue"
+    },
+    {
+      "seconds": 42.25,
+      "label": "Buy Sable a weapon",
+      "stage": "bay",
+      "mode": "paused"
+    },
+    {
+      "seconds": 47.85,
+      "label": "Reload the same local file",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 50.45,
+      "label": "Resume at the counter",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 52.8,
+      "label": "South steps",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 55.05,
+      "label": "Return through the front entrance",
+      "stage": "bay",
+      "mode": "town"
+    }
+  ],
+  "landings": [
+    {
+      "name": "Lantern Reach",
+      "district": "street",
+      "position": [
+        2064,
+        476
+      ]
+    },
+    {
+      "name": "Store room",
+      "district": "room",
+      "position": [
+        753,
+        853
+      ]
+    },
+    {
+      "name": "Chandlery",
+      "district": null,
+      "position": [
+        263,
+        713
+      ]
+    },
+    {
+      "name": "Back in Lantern Bay",
+      "district": null,
+      "position": [
+        627,
+        770
+      ]
+    },
+    {
+      "name": "Front entrance",
+      "district": null,
+      "position": [
+        831,
+        722
+      ]
+    },
+    {
+      "name": "Same step",
+      "district": null,
+      "position": [
+        627,
+        770
+      ]
+    }
+  ],
+  "errors": [],
+  "frames": 1267,
+  "seconds": 63.35,
+  "coins": 5,
+  "weapon": [
+    -1,
+    0,
+    -1
+  ],
+  "doorstep": [
+    627,
+    770
+  ],
+  "bytes": 13136790,
+  "videoSha256": "b233d5a2baab04442bddbe6f6c67073300e8f88d1d0452283feebf188b036daa"
+}

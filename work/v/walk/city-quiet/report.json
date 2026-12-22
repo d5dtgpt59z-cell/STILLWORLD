@@ -1,0 +1,68 @@
+{
+  "sha256": "b4cd03e92579c8c3b11cf3a1eea084da5f84364e9383030da56866fe9c36a854",
+  "chapter": 6,
+  "bypass": true,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 119.8,
+      "words": 1594,
+      "chapters": [
+        {
+          "chapter": 6,
+          "seconds": 119.55,
+          "words": 1594,
+          "coins": 390,
+          "fights": [],
+          "visits": [
+            "hush",
+            "clock",
+            "paper",
+            "ivo",
+            "pen",
+            "parcel",
+            "out",
+            "widow",
+            "stairs",
+            "west",
+            "east",
+            "view",
+            "noon",
+            "noon",
+            "hall",
+            "seal",
+            "flag",
+            "pension",
+            "roll",
+            "desk",
+            "arch",
+            "return",
+            "night"
+          ],
+          "decision": "name",
+          "selected": false
+        }
+      ],
+      "fights": {},
+      "coins": 390,
+      "completed": true,
+      "reload": true,
+      "reloads": 3,
+      "transfers": [],
+      "purchases": [
+        {
+          "chapter": 6,
+          "merchant": "ivo",
+          "traveler": "hush",
+          "price": 200,
+          "coins": 225
+        }
+      ],
+      "slot": 6
+    }
+  ]
+}

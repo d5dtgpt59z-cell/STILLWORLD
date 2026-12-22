@@ -1,0 +1,56 @@
+{
+  "htmlHash": "25cb63e86ed8e1ffecbe73e6ff1cd15444bc9950b0605c494589c012e9e270bf",
+  "tests": [
+    {
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Cutscene pause, resume and skip",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "version": "26.4",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Cutscene pause, resume and skip",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "firefox",
+      "version": "148.0.2",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Cutscene pause, resume and skip",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

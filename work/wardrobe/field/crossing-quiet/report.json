@@ -1,0 +1,163 @@
+{
+  "sha256": "5381262f1a43bb936af5608602b9d26e28ff9a7a1b40f5f3901db8336f4a65d3",
+  "chapter": 0,
+  "bypass": true,
+  "pace": 0,
+  "all": false,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 307.7,
+      "words": 4346,
+      "chapters": [
+        {
+          "chapter": 5,
+          "seconds": 83.5,
+          "words": 1256,
+          "coins": 250,
+          "payments": {
+            "freight": null,
+            "salvage": 90
+          },
+          "fights": [],
+          "visits": [
+            "noll",
+            "store",
+            "kit",
+            "hose",
+            "out",
+            "dock",
+            "winchLock",
+            "chain",
+            "bell",
+            "blue",
+            "red",
+            "spool",
+            "up",
+            "pier",
+            "coach"
+          ],
+          "decision": "owner",
+          "selected": false
+        },
+        {
+          "chapter": 6,
+          "seconds": 94.15,
+          "words": 1307,
+          "coins": 240,
+          "payments": {
+            "pension": null,
+            "register": 100
+          },
+          "fights": [],
+          "visits": [
+            "hush",
+            "paper",
+            "ivo",
+            "parcel",
+            "out",
+            "stairs",
+            "west",
+            "east",
+            "noon",
+            "hall",
+            "seal",
+            "flag",
+            "roll",
+            "desk",
+            "arch",
+            "return",
+            "night"
+          ],
+          "decision": "name",
+          "selected": false
+        },
+        {
+          "chapter": 7,
+          "seconds": 129.8,
+          "words": 1783,
+          "coins": 295,
+          "payments": {
+            "provisions": 70,
+            "regulator": 120
+          },
+          "fights": [],
+          "visits": [
+            "kitBoat",
+            "kit",
+            "supper",
+            "out",
+            "horn",
+            "lock",
+            "ivory",
+            "jade",
+            "scarlet",
+            "north",
+            "brake",
+            "cut",
+            "wind",
+            "fenn",
+            "home",
+            "dad",
+            "soup",
+            "street",
+            "tower",
+            "letters",
+            "westGate"
+          ],
+          "decision": "warn",
+          "selected": false
+        }
+      ],
+      "fights": {},
+      "coins": 295,
+      "completed": true,
+      "reload": true,
+      "reloads": 8,
+      "transfers": [
+        {
+          "chapter": 6,
+          "slot": 5,
+          "coins": 340,
+          "choice": "owner",
+          "selected": false,
+          "reply": "I gave the roll to the gate watch."
+        },
+        {
+          "chapter": 7,
+          "slot": 5,
+          "coins": 330,
+          "choice": "name",
+          "selected": false,
+          "reply": "Somebody\u2019s getting the short bed."
+        }
+      ],
+      "purchases": [
+        {
+          "chapter": 5,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 175,
+          "coins": 160
+        },
+        {
+          "chapter": 6,
+          "merchant": "ivo",
+          "traveler": "noll",
+          "price": 200,
+          "coins": 140
+        },
+        {
+          "chapter": 7,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 225,
+          "coins": 105
+        }
+      ],
+      "slot": 5
+    }
+  ]
+}

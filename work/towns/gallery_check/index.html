@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>STILLWORLD · Town atlas</title>
+<style>
+:root {
+ --paper:#0b0f1c;--ink:#f9edcf;--gold:#e9be76;--green:#86d9d1;--muted:#a7b2c5;
+ --edge:#303747;--dim:#79869c;--sans:"Trebuchet MS",system-ui,sans-serif;
+ --serif:Georgia,"Times New Roman",serif;
+ --pad:clamp(18px,2.25vw,48px);--gap:clamp(20px,2.2vw,46px);
+ --top:clamp(60px,7.6vh,90px);--base:clamp(12px,1.03vw,17px)
+}
+*{box-sizing:border-box}
+body {margin:0;min-width:860px;min-height:550px;height:100vh;display:grid;
+ grid-template-rows:var(--top) minmax(0,1fr);font:var(--base) var(--sans);color:var(--ink);
+ background:radial-gradient(ellipse at 60% 40%,#151c2d00 38%,#070b1600 65%,#070a1566),var(--paper)}
+button,a {color:inherit;background:transparent;border:none;text-decoration:none;font:inherit;cursor:pointer;padding:0}
+button {appearance:none}
+button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid var(--green);outline-offset:3px}
+svg {display:block;width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+h1,p,figure {margin:0;font-weight:normal}
+[hidden] {display:none!important}
+.mast {display:flex;align-items:center;gap:1.4em;padding:0 var(--pad);background:#101524;border-bottom:1px solid #363540}
+.mark {display:flex;align-items:center;gap:.8em}
+.mark svg {width:2.55em;height:2.55em;stroke-width:1.3;color:var(--gold)}
+.mark span {font:1.44em var(--serif);letter-spacing:.21em}
+.subtitle {font:italic 1.22em var(--serif);color:var(--gold);padding-left:1.04em;border-left:1px solid #66553c;white-space:nowrap}
+.rule {flex:1;position:relative;height:1px;background:linear-gradient(90deg,transparent,#766144 45%,#766144 55%,transparent)}
+.rule::after {position:absolute;content:"";background:#101524;width:6px;height:6px;top:50%;left:50%;border:1px solid #b8955f;box-shadow:0 0 0 5px #101524;transform:translate(-50%,-50%) rotate(45deg)}
+.hints {font-size:.9em;display:flex;gap:1.55em;color:var(--muted);align-items:center}
+.hints span,.focus {display:flex;align-items:center;gap:.45em}
+kbd {font:inherit;font-size:.95em;letter-spacing:.025em;display:flex;align-items:center;justify-content:center;
+ border:1px solid #495163;border-radius:4px;min-width:1.85em;height:1.85em;padding:0 .52em;color:#e0e3ed}
+kbd svg {width:1em;height:1em}
+.focus {margin-left:.25em;font-size:.96em;color:#e5ded0;height:2.6em;padding:0 .85em;border:1px solid #56534e;border-radius:4px}
+.focus svg {color:var(--gold)}
+.focus:hover,.focus[aria-pressed=true] {border-color:var(--gold);background-color:#252430;color:var(--gold)}
+main {display:grid;grid-template-columns:clamp(224px,18vw,326px) minmax(0,1fr);gap:var(--gap);
+ padding:0 var(--pad) 0 0;min-height:0}
+nav {display:flex;flex-direction:column;min-height:0;padding:clamp(14px,2.6vh,45px) 0 clamp(14px,2.7vh,45px);
+ background:linear-gradient(90deg,#101626cc,#111726ab);border-right:1px solid #252b3c}
+.rail-title {display:flex;align-items:center;justify-content:space-between;
+ margin:0 1.4em clamp(10px,1.7vh,22px) var(--pad);font-size:.78em;font-weight:600;letter-spacing:.19em;text-transform:uppercase;color:var(--gold)}
+#count {font-weight:400;letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+#places {overflow-y:auto;scrollbar-width:thin;scrollbar-color:#525065 transparent;display:grid;grid-template-rows:repeat(10,minmax(45px,1fr));flex:1}
+.place {text-align:left;display:flex;align-items:center;gap:clamp(10px,.87vw,18px);position:relative;
+ padding:0 1em 0 var(--pad);color:#b9c4d7;height:100%;border-block:1px solid transparent}
+.place img {display:block;width:clamp(52px,min(5.05vw,10.35vh),110px);aspect-ratio:16/9;object-fit:cover;
+ background:#111827;outline:1px solid #69738a66;opacity:.89}
+.place span {font:1.08em var(--serif);white-space:nowrap}
+.place:hover {background:#ffffff09;color:var(--ink)}
+.place:hover img,.place[aria-current=true] img {opacity:1}
+.place[aria-current=true] {background:linear-gradient(90deg,#52412d73,#372d2466);color:var(--ink);border-color:#cba36536}
+.place[aria-current=true]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+.place[aria-current=true]::after{content:"";position:absolute;left:calc(var(--pad)/2 - 1px);top:50%;transform:translate(-50%,-50%) rotate(45deg);background:var(--gold);width:5px;height:5px}
+.place[aria-current=true] img {outline:1px solid var(--gold)}
+.place:focus-visible {outline-offset:-3px}
+#viewer {min-height:0;container-type:size;display:flex;justify-content:center;align-items:center}
+#panel {--bar:clamp(62px,9.2vh,112px);--cap:clamp(76px,10.4vh,140px);--pairgap:clamp(18px,1.65vw,38px);
+ width:min(100cqw,calc((100cqh - var(--bar) - var(--cap)) * 16 / 9));--split:50%}
+#panel[data-mode=pair] {width:min(100cqw,calc((100cqh - var(--bar) - var(--cap)) * 32 / 9 + var(--pairgap)))}
+.tools,.views,.arrows,.view,.barlabel,.native,.arrows button {display:flex;align-items:center}
+.tools {height:var(--bar);gap:1.2em}
+.arrows {gap:.3em}
+.arrows button {width:2.15em;height:2.15em;justify-content:center;color:var(--muted);border:1px solid #3c4454;border-radius:50%}
+.arrows button:hover {color:var(--gold);border-color:#94764c;background:#28242a}
+.arrows svg {width:1.13em;height:1.13em;stroke-width:1.9}
+h1 {font:clamp(24px,min(2.6vw,5.1vh),60px) var(--serif);letter-spacing:-.035em;white-space:nowrap}
+.views {margin-left:auto;background:#121928;outline:1px solid #3a4354;border-radius:4px;gap:1px;padding:2px}
+.view {font-size:.92em;gap:.45em;color:#c6cfdd;justify-content:center;height:2.52em;padding:0 1.05em;border-radius:3px;
+ white-space:nowrap;letter-spacing:.01em}
+.view::before {content:"";width:.46em;height:.46em;background:var(--gold);transform:rotate(45deg);margin:0 .22em 0 .1em}
+.view[data-mode=after]::before {background:var(--green)}
+.view:has(svg)::before {display:none}
+.view svg {width:1.16em;height:1.16em}
+.view:hover {color:#fff;background:#20293b}
+.view[aria-pressed=true] {background:var(--gold);color:#14101a;font-weight:600}
+.view[aria-pressed=true][data-mode=after] {background:var(--green)}
+.view[aria-pressed=true]::before {background:currentColor}
+.view:focus-visible {z-index:3}
+#pictures {position:relative;aspect-ratio:16/9;box-shadow:0 10px 38px #0005}
+.picture {position:absolute;inset:0;background:#0c1222}
+.picture img {display:block;width:100%;height:100%;object-fit:contain}
+[data-mode=after] .picture.before,[data-mode=before] .picture.after {visibility:hidden}
+[data-mode=slider] .picture.before {z-index:1;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#pictures::after,[data-mode=pair] .picture::after {content:"";position:absolute;inset:-1px;border:1px solid #ac915c88;z-index:2;pointer-events:none}
+[data-mode=pair] #pictures,.captions {display:grid;gap:var(--pairgap);grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-mode=pair] #pictures {aspect-ratio:auto;box-shadow:none}
+[data-mode=pair] #pictures::after {display:none}
+[data-mode=pair] .picture {position:relative;aspect-ratio:16/9;box-shadow:0 8px 26px #0003}
+[data-mode=after] #pictures::after,[data-mode=pair] .picture.after::after {border-color:#86d9d170}
+#slider {position:absolute;inset:0;z-index:3;overflow:hidden}
+#position {position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0;z-index:2}
+#splitLine {position:absolute;top:0;bottom:0;left:var(--split);width:2px;transform:translateX(-1px);background:#f6deab;box-shadow:0 0 0 1px #17142499,0 0 10px #020513aa;pointer-events:none}
+#splitLine svg {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.45em;width:2.55em;height:2.55em;border-radius:50%;border:1px solid #f6deab;color:var(--ink);background:#101625;box-shadow:0 1px 13px #040814aa}
+#position:focus-visible + #splitLine svg {outline:3px solid var(--green);outline-offset:3px}
+.captions {min-height:var(--cap);padding:clamp(12px,1.9vh,29px) 0 0}
+.caption {--era:var(--gold)}
+.caption.after {--era:var(--green)}
+[data-mode=before] .captions,[data-mode=after] .captions {display:block}
+.barlabel {justify-content:space-between;gap:.5em}
+.barlabel span {font-size:.79em;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--era)}
+.native {gap:.35em;color:var(--muted);font-size:.87em;white-space:nowrap;line-height:1.35}
+.native:hover {color:var(--ink)}
+.caption p {font:italic 1.15em/1.33 var(--serif);color:#d9dce3;margin:.36em 0 0;text-wrap:pretty}
+@media(max-aspect-ratio:21/10){
+ body.paired:not(.focused) main {padding:0;gap:0;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ .paired #viewer {grid-row:1;margin:0 var(--pad)}
+ .paired nav {grid-row:2;display:block;padding:0 var(--pad);border:none;border-top:1px solid var(--edge);background:#101626}
+ .paired .rail-title {display:none}
+ .paired #places {grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:auto;overflow:visible}
+ .paired .place {flex-direction:column;justify-content:center;gap:clamp(6px,1.2vh,14px);padding:clamp(10px,1.8vh,24px) 0}
+ .paired .place span {font-size:1em}
+ .paired .place img {width:min(8vw,14.5vh);max-width:150px}
+ .paired .place[aria-current=true] {background:linear-gradient(180deg,#52412d73,#372d2466)}
+ .paired .place[aria-current=true]::before {left:0;right:0;top:-2px;width:100%;height:2px}
+ .paired .place[aria-current=true]::after {left:50%;top:-1px;transform:translate(-50%,-50%) rotate(45deg);width:8px;height:8px}
+}
+body.focused {--top:0px;overflow:hidden}
+body.focused nav,body.focused .mast,body.focused .captions {display:none}
+body.focused main {grid-template-columns:minmax(0,1fr);grid-row:2;padding:0}
+body.focused #viewer {margin:0}
+body.focused #panel {--bar:54px;--cap:0px;display:flex;flex-direction:column-reverse}
+body.focused .tools {padding:0 1em}
+body.focused h1 {font-size:1.55em}
+@media(max-height:790px),(max-width:1180px){
+ :root {--base:13px;--pad:19px;--gap:20px;--top:55px}
+ #panel {--bar:60px;--cap:78px}
+ .caption p {font-size:1.085em}
+ .captions {padding-top:10px}
+ .tools {gap:.8em}
+ .view {padding:0 .77em}
+ .barlabel span {font-size:.75em;letter-spacing:.12em}
+ .place img {width:min(62px,10vh)}
+ .place span {font-size:1.14em}
+ .arrows {gap:.45em}
+}
+@media(max-width:1000px),(max-height:590px) {
+ :root {--base:12px;--top:48px;--pad:14px;--gap:15px}
+ main {grid-template-columns:190px minmax(0,1fr)}
+ .view {padding:0 .7em}
+ h1 {font-size:22px}
+ #panel {--bar:54px}
+ .place img {width:48px}
+ .place {gap:8px}
+ .tools {gap:.68em}
+ .arrows button {width:2em;height:2em}
+ .barlabel span {letter-spacing:.09em}
+ .paired .place span {font-size:.95em}
+}
+</style>
+</head>
+<body>
+<header class="mast">
+ <div class="mark">
+  <svg viewBox="0 0 48 48" aria-hidden="true">
+   <g stroke-width="1.15"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="14.8"/>
+   <path d="M24 1v9M24 38v9M1 24h9M38 24h9M9.5 9.5l4.4 4.4M34.1 34.1l4.4 4.4M9.5 38.5l4.4-4.4M34.1 13.9l4.4-4.4"/>
+   <path d="M24 10l2.7 11.3L38 24l-11.3 2.7L24 38l-2.7-11.3L10 24l11.3-2.7z"/>
+   <path fill="currentColor" d="M24 10v14h-3l3-14M24 38V24h3l-3 14M10 24h14v3l-14-3M38 24H24v-3l14 3"/>
+   <circle cx="24" cy="24" r="2.7" fill="#101524"/></g>
+  </svg>
+  <span>STILLWORLD</span>
+ </div>
+ <span class="subtitle">Town atlas</span>
+ <span class="rule" aria-hidden="true"></span>
+ <div class="hints" aria-hidden="true">
+  <span><kbd><svg viewBox="0 0 16 16"><path d="M14 8H2m5-5L2 8l5 5"/></svg></kbd><kbd><svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5"/></svg></kbd> Place</span>
+  <span><kbd>Space</kbd> Flip era</span>
+ </div>
+ <button class="focus" id="expand" aria-pressed="false" aria-controls="rail" title="Expand the artwork (F)">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+  <span>Expand</span>
+ </button>
+</header>
+<main>
+ <nav id="rail" aria-label="Surviving locations">
+  <div class="rail-title">Surviving places <span id="count"></span></div>
+  <div id="places"></div>
+ </nav>
+ <section id="viewer" aria-labelledby="location">
+  <div id="panel" data-mode="before">
+   <div class="tools">
+    <div class="arrows">
+     <button id="prev" aria-label="Previous place" title="Previous place (←)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+     <button id="next" aria-label="Next place" title="Next place (→)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+    </div>
+    <h1 id="location" aria-live="polite"></h1>
+    <div class="views" role="group" aria-label="View">
+     <button class="view" data-mode="before" title="Before the destruction (1)">Before</button>
+     <button class="view" data-mode="after" title="After the destruction (2)">After</button>
+     <button class="view" data-mode="slider" title="Drag to compare (3)"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 1v18M6 7l-3 3 3 3m8-6 3 3-3 3"/></svg>Slider</button>
+     <button class="view" data-mode="pair" title="Compare side by side (4)"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M1.5 4h6.7v12H1.5zM11.8 4h6.7v12h-6.7z"/></svg>Side by side</button>
+    </div>
+   </div>
+   <figure>
+    <div id="pictures">
+     <div class="picture before"><img id="beforeArt" alt=""></div>
+     <div class="picture after"><img id="afterArt" alt=""></div>
+     <div id="slider" hidden>
+      <input type="range" id="position" aria-label="Amount of the earlier scene visible" min="0" max="100" step="0.5" value="50">
+      <div id="splitLine" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+     </div>
+    </div>
+    <figcaption class="captions"></figcaption>
+   </figure>
+  </div>
+ </section>
+</main>
+<template id="caption">
+ <div class="caption">
+  <div class="barlabel"><span></span>
+   <a class="native" target="_blank" rel="noopener">Open PNG<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12l8-8M5 4h7v7"/></svg></a>
+  </div>
+  <p></p>
+ </div>
+</template>
+<script>
+'use strict';
+const atlas=[
+ ["Cinderwick","A windmill drives the copper mine lift.","With the mill silent, miners turn the lift by hand."],
+ ["Lantern Bay","Pilots set their watches by the lighthouse.","The beacon guides the relief ferry to Rillport."],
+ ["Underbough","Morrow’s people float a lamp for every funeral.","The lamps drift upstream toward a flooded root tunnel."],
+ ["Rillport","The last road south ends at the fish market and piers.","The harbor is an island. Only the post boat reaches the Spindle."],
+ ["Redpost","Pip sorts letters at the west gate.","Pip wakes alone beside a bag of undelivered mail."],
+ ["Cantor Abbey","Vesper tunes the organ to the sound of the falls.","The water hangs still. Vesper hears a second voice in the pipes."],
+ ["Skyglass","The observatory tracks the eclipse against its star charts.","One exposure catches whole streets suspended in the Archive."],
+ ["Pearl Quay","Lagoon traders sell boat clocks and lost freight.","The tide stops. Noll recovers the teeth of a great brass wheel."],
+ ["Saffra","Citrus ripens in the shade of the mesas.","The salt road ends at a sheer drop. Tunnels still reach the Sunwheel."],
+ ["The Sunwheel","For generations the wheel’s shadow has told the hour.","The rim turns. Light from the spokes points across the water to the heart."]
+].map(([name,before,after])=>({name,before,after,id:name.toLowerCase().replaceAll(' ','-')}));
+const $=id=>document.getElementById(id);
+const eras=['before','after'];
+const modes=['before','after','slider','pair'];
+const buttons=[...document.querySelectorAll('.view')];
+const caption=eras.map((era,i)=>{
+ const el=$('caption').content.firstElementChild.cloneNode(true);
+ el.classList.add(era);
+ el.querySelector('span').textContent=['The Living World','World of Destruction'][i];
+ document.querySelector('.captions').append(el);
+ return el;
+});
+const file=(place,era)=>'screens/'+place.id+'-'+era+'.png';
+const nav=atlas.map((place,i)=>{
+ const b=document.createElement('button');
+ b.className='place';
+ const img=new Image(),name=document.createElement('span');
+ img.src=file(place,'before');
+ img.alt='';
+ img.decoding='sync';
+ name.textContent=place.name;
+ b.append(img,name);
+ b.onclick=()=>jump(i);
+ $('places').appendChild(b);
+ return b;
+});
+let selected=0,mode='before',thumbEra='before';
+const number=n=>String(n).padStart(2,'0');
+function bookmark(){
+ const fragment='#'+atlas[selected].id+'/'+mode;
+ if(location.hash!==fragment){
+  try {history.replaceState(null,'',fragment)} catch {}
+ }
+}
+function showSelection(){
+ if(document.body.classList.contains('focused'))return;
+ const rail=$('places'),b=nav[selected];
+ const r=rail.getBoundingClientRect(),t=b.getBoundingClientRect();
+ if(t.top<r.top) rail.scrollTop+=t.top-r.top;
+ else if(t.bottom>r.bottom) rail.scrollTop+=t.bottom-r.bottom;
+}
+function jump(i){
+ selected=(i+atlas.length)%atlas.length;
+ const p=atlas[selected];
+ $('count').textContent=number(selected+1)+' / '+number(atlas.length);
+ $('location').textContent=p.name;
+ document.title=p.name+' · STILLWORLD Town atlas';
+ nav.forEach((b,k)=>b.setAttribute('aria-current',String(selected===k)));
+ eras.forEach((era,k)=>{
+  const src=file(p,era),art=$(era+'Art'),link=caption[k].querySelector('a');
+  art.alt=p.name+' '+era+' the destruction';
+  art.src=src;
+  link.href=src;
+  link.setAttribute('aria-label','Open '+art.alt+' as a PNG');
+  caption[k].querySelector('p').textContent=p[era];
+ });
+ showSelection();
+ bookmark();
+}
+function setMode(next){
+ if(!modes.includes(next))return;
+ mode=next;
+ document.body.classList.toggle('paired',mode==='pair');
+ $('panel').dataset.mode=mode;
+ $('slider').hidden=mode!=='slider';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.mode)));
+ eras.forEach((era,i)=>caption[i].hidden=eras.includes(mode)&&mode!==era);
+ const target=mode==='after'?'after':'before';
+ if(target!==thumbEra){
+  thumbEra=target;
+  nav.forEach((b,i)=>b.firstChild.src=file(atlas[i],target));
+ }
+ showSelection();
+ bookmark();
+}
+function updateSplit(){
+ const value=$('position').value+'%';
+ $('panel').style.setProperty('--split',value);
+ $('position').setAttribute('aria-valuetext',value+' before');
+}
+$('position').oninput=updateSplit;
+$('position').ondblclick=()=>{$('position').value=50;updateSplit()};
+$('position').onpointerup=()=>$('position').blur();
+$('next').onclick=()=>jump(selected+1);
+$('prev').onclick=()=>jump(selected-1);
+buttons.forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+function expand(){
+ const expanded=document.body.classList.toggle('focused');
+ const b=$('expand');
+ b.setAttribute('aria-pressed',String(expanded));
+ document.querySelector(expanded?'.tools':'.mast').append(b);
+ b.title=expanded?'Return to atlas (Esc)':'Expand the artwork (F)';
+ b.querySelector('span').textContent=expanded?'Restore':'Expand';
+ b.querySelector('path').setAttribute('d',expanded?'M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5':'M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5');
+ showSelection();
+}
+$('expand').onclick=expand;
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.defaultPrevented)return;
+ if(e.target===$('position')&&e.key.startsWith('Arrow')) return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  jump(selected+(e.key==='ArrowRight'?1:-1));
+  if(e.target.closest('.place'))nav[selected].focus({preventScroll:true});
+ }
+ else if(e.code==='Space'){if(!e.repeat)setMode(mode==='after'?'before':'after')}
+ else if(/^[1-4]$/.test(e.key))setMode(modes[Number(e.key)-1]);
+ else if(e.key.toLowerCase()==='f'){if(!e.repeat)expand()}
+ else if(e.key==='Escape'&&document.body.classList.contains('focused'))expand();
+ else return;
+ e.preventDefault();
+});
+function followHash(){
+ const [id,view]=location.hash.slice(1).split('/');
+ selected=Math.max(0,atlas.findIndex(p=>p.id===id));
+ setMode(modes.includes(view)?view:'slider');
+ jump(selected);
+}
+window.addEventListener('hashchange',followHash);
+window.addEventListener('resize',showSelection);
+updateSplit();
+followHash();
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><canvas width="960" height="540"></canvas>
+<script>
+const canvas=document.querySelector('canvas');
+const c=canvas.getContext('2d');
+let shift=0,hold=false,taps=0;
+window.addEventListener('keydown',e=>{
+  if(e.code==='KeyE')taps++;
+  else if(e.code==='KeyW')hold=true;
+  else throw Error('extra input')
+})
+window.addEventListener('keyup',e=>{if(e.code==='KeyW')hold=false})
+let last=0;
+window.sliceReady=true;
+function draw(t){
+ if(hold)shift+=(t-last)*.2;
+ last=t;
+ c.fillStyle=taps?'#4a2333':'#1b2c31';
+ c.fillRect(0,0,960,540);
+ c.fillStyle='#f5cf5d';
+ c.fillRect(shift,230,35,55);
+ c.font='32px Georgia';
+ c.fillText('Elapsed '+Math.round(t)+'  ·  Keys '+taps+'  ·  Position '+Math.round(shift),130,110);
+ requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>

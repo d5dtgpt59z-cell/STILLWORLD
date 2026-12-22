@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STILLWORLD — The Road Home | Magnusoft</title>
+<meta name="description" content="Larkwell has vanished. Follow Venn, Sable and Pip through a sixteen-chapter pixel art RPG. Meet the eight travelers, watch the trailer and play on desktop.">
+<link rel="preload" as="image" href="stillworld/cover.webp">
+<link rel="icon" href="stillworld/Pip.webp">
+<link rel="stylesheet" href="stillworld/site.css">
+<script defer src="stillworld/site.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="star" viewBox="0 0 48 48"><path d="M24 0l4 20 20 4-20 4-4 20-4-20L0 24l20-4z" fill="currentColor"/><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l28 28m0-28L10 38" stroke="currentColor"/></symbol>
+<symbol id="wing" viewBox="0 0 70 40"><path fill="currentColor" d="M1 4l19 5v6L6 11zm6 10 13 4v5l-9-3zm6 9 7 3v5l-4-3zM69 4L50 9v6l14-4zm-6 10-13 4v5l9-3zm-6 9-7 3v5l4-3zM22 10h26L35 21zm0 3 13 11 13-11v17H22z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9z" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M8 3l9 9-9 9" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol></defs></svg>
+<header><a class="brand" href="#home"><svg><use href="#wing"/></svg>Magnusoft</a><nav id="nav"><a href="#home" class="active">Overview</a><a href="#features">Features</a><a href="#travelers">Travelers</a><a href="#gallery">Gallery</a></nav>
+<div class="tools"><button id="music" aria-pressed="false" aria-label="Play music"><i></i><i></i><i></i><i></i><i></i><span>Sound off</span></button><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open navigation">☰</button></div></header>
+<main><section id="home">
+<div class="sky"></div><div class="embers" aria-hidden="true"></div>
+<div class="intro">
+<h1><img src="stillworld/logo.png" alt="Stillworld"><span>The Road Home</span></h1>
+<p>The town vanished. The mail didn’t.<br>Deliver seven letters. Bring your friends home.</p>
+<div class="actions"><a class="btn gold" href="STILLWORLD-First-Light.html"><svg><use href="#play"/></svg>Play now</a><button class="btn trailer"><svg><use href="#play"/></svg>Watch trailer</button></div>
+</div>
+<a class="down" href="#features">Explore<svg><use href="#arrow"/></svg></a>
+</section>
+<section id="features" class="panel">
+<div class="eyebrow">Inside Stillworld</div><h2>Sixteen chapters. One way home.</h2>
+<div class="feature"><div id="tabs"></div><div class="show"><button class="screen" aria-label="Enlarge gameplay screenshot"><img id="shot" alt=""><b>⛶</b></button><div class="shotnav"><button class="prev" aria-label="Previous screenshot">←</button><span id="shotname"></span><button class="next" aria-label="Next screenshot">→</button></div></div></div>
+</section>
+<section class="reels panel"><div class="eyebrow">Gameplay footage</div><h2>See the world in motion</h2><div class="clips"><button data-clip="World"><span><img loading="lazy" src="stillworld/air.webp" alt=""><svg><use href="#play"/></svg><small>0:31</small></span>From landship to airship</button><button data-clip="Lantern-Bay"><span><img loading="lazy" src="stillworld/street-door.webp" alt=""><svg><use href="#play"/></svg><small>1:03</small></span>A walk through Lantern Bay</button><button data-clip="STILLWORLD-Lantern-Grove-Walk"><span><img loading="lazy" src="stillworld/shortcut.webp" alt=""><svg><use href="#play"/></svg><small>0:28</small></span>Into the Lantern Grove</button></div></section>
+<section id="travelers" class="panel">
+<div class="eyebrow">The party</div><h2>Eight travelers</h2>
+<div id="crew"></div><div class="profile"><img id="portrait" alt=""><article aria-live="polite" id="bio"></article></div>
+</section>
+<section id="gallery" class="panel"><div class="eyebrow">The illustrated series</div><h2>From the newsstand</h2><div id="posters"></div></section>
+<section id="start" class="panel"><svg style="width:80px;height:45px;color:var(--gold)"><use href="#wing"/></svg><h2>Take the first delivery.</h2>
+<p>Play on desktop with a keyboard. Your journey saves in this browser.</p>
+<div class="actions"><a class="btn gold" href="STILLWORLD-First-Light.html">Play now</a><a class="btn" href="STILLWORLD-First-Light.zip" download>Download ZIP</a></div>
+<details><summary>Controls &amp; save options</summary><p>Move with WASD, hold Shift to run, press E to interact and X to go back. H opens Pause. Use Y for the local map, Tab for world travel, J for the journal and K for your party. Adjust music, battle timing, zoom and fullscreen in Options. Reduced motion follows your system settings.</p><p>Choose Continue on the title screen to return to your last journey. For offline play, unzip the download and open the HTML file. Each browser and location can have its own save.</p></details></section></main>
+<footer>© Magnusoft <span>Music by <a href="https://opengameart.org/content/a-dream-of-first-flight-rpg-orchestral-essentials-title-music">Jonathan Shaw</a> · A Dream of First Flight · Loop edit · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span><a href="#home">Back to top ↑</a></footer>
+<audio id="sound" src="stillworld/score.mp3" loop preload="none"></audio>
+<dialog id="viewer"><button class="close" aria-label="Close">×</button><div id="media"></div><div class="controls"><button class="prev" aria-label="Previous image">←</button><span></span><button class="next" aria-label="Next image">→</button></div></dialog>
+</body></html>

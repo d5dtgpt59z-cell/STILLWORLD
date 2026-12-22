@@ -1,0 +1,10 @@
+rill reachable 595476 paint 13
+port reachable 564364 paint 9
+sky reachable 599701 paint 8
+pilgrim reachable 584519 paint 18
+autumn reachable 602890 paint 9
+snow reachable 602890 paint 9
+morning reachable 602890 paint 9
+bayAfter reachable 600801 paint 8
+cityAfter reachable 563773 paint 9
+forestAfter reachable 622230 paint 8

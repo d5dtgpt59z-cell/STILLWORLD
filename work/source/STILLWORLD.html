@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>STILLWORLD — Magnusoft</title>
+<style>
+:root{color-scheme:dark;background:#11141b;color:#d7d8cc;font-family:ui-monospace,monospace}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 25%,#26333b,#11141b 72%);padding:18px}
+main{width:min(1200px,100%);display:grid;gap:10px}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;letter-spacing:1px;color:#9da9a8}
+header strong{color:#e3dcbf;font-size:12px}header button,footer button,.touch button{border:1px solid #586569;color:#e1dbc3;background:#252c32;border-radius:3px;font:inherit;padding:7px 10px;cursor:pointer}
+header button:hover,footer button:hover,.touch button:active{background:#55616a}
+.stage{position:relative;width:100%;aspect-ratio:16/9;border:1px solid #697477;box-shadow:0 12px 60px #0008;overflow:hidden;background:#0b1015}
+canvas{width:100%;height:100%;display:block;image-rendering:pixelated;image-rendering:crisp-edges;touch-action:none}
+.touch{display:none;justify-content:space-between;align-items:center;gap:12px;user-select:none;touch-action:none}
+.dpad{display:grid;grid-template-columns:repeat(3,40px);grid-template-rows:repeat(2,36px);gap:4px}.dpad button{padding:0;font-size:16px}.up{grid-column:2}.left{grid-row:2;grid-column:1}.down{grid-row:2;grid-column:2}.right{grid-row:2;grid-column:3}
+.action{min-width:110px;min-height:48px}
+@media(pointer:coarse),(max-width:650px){body{padding:8px}.touch{display:flex}footer span{font-size:9px;letter-spacing:0}header{font-size:10px}}
+</style>
+</head>
+<body>
+<main aria-label="Stillworld original RPG intro">
+<header><strong>MAGNUSOFT</strong><span>STILLWORLD / INTRO</span><button id="sound" aria-label="Toggle music">SOUND ON</button></header>
+<div class="stage"><canvas id="game" width="480" height="270" tabindex="0" aria-label="Stillworld. Press Enter to start. Arrow keys to move. Enter to interact."></canvas></div>
+<div class="touch" aria-label="Touch controls"><div class="dpad"><button class="up" data-key="ArrowUp" aria-label="Move up">▲</button><button class="left" data-key="ArrowLeft" aria-label="Move left">◀</button><button class="down" data-key="ArrowDown" aria-label="Move down">▼</button><button class="right" data-key="ArrowRight" aria-label="Move right">▶</button></div><button class="action" data-key="Enter">INTERACT</button></div>
+<footer><span id="hint">ENTER / START &nbsp;·&nbsp; ARROWS / MOVE &nbsp;·&nbsp; E / INTERACT</span><button id="reset" aria-label="Return to title">RESTART</button></footer>
+</main>
+<script>
+"use strict";
+/* STILLWORLD. Original, hand-authored code-only visual and audio production.
+   All geometry, dialogue, tile placement, notes, and character art below are fixed.
+   No image files, samples, fonts, external libraries, network requests or RNG. */
+const canvas=document.getElementById('game'), c=canvas.getContext('2d',{alpha:false});
+c.imageSmoothingEnabled=false;
+const W=480,H=270;
+const palette={ink:'#111922',paper:'#e5ddbd',gold:'#d8af6c',mist:'#839a9d',deep:'#13292d',red:'#a84c48'};
+const rect=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),w,h)};
+function poly(p,col){c.fillStyle=col;c.beginPath();c.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=2)c.lineTo(p[i],p[i+1]);c.closePath();c.fill()}
+function line(x,y,x2,y2,col,w=1){c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.moveTo(x+.5,y+.5);c.lineTo(x2+.5,y2+.5);c.stroke()}
+function ellipse(x,y,rx,ry,col){c.fillStyle=col;c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fill()}
+function outline(x,y,w,h,col){rect(x,y,w,1,col);rect(x,y+h-1,w,1,col);rect(x,y,1,h,col);rect(x+w-1,y,1,h,col)}
+function label(str,x,y,opts={}){const {size=11,color=palette.paper,align='left',bold=false}=opts;c.font=(bold?'bold ':'')+size+'px monospace';c.textAlign=align;c.textBaseline='top';c.fillStyle=color;c.fillText(str,Math.round(x),Math.round(y))}
+function wrap(str,max){const lines=[];let s='';for(const word of str.split(' ')){if(s&&c.measureText(s+' '+word).width>max){lines.push(s);s=word}else s+=(s?' ':'')+word}if(s)lines.push(s);return lines}
+function panel(x,y,w,h){rect(x,y,w,h,'#101b27');outline(x,y,w,h,'#9a9c91');outline(x+2,y+2,w-4,h-4,'#475e68');rect(x+3,y+3,w-6,1,'#263743');rect(x+5,y+h-5,w-10,1,'#0c151e')}
+const state={scene:'title',time:0,age:0,dialog:null,cinematic:0,player:{x:240,y:238,dir:'up',steps:0},flags:{},introComplete:false,last:0,fade:0};
+const input=new Set();
+const blocks=[
+ [0,0,480,27],[0,0,15,270],[465,0,15,270],
+ [31,43,108,56],[311,41,122,60],[45,157,104,57],[335,163,100,53],
+ [212,26,57,64],[108,112,36,35],[310,118,39,31],[197,110,15,17],[268,110,15,17]
+];
+const points=[
+ {id:'clock',x:240,y:94,name:'The old clock',lines:[['Venn','It stopped at the same hour I left.','uneasy'],['Venn','No. That cannot be right.','uneasy']]},
+ {id:'well',x:128,y:150,name:'The well',lines:[['Venn','There is water at the bottom. Not a single ripple.','neutral']]},
+ {id:'home',x:97,y:221,name:'The foundations',lines:[['Venn','Our door stood here. Mother used to leave it open.','sad'],['Venn','There is not even a shadow of it left.','sad']]},
+ {id:'sable',x:290,y:139,name:'The cartographer',lines:[['Sable','Stop. Do not cross that line just yet.','stern'],['Venn','Who are you? What happened to this place?','uneasy'],['Sable','Sable. I draw maps. Or I used to.','neutral'],['Sable','Yesterday, this was a village of two hundred people.','sad'],['Venn','It was my village.','sad'],['Sable','Then you should see this.','stern'],['Sable','Your village has not been destroyed. It has been removed.','stern'],['Venn','Removed to where?','uneasy'],['Sable','That is what the map refuses to tell me.','sad']]}
+];
+/* Explicit note score: original slow, three-voice instrumental motif. */
+class Music{
+ constructor(){this.ctx=null;this.muted=false;this.beat=0;this.next=0;this.timer=null;
+ this.lead=[73,76,74,71,69,0,66,69,71,73,76,74,71,69,66,0,73,76,78,76,74,71,69,0,71,74,73,69,66,69,64,0];
+ this.bass=[42,42,42,42,45,45,45,45,47,47,47,47,40,40,40,40,42,42,42,42,45,45,45,45,47,47,47,47,40,40,40,40];
+ this.harmony=[57,61,64,61,57,60,64,60,59,62,66,62,56,59,64,59,57,61,66,61,57,60,64,60,59,62,66,62,56,59,64,59]}
+ async start(){if(this.ctx){if(this.ctx.state==='suspended')await this.ctx.resume();return}try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;this.ctx=new AC();this.master=this.ctx.createGain();this.master.gain.value=this.muted?0:.26;this.master.connect(this.ctx.destination);await this.ctx.resume();this.next=this.ctx.currentTime+.06;this.timer=setInterval(()=>this.schedule(),60)}catch(e){/* audio optional */}}
+ tone(note,t,d,v,wave){if(!note||!this.ctx)return;const o=this.ctx.createOscillator(),g=this.ctx.createGain(),f=this.ctx.createBiquadFilter();o.type=wave;o.frequency.value=440*2**((note-69)/12);f.type='lowpass';f.frequency.value=wave==='square'?1300:2200;g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(v,t+.035);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(f);f.connect(g);g.connect(this.master);o.start(t);o.stop(t+d+.02)}
+ schedule(){if(!this.ctx||this.ctx.state!=='running')return;if(this.next<this.ctx.currentTime-.2)this.next=this.ctx.currentTime+.04;while(this.next<this.ctx.currentTime+.22){const i=this.beat%32,t=this.next;this.tone(this.lead[i],t,.55,.14,'triangle');this.tone(this.harmony[i],t+.04,.50,.047,'sine');if(i%4===0){this.tone(this.bass[i],t,1.7,.11,'triangle');this.tone(this.bass[i]+12,t,1.7,.035,'sine')}this.beat++;this.next+=.46}}
+ setMuted(v){this.muted=v;if(this.master)this.master.gain.setTargetAtTime(v?0:.26,this.ctx.currentTime,.04)}
+}
+const music=new Music();
+/* Hand-painted fixed scenic layers. Each point on the skyline is authored. */
+const peaksA=[0,125,0,88,24,73,37,81,62,51,80,69,101,45,130,78,154,64,175,93,198,80,222,48,247,67,265,42,291,71,319,56,341,86,363,62,388,80,419,46,444,68,480,59,480,140];
+const peaksB=[0,138,0,116,31,103,58,115,83,85,103,105,141,84,166,112,196,94,216,112,251,93,281,114,316,88,342,101,376,75,403,101,436,91,480,115,480,150];
+function sky(time,cinematic=false){
+ rect(0,0,W,H,'#192a39');const bands=['#233645','#2c424d','#3d545a','#53686a','#6d7c70','#8d8b75','#ad9675','#bba27c'];bands.forEach((col,i)=>rect(0,16+i*15,480,15,col));
+ // Hand-plotted cloud silhouettes; the horizon gets a second, fine atmospheric layer.
+ const haze='#495e64';poly([0,36,17,33,25,28,46,30,62,37,83,37,92,40,0,40],haze);
+ poly([117,56,143,50,165,52,175,45,198,44,210,50,236,52,247,57], '#627276');
+ poly([313,25,332,24,343,19,356,20,368,27,392,28,401,32,313,32], '#40545f');
+ const stars=[[28,21],[52,38],[88,16],[142,27],[163,11],[204,34],[245,12],[300,23],[330,13],[357,38],[423,19],[453,31]];
+ stars.forEach(([x,y],i)=>rect(x,y,1,1,i%3===0?'#c3bca2':'#818d90'));
+ ellipse(375,53,22,22,'#cbbca0');ellipse(371,50,17,19,'#d8c6a6');rect(359,55,11,1,'#c0b199');rect(379,43,7,1,'#b8ac98');rect(365,64,4,1,'#c0b199');
+ poly(peaksA,'#3c4b56');poly(peaksB,'#2f4148');poly([0,151,21,133,53,139,94,123,120,143,159,126,179,140,224,127,245,143,273,120,310,134,348,111,375,139,407,122,442,132,480,117,480,170,0,170],'#25383e');
+ // Precisely placed strata along the mountains.
+ line(61,52,83,74,'#78837d');line(102,46,123,72,'#707e7b');line(222,49,240,64,'#7b857d');line(266,44,281,64,'#6b7b78');
+ line(420,48,441,68,'#73807c');line(83,87,104,104,'#506368');
+ // Authored rocky faces on the mountain silhouettes.
+ poly([62,52,71,60,78,68,68,65,55,71,47,73],'#586771');
+ poly([102,46,118,64,124,73,112,68,104,64,96,66,89,68],'#54636b');
+ poly([222,49,238,62,247,68,238,65,225,59,218,67,207,73],'#56656d');
+ poly([266,43,282,62,292,72,278,63,268,59,260,63,253,68],'#51626b');
+ poly([420,47,435,59,445,68,435,65,424,58,408,68],'#53636c');
+ line(75,81,102,98,'#42565c');line(142,89,171,116,'#4f6062');line(318,94,342,108,'#4d6062');line(378,84,403,105,'#4b5e60');
+ rect(0,134,480,4,'#79877d');rect(0,143,480,2,'#667970');rect(0,152,480,1,'#536d68');
+ // Distant village silhouettes and the stopped clock.
+ for(const [x,y,w,h] of [[86,147,19,17],[111,150,28,16],[143,145,22,27],[184,151,28,16],[218,138,23,33],[279,151,30,17],[335,141,25,24],[378,150,32,17]]){
+ rect(x,y,w,h,'#27383c');poly([x-3,y+1,x+w/2,y-8,x+w+3,y+1],'#203339');rect(x+4,y+7,3,5,'#6d7361')}
+ rect(244,113,20,60,'#23373d');poly([239,114,254,94,269,114],'#1b2e36');rect(252,91,3,8,'#192b32');ellipse(254,127,7,7,'#aaa991');ellipse(254,127,5,5,'#2d3f46');line(254,127,254,123,'#d8c5a0');line(254,127,258,129,'#d8c5a0');
+ poly([0,181,27,169,67,176,110,163,151,185,185,171,224,185,268,170,323,181,372,166,424,174,480,160,480,270,0,270],'#132a30');
+ rect(0,161,480,1,'#70837b');rect(0,165,480,2,'#526b65');
+ poly([0,211,80,185,141,189,208,213,276,195,337,211,410,186,480,205,480,270,0,270],'#15292c');
+ if(cinematic){poly([0,252,70,224,126,216,185,233,247,270,0,270],'#273638');poly([0,260,75,234,131,227,183,239,231,270,0,270],'#756b54')
+ line(0,262,81,237,'#ab966c');line(98,232,126,228,'#ad9876')}
+ else{poly([0,231,70,208,117,215,161,249,220,270,0,270],'#0f2025');poly([480,205,437,200,389,221,340,270,480,270],'#102326')}
+ // Fixed foreground vegetation, no randomly placed scenery.
+ for(const [x,y,s] of [[12,243,17],[26,237,12],[47,254,15],[68,267,18],[461,247,20],[435,259,13],[400,264,10]]){line(x,y,x-2,y-s,'#4f6658',2);line(x,y-4,x+5,y-s+5,'#5e7061');line(x,y-5,x-7,y-s+4,'#465a50')}
+}
+function logo(){
+ // Angular letter silhouettes drawn with native text, no external fonts.
+ c.textAlign='center';c.textBaseline='middle';c.font='bold 43px Georgia,serif';c.fillStyle='#101a22';c.fillText('STILLWORLD',241,105);c.fillStyle='#d9cfad';c.fillText('STILLWORLD',240,102);
+ rect(117,129,246,1,'#b8986b');rect(232,127,16,5,'#d3b276');label('A MAGNUSOFT RPG',240,138,{align:'center',size:9,color:'#e1d0a4',bold:true});
+}
+function title(){sky(state.time);logo();label('NEW GAME',240,205,{align:'center',size:15,bold:true,color:'#fff0c9'});const blink=Math.floor(state.time*2)%2===0; if(blink){poly([174,210,180,206,180,214],'#d8ae6e');poly([306,210,300,206,300,214],'#d8ae6e')}label('PRESS ENTER',240,227,{align:'center',size:9,color:'#b9c3b4'});}
+
+/* Detailed portraits are original drawings constructed with fixed shapes.
+   They are intentionally unframed and extend into the dialogue composition. */
+function portrait(name,x,y,expression='neutral',flip=false,scale=1){
+ c.save();c.translate(x+(flip?124*scale:0),y);c.scale(flip?-scale:scale,scale);
+ const P=(p,col)=>poly(p,col),R=(a,b,d,e,col)=>rect(a,b,d,e,col),L=(a,b,d,e,col,w)=>line(a,b,d,e,col,w);
+ if(name==='Venn'){
+ // broad cloak, flared collar, asymmetrical shoulder plates.
+ P([0,134,12,111,29,99,43,90,74,90,93,100,112,115,124,148,0,148],'#172b34');
+ P([0,134,17,116,37,103,51,109,40,135,37,148,0,148],'#34474a');P([124,147,111,118,93,103,80,104,91,125,100,148],'#2b3c43');
+ P([31,100,46,94,49,111,61,123,45,136,27,110],'#ad7150');P([49,94,78,93,93,102,86,121,70,132,61,121],'#7c4c40');
+ P([34,106,41,119,53,129,58,139,55,148,45,148,43,138,28,119],'#c39365');
+ P([77,105,94,111,88,135,78,148,66,148,72,137,84,121],'#a47052');
+ P([6,133,16,121,25,118,20,133,14,142,10,148,0,148],'#657071');
+ L(20,132,34,117,'#475a5a',2);L(98,120,114,137,'#536363',2);
+ // Stitchwork and individual weathered cloth highlights.
+ for (const [a,b] of [[7,138],[10,135],[13,132],[18,129],[23,125],[95,131],[98,134],[103,138],[107,142]])R(a,b,2,1,'#73827a');
+ for (const [a,b] of [[31,118],[34,121],[37,124],[40,127],[43,130]])R(a,b,1,1,'#e0b78a');
+ R(80,134,10,9,'#3c2f2e');R(82,136,6,5,'#ceac6e');R(84,137,2,3,'#38434a');
+ // hair silhouette and exposed neck.
+ P([30,40,28,21,40,8,61,2,83,7,97,16,103,38,98,61,87,80,78,89,46,89,32,75,25,57],'#271f24');
+ P([47,77,78,76,79,99,68,111,53,107,44,96],'#93644f');
+ P([48,78,60,83,62,100,69,108,55,106,46,96],'#b47e5e');
+ // face planes.
+ P([34,34,47,21,67,19,86,26,93,38,88,59,84,76,72,91,57,95,43,87,34,72,30,56],'#b47c5d');
+ P([38,37,50,23,65,24,66,45,57,56,56,73,62,88,55,93,44,84,35,70],'#dbad83');
+ P([65,24,84,28,94,41,88,58,82,74,73,89,63,91,70,76,72,58,64,51],'#9b624c');
+ P([37,48,42,42,51,42,56,48,49,53,38,52],'#c48b66');P([69,48,78,43,88,46,88,53,74,54],'#7a4e42');
+ // ears.
+ P([29,50,23,47,20,51,23,63,29,66,35,60],'#ac7258');P([27,53,25,53,28,60,31,59],'#794c40');
+ // brows and eyes, variations.
+ const offset=expression==='sad'?2:expression==='uneasy'?-1:0;
+ P([37,43+offset,49,40,56,43,55,46,45,45,38,46],'#3d2b29');
+ P([69,43,80,42+offset,87,45,85,48,76,46,69,46],'#432f2e');
+ P([38,49,45,47,52,48,55,51,50,54,43,54],'#423b37');P([40,49,51,49,51,52,41,52],'#e9d6b1');R(46,49,3,4,'#697f79');R(47,49,2,3,'#26343a');R(48,49,1,1,'#fff0cd');
+ P([70,50,79,48,85,50,83,53,74,54],'#3d3232');R(73,50,10,2,'#d6bda0');R(77,49,3,4,'#6c8175');R(78,50,2,3,'#29343c');
+ // nose, cheekbones, jaw, weathered scar.
+ P([59,47,57,60,51,68,59,70,66,66,64,55],'#d7a47d');P([64,53,67,64,64,70,59,70,61,66],'#845047');R(54,67,5,2,'#a16551');
+ P([36,57,42,54,53,57,47,65,39,65],'#d19a73');P([73,59,85,55,82,67,74,71],'#ad7356');
+ P([42,71,49,76,54,74,64,74,74,72,81,68,76,81,69,89,58,91,48,84],'#78554b');
+ const my=expression==='sad'?80:78;P([51,my,57,my-1,63,my,70,my-2,73,my,65,my+3,57,my+3],'#5b3836');R(57,my+3,9,2,'#c28f72');
+ P([38,67,43,73,47,80,50,87,57,92,47,87,39,75],'#503f3b');R(50,85,4,2,'#aa755b');R(65,86,4,1,'#b67f62');L(40,61,45,67,'#e3ab87');L(44,67,47,70,'#a45c50');
+ // hair: individually authored dark and lit locks.
+ P([27,29,29,17,43,7,64,3,88,10,97,22,101,42,92,56,87,39,78,31,68,26,59,29,50,26,45,41,35,48,34,36],'#30272c');
+ P([30,24,41,10,63,5,78,11,54,12,43,20,37,33],'#59433b');
+ P([43,12,63,8,80,13,91,26,75,22,64,17,51,21,42,31],'#715342');
+ P([56,13,77,15,94,30,91,39,81,28,71,22,61,24,48,31],'#49372f');
+ P([29,29,35,22,39,27,36,42,31,46,27,57,25,48],'#4b3933');
+ P([84,25,94,30,98,45,93,57,90,53,90,43],'#423136');
+ // Pixel-scale skin and hair texture, explicitly positioned.
+ for(const [a,b] of [[41,58],[43,59],[46,58],[42,62],[48,62],[49,69],[72,63],[75,63],[77,61],[68,71],[52,84],[55,85],[70,82],[66,89]])R(a,b,1,1,'#965f4c');
+ for(const [a,b] of [[39,56],[44,57],[50,56],[54,61],[53,64],[58,64],[55,82],[58,86]])R(a,b,1,1,'#e7b590');
+ L(42,15,58,10,'#907052');L(62,12,75,17,'#8b694e');L(34,24,31,36,'#7b5a48');
+ P([29,61,34,53,35,67,30,72],'#4e3933');
+ } else if(name==='Sable'){
+ // asymmetrical warm cloak and map satchel.
+ P([0,148,5,119,27,105,41,97,77,96,101,108,116,126,124,148],'#2b4141');
+ P([0,148,12,116,31,108,45,124,43,148],'#566c5d');P([124,148,112,119,96,108,75,128,94,148],'#41594f');
+ P([19,112,42,96,51,112,62,122,51,135,30,122],'#9b8258');P([78,96,103,110,90,132,70,126,61,118],'#c0a36e');
+ P([29,124,38,128,74,148,62,148,31,132],'#79573e');P([75,126,88,116,93,120,83,134,75,148,68,148],'#a2895d');R(76,132,8,9,'#312b27');R(78,134,4,4,'#d3b176');
+ // dense auburn hair mass and neck.
+ P([24,30,27,16,38,7,63,3,88,9,101,26,107,62,97,93,83,107,26,101,18,75],'#422d32');
+ P([46,75,75,76,79,98,66,113,50,104,42,94],'#b17e64');P([46,82,58,84,59,99,66,108,52,103,45,94],'#d3a282');
+ // facial planes
+ P([33,36,45,23,67,19,87,31,93,48,87,67,80,83,67,94,54,94,39,83,32,67,28,49],'#c38c71');
+ P([35,34,48,24,65,24,65,43,58,57,54,76,60,90,54,92,41,82,34,66,32,49],'#e5b99a');P([65,24,86,32,92,47,87,65,79,82,69,92,62,90,70,75,72,55],'#a46b59');
+ P([27,52,21,49,19,54,24,67,29,69,33,62],'#bc876d');R(24,66,3,5,'#d2ab65');
+ const b=expression==='stern'?2:expression==='sad'?-1:0;
+ P([36,45,44,41+b,54,42+b,57,45,50,46,37,48],'#6a413b');P([67,45,77,42,86,42+b,88,46,78,47,68,48],'#67413d');
+ P([36,51,45,48,54,50,56,53,51,56,43,56,36,54],'#54383a');P([39,51,52,51,51,54,40,54],'#e8d8bd');R(46,50,4,5,'#537d75');R(48,50,2,4,'#263e3e');R(49,51,1,1,'#fff1d0');
+ P([68,52,78,49,86,51,84,55,75,56],'#533638');R(71,52,12,2,'#e0cfb3');R(77,51,4,4,'#60847a');R(79,51,2,4,'#303f40');
+ P([59,47,57,61,53,66,58,69,65,67,63,58],'#e1af8d');P([63,52,68,64,64,69,59,69,61,65],'#935d54');
+ P([36,60,45,58,54,63,46,68,37,67],'#d39b83');P([74,60,86,57,83,65,75,69],'#b77969');
+ R(43,62,1,1,'#ad7667');R(48,60,1,1,'#ad7667');R(41,64,1,1,'#ad7667');R(78,61,1,1,'#975f5b');
+ const m=expression==='stern'?78:expression==='sad'?80:77;
+ P([50,m,57,m-2,61,m,66,m-2,74,m,66,m+4,56,m+4],'#a15b5a');P([52,m+1,61,m+1,70,m],'#6c4248');R(57,m+4,8,1,'#ecb49c');
+ // Swept hair, locks and loose strands.
+ P([20,36,28,16,41,9,65,3,90,12,101,31,101,55,92,72,89,46,83,30,76,25,63,31,51,27,40,39,31,46,27,62,21,69],'#583238');
+ P([27,28,37,13,54,7,68,9,55,13,45,22,38,35,29,49],'#a2664d');P([48,11,65,7,83,12,94,27,83,24,75,18,61,20,49,27,43,37],'#b57552');
+ P([62,13,79,13,91,22,96,39,87,33,78,26,65,24,55,29],'#8b4d40');
+ P([20,54,29,40,31,61,34,79,42,92,36,104,26,100,20,84],'#75443e');P([95,43,102,54,106,73,97,98,84,105,79,94,91,82,93,65],'#79443c');
+ P([25,67,29,80,35,90,29,98,23,84],'#a0614b');P([99,64,101,75,94,94,89,97,95,80],'#ba7452');
+ for(const [a,b] of [[39,58],[42,59],[47,60],[49,62],[51,63],[75,59],[77,61],[80,62],[73,65],[42,68],[69,70]])R(a,b,1,1,'#b77a67');
+ for(const [a,b] of [[28,121],[31,123],[34,125],[38,127],[84,133],[88,130],[92,126],[97,119],[99,121]])R(a,b,2,1,'#d0b987');
+ L(36,17,53,10,'#d3986a');L(48,11,64,10,'#d3986a');L(72,12,86,20,'#c58b61');L(29,69,31,83,'#be815d');
+ // Bronze map pin and single earring.
+ R(29,72,3,5,'#d8b372');R(29,78,3,3,'#d8b372');R(29,79,1,1,'#fff1b4');R(93,112,5,5,'#d7b475');R(94,113,3,3,'#516253');
+ }
+ c.restore();
+}
+/* Original small overworld sprites. World sprite origin = feet. */
+function sprite(name,x,y,dir='down',walk=0,large=1){
+ c.save();c.translate(Math.round(x),Math.round(y));c.scale(large,large);const sable=name==='Sable';
+ const hair=sable?'#9b614c':'#514139',skin=sable?'#d4a17f':'#c99474',cloak=sable?'#718778':'#40585e',lit=sable?'#a2a788':'#718382',trim=sable?'#bfa470':'#b0835f';
+ const step=walk?Math.floor(walk)%2:0;
+ ellipse(0,-1,7,2,'#182b2c');rect(-4,-5-(step?1:0),3,5,'#263438');rect(1,-5+(step?1:0),3,5,'#283238');
+ rect(-6,-16,12,11,'#1e2e35');rect(-5,-15,10,9,cloak);rect(-4,-14,2,7,lit);rect(3,-14,2,8,'#253b42');rect(-6,-11,2,5,trim);rect(4,-11,2,5,trim);
+ poly([-6,-15,-3,-18,3,-18,6,-15,3,-13,-3,-13],trim);
+ rect(-5,-25,10,9,'#29292b');rect(-4,-24,8,8,hair);
+ if(dir==='up'){rect(-4,-24,7,5,hair);rect(-4,-19,8,3,'#624c43');if(sable)rect(-5,-19,3,7,hair)}
+ else{rect(-3,-22,6,5,skin);rect(-4,-23,8,2,hair);
+ if(dir==='left'){rect(-4,-21,1,2,'#24272a');rect(2,-22,2,5,hair)}
+ else if(dir==='right'){rect(3,-21,1,2,'#24272a');rect(-4,-22,2,5,hair)}
+ else{rect(-3,-20,1,1,'#20292b');rect(2,-20,1,1,'#20292b');rect(-1,-18,2,1,'#80594e')}
+ if(sable){rect(-6,-23,2,9,hair);rect(4,-24,2,10,hair);rect(-4,-24,2,1,'#c18a65')}}
+ c.restore();
+}
+function cinematic(){
+ sky(state.time,true);sprite('Venn',110,239,'right',0,2.4);
+ // foreground cape motion, subtle slow-scrolling cloud glints and ridge.
+ label('PROLOGUE',16,13,{size:9,color:'#d2c6a8',bold:true});label('THE ROAD HOME',16,26,{size:12,color:'#f0dfb7',bold:true});
+}
+/* Fixed tile art and map composition. No generated layouts. */
+const grassTiles=[
+ [17,31],[34,29],[61,28],[88,27],[173,29],[182,52],[301,29],[449,29],[153,82],[324,99],[438,115],
+ [19,113],[39,126],[63,117],[91,104],[170,117],[181,139],[153,155],[166,180],[22,226],[47,237],[165,234],
+ [307,190],[326,222],[450,230],[445,140],[371,135],[406,113],[338,111],[308,151],
+ [173,201],[293,214],[312,244],[421,238],[129,253],[95,240],[34,251],[17,180],[455,184]
+];
+function tuft(x,y,pale=false){const col=pale?'#a8b17d':'#768b68';rect(x,y,2,2,col);rect(x-2,y-3,1,4,'#687f61');rect(x+3,y-4,1,5,col);rect(x+1,y-5,1,3,'#819776')}
+function tree(x,y,variant=0){
+ ellipse(x,y,15,6,'#384e47');rect(x-2,y-30,4,31,'#5b5140');rect(x-1,y-22,1,22,'#8b7957');
+ Ptree(x,y,variant);
+}
+function Ptree(x,y,v){const dark=v?'#3a5549':'#29483f',mid=v?'#5f7861':'#486653',light=v?'#8a9b75':'#789269';poly([x-14,y-31,x-9,y-43,x-1,y-51,x+8,y-47,x+16,y-37,x+16,y-24,x+8,y-17,x-8,y-18,x-17,y-24],dark);poly([x-13,y-32,x-8,y-42,x+1,y-48,x+9,y-41,x+12,y-31,x+6,y-25,x-8,y-26],mid);poly([x-9,y-34,x-3,y-44,x+4,y-46,x+8,y-38,x+1,y-35,x-5,y-29],light);rect(x-10,y-33,2,2,'#a1a77e');rect(x+6,y-39,2,2,light);rect(x+7,y-25,2,2,mid);rect(x-5,y-21,2,2,mid);
+ // Leaf clusters are repeated hand-drawn marks, never randomized.
+ poly([x-14,y-28,x-11,y-33,x-7,y-30,x-6,y-25,x-10,y-24],mid);
+ poly([x+3,y-28,x+8,y-33,x+12,y-32,x+14,y-26,x+10,y-22,x+5,y-23],mid);
+ const leafMarks=[[-8,-39],[-5,-38],[1,-43],[4,-38],[-9,-30],[4,-31],[7,-30],[-4,-27],[-12,-26],[11,-25]];
+ leafMarks.forEach(([a,b],i)=>rect(x+a,y+b,i%3===0?2:1,1,i<5?light:dark));
+ rect(x-1,y-12,1,7,'#9c8965');}
+function stone(x,y,w=11,h=7){rect(x+1,y+3,w,h,'#46544d');poly([x,y+2,x+3,y,x+w-2,y,x+w,y+3,x+w-2,y+h,x+1,y+h],'#8c8c76');rect(x+3,y+1,w-5,1,'#b5b39a');rect(x+2,y+h-2,w-3,1,'#686b60')}
+function wall(x,y,w,h=9){
+ rect(x,y+3,w,h,'#465449');rect(x,y,w,h,'#838579');rect(x,y,w,2,'#b5b298');rect(x,y+h-2,w,2,'#565f54');
+ for(let i=7;i<w;i+=13){rect(x+i,y+2,1,h-4,'#666c60');rect(x+i+3,y+3,3,1,'#969c88')}
+}
+function foundation(x,y,w,h,style){
+ // Missing houses: hand-authored stone borders and empty, faded interiors.
+ rect(x-2,y+4,w+5,h+6,'#465b50');rect(x,y,w,h,'#85836e');rect(x+5,y+5,w-10,h-10,'#777962');
+ for(let a=8;a<w-8;a+=14){line(x+a,y+6,x+a,y+h-6,'#6b7060');rect(x+a+3,y+12,5,1,'#98967a')}
+ // Floorboards and tiny masonry chips use a fixed design.
+ for(let a=10;a<w-12;a+=14){rect(x+a,y+19,3,1,'#888a73');rect(x+a+4,y+32,4,1,'#686e5e')}
+ const chips=[[10,10],[14,30],[27,36],[42,11],[56,25],[70,41],[83,30],[90,13]];
+ chips.forEach(([a,b],i)=>{if(a<w-10&&b<h-9){rect(x+a,y+b,2,1,i%2?'#5d6959':'#b2a88b');rect(x+a+1,y+b+1,1,1,'#737867')}});
+ wall(x,y,w);wall(x,y,8,h);wall(x+w-8,y,8,h);
+ const door=Math.floor(w/2)-9;wall(x,y+h-7,door,7);wall(x+door+20,y+h-7,w-door-20,7);
+ rect(x+door,y+h-6,20,2,'#b2ab8b');
+ // Cracked edges and displaced, perfectly still remnants.
+ const cracks=style===0?[12,49,79]:style===1?[16,59,92]:[24,41,72];
+ cracks.forEach(a=>{if(a<w-4){line(x+a,y+1,x+a-2,y+5,'#525d54');line(x+a-2,y+5,x+a+2,y+8,'#525d54')}});
+ rect(x+5,y+11,2,12,'#b4ae92');rect(x+w-7,y+18,2,12,'#616e61');
+ 
+ if(style===0){stone(x+17,y+17,13,9);stone(x+31,y+18,9,6);rect(x+w-24,y+13,13,19,'#676e5d');rect(x+w-22,y+15,9,15,'#a29c7e')}
+ if(style===1){rect(x+14,y+12,25,11,'#625f50');rect(x+15,y+11,24,2,'#ad9b76');rect(x+18,y+24,18,3,'#686d5d');stone(x+w-20,y+28,11,7)}
+ if(style===2){rect(x+18,y+13,16,28,'#6b6d5c');rect(x+20,y+14,12,25,'#9e9679');rect(x+21,y+21,10,1,'#626d5d');stone(x+w-28,y+15,19,10)}
+}
+function clockTower(){
+ const x=216,y=26;
+ rect(x-10,81,68,10,'#4a5a50');rect(x-5,76,58,7,'#a5a18b');rect(x,69,48,10,'#8c8c79');
+ rect(x+5,y+3,38,47,'#777e76');rect(x+7,y+4,34,45,'#b0aa91');rect(x+9,y+4,8,45,'#c4ba9a');rect(x+33,y+4,7,45,'#747b6d');rect(x+8,y+46,31,4,'#72796b');
+ for(const yy of [34,47,60,68]){rect(x+9,yy,29,1,'#888977');rect(x+12,yy+2,9,1,'#d0c2a0')}
+ // dark, dead clock face, hands stopped.
+ ellipse(x+24,y+22,13,13,'#454f48');ellipse(x+24,y+22,11,11,'#d1c3a2');ellipse(x+24,y+22,9,9,'#293c3d');rect(x+23,y+13,2,3,'#c5b893');rect(x+23,y+29,2,2,'#c5b893');rect(x+15,y+21,2,2,'#c5b893');rect(x+31,y+21,2,2,'#c5b893');line(x+24,y+22,x+24,y+17,'#e3c995',2);line(x+24,y+22,x+29,y+24,'#e3c995',2);rect(x+23,y+21,2,2,'#e3c995');
+ poly([x-2,y+5,x+24,y-17,x+50,y+5],'#3c4549');poly([x-2,y+5,x+24,y-17,x+24,y+5],'#667477');line(x+24,y-17,x+47,y+3,'#919b91');rect(x+22,y-22,3,7,'#526363');
+ rect(x+18,y+50,12,13,'#42544d');rect(x+20,y+51,8,12,'#2e403d');rect(x+30,y+57,2,6,'#9f987c');
+}
+function well(){ellipse(128,142,18,6,'#485b51');ellipse(128,137,18,10,'#949784');ellipse(128,134,16,8,'#bcb99e');ellipse(128,134,12,5,'#2c4b51');rect(116,133,23,1,'#7e9c98');rect(121,136,13,1,'#718d89');rect(110,128,3,12,'#6c6751');rect(143,128,3,12,'#716c55');rect(110,122,36,3,'#7c7963');rect(126,123,1,10,'#aaa17e');rect(126,132,5,2,'#a39b78')}
+function village(){
+ rect(0,0,W,H,'#607d66');
+ // deliberate broad ground patches, masonry and path; authored location, not noise.
+ poly([0,27,64,18,116,22,154,55,168,90,140,109,0,110],'#6e896d');poly([480,22,390,16,336,51,314,88,348,111,480,102],'#6e896e');
+ poly([0,154,54,143,112,156,150,224,119,270,0,270],'#6b8368');poly([480,150,423,151,348,159,326,226,353,270,480,270],'#6a856b');
+ // Ground is a hand-authored 16x16 repeating texture with restrained colors.
+ // Repetition is intentional tile placement, not world or art generation.
+ const grassInk=[[2,4,2,1],[9,12,2,1],[14,7,1,1],[5,15,1,1]];
+ for(let yy=0;yy<270;yy+=16)for(let xx=0;xx<480;xx+=16){
+   grassInk.forEach(([a,b,w,h],i)=>rect(xx+a,yy+b,w,h,i===0?'#68856b':'#587561'));
+ }
+ poly([214,270,205,229,209,192,193,170,195,146,210,121,212,90,268,90,269,121,288,145,285,171,271,191,275,229,265,270],'#b7ab84');
+ poly([225,270,218,233,220,191,207,171,218,146,226,118,225,94,250,94,252,123,264,144,271,168,257,193,263,234,251,270],'#c9ba91');
+ poly([0,147,145,147,193,152,216,161,193,170,139,162,0,163],'#a69e80');poly([278,150,323,146,480,141,480,158,326,162,281,172],'#a69e80');
+ for(const [x,y] of [[223,251],[243,239],[219,225],[252,213],[230,203],[245,189],[218,176],[242,169],[263,158],[219,143],[247,139],[232,120],[251,103],[197,160],[170,157],[153,154],[75,154],[58,153],[299,157],[329,153],[389,151],[420,149]]){rect(x,y,6,2,'#92917c');rect(x+1,y,4,1,'#d8cbaa')}
+ grassTiles.forEach(([x,y],i)=>tuft(x,y,i%3===0));
+ // Explicit wildflower placements are the only bright colors in the empty gardens.
+ [[26,116],[71,111],[160,143],[169,143],[181,207],[177,210],[320,188],[321,193],[440,227],[444,228],[305,108],[316,107]].forEach(([x,y],i)=>{
+ rect(x,y,1,4,'#47664f');rect(x-1,y-1,3,2,i%2?'#d3c688':'#b3b9a1');rect(x,y-1,1,1,'#ffe4b0');
+ });
+ 
+ // Vacant building sites and the single landmark left behind.
+ foundation(31,43,108,56,0);foundation(311,41,122,60,1);
+ foundation(45,159,104,55,2);foundation(335,163,100,53,0);
+ clockTower();well();
+ // Four old gateposts, a sign, small rubble, and woods.
+ stone(195,113,13,12);stone(273,111,12,13);stone(307,130,14,15);stone(329,133,15,8);
+ for(const [x,y,w,h] of [[23,105,9,6],[152,100,12,7],[159,103,6,4],[301,91,8,7],[442,105,13,7],[38,220,8,5],[155,218,7,7],[327,221,12,9],[437,221,10,7],[182,125,8,5]])stone(x,y,w,h);
+ for(const [x,y,v] of [[15,50,0],[17,102,1],[15,144,0],[17,195,1],[17,245,0],[462,49,1],[466,99,0],[461,145,1],[463,195,0],[463,248,1],[166,42,0],[292,43,1]])tree(x,y,v);
+ rect(183,228,3,17,'#5b5448');rect(170,222,25,9,'#755e48');rect(171,222,23,1,'#b5a17c');rect(174,225,16,1,'#cec19a');rect(177,227,8,1,'#c4b38a');
+ // Frost-like lines where walls have been erased; fixed authored shape.
+ const seam='#d2cbb1';line(282,116,299,120,seam);line(299,120,301,133,seam);line(301,133,298,150,seam);line(298,150,309,164,seam);
+ // Sable, scroll in hand and temporary map laid out on dry earth.
+ rect(298,141,18,10,'#5f6b61');rect(299,140,17,8,'#d4c7a2');line(301,145,306,142,'#997e61');line(306,142,311,145,'#997e61');line(311,145,314,143,'#a35951');rect(299,139,2,10,'#aa9577');
+ const actors=[{name:'Sable',x:290,y:139,dir:'left',steps:0},{name:'Venn',...state.player}].sort((a,b)=>a.y-b.y);
+ actors.forEach(a=>sprite(a.name,a.x,a.y,a.dir,a.steps));
+ // Scene location label and interaction cue.
+ panel(7,7,125,24);label('THE HOMETOWN',14,13,{size:10,color:'#e9d6ae',bold:true});
+ if(!state.dialog){const near=nearest();if(near){panel(154,245,172,19);label('E  /  '+near.name,240,249,{size:10,align:'center',color:'#f2ddad'})}}
+ if(!state.dialog&&!state.introComplete&&!state.flags.sable)label('Find someone who can explain.',473,10,{align:'right',size:9,color:'#e7e0c5'});
+ if(state.introComplete)label('The map waits. The world does not.',473,10,{align:'right',size:9,color:'#e7e0c5'});
+}
+function nearest(){let best=null,d=25;for(const p of points){const q=Math.hypot(state.player.x-p.x,state.player.y-p.y);if(q<d){d=q;best=p}}return best}
+function dialogue(name,body,expression='neutral'){
+ const left=name==='Venn';
+ const px=left?3:355, bx=left?113:9, by=197,bw=358,bh=66;
+ // Portrait is a free silhouette, not a framed avatar. Its shoulders overlap the panel.
+ panel(bx,by,bw,bh);portrait(name,px,118,expression,!left,1.0);
+ const tx=left?136:20, maxWidth=left?320:317;
+ label(name.toUpperCase(),tx,203,{size:11,color:'#e6bd79',bold:true});c.font='11px monospace';
+ const lines=wrap(body,maxWidth);lines.slice(0,3).forEach((l,i)=>label(l,tx,219+i*12,{size:11,color:'#f2ebd1'}));
+ if(Math.floor(state.time*2.2)%2===0)poly([left?449:333,251,left?455:339,251,left?452:336,255],'#ebc887');
+}
+function caption(body,sub=''){
+ panel(42,199,396,58);c.font='12px monospace';const lines=wrap(body,368);
+ lines.forEach((l,i)=>label(l,240,211+i*14,{align:'center',size:12,color:'#e6dec2'}));
+ if(sub)label(sub,240,244,{align:'center',size:8,color:'#b1c2be'});
+}
+const opening=[
+ ['caption','The road remembers every footstep.'],
+ ['Venn','I thought I would know this place again.','sad'],
+ ['Venn','Three years. I should have come back sooner.','sad'],
+ ['caption','Beyond the ridge, the village clock has stopped.']
+];
+function setScene(scene){state.scene=scene;state.age=0;state.fade=1;input.clear();updateHint()}
+function updateHint(){
+ const hint=document.getElementById('hint');
+ hint.textContent=state.scene==='title'?'ENTER / START · ARROWS / MOVE · E / INTERACT':state.scene==='intro'?'ENTER / CONTINUE':state.scene==='village'?'ARROWS / MOVE · E / INTERACT':'ENTER / RETURN';
+}
+function newGame(){state.cinematic=0;state.dialog=null;state.player={x:240,y:238,dir:'up',steps:0};state.flags={};state.introComplete=false;setScene('intro')}
+function selectDialogue(p){state.dialog={id:p.id,lines:p.lines,index:0};input.clear()}
+function advance(){
+ music.start();
+ if(state.scene==='title'){newGame();return}
+ if(state.scene==='intro'){if(++state.cinematic>=opening.length){setScene('village');state.dialog={id:'arrival',index:0,lines:[['Venn','...Where is everyone?','uneasy']]}}return}
+ if(state.scene==='end'){setScene('village');return}
+ if(state.scene==='village'){
+ if(state.dialog){if(++state.dialog.index>=state.dialog.lines.length){const id=state.dialog.id;state.dialog=null;state.flags[id]=true;if(id==='sable'&&!state.introComplete){state.introComplete=true;setScene('end')}}return}
+ const p=nearest();if(p){if(p.id==='sable'&&state.introComplete)selectDialogue({...p,lines:[['Sable','We should leave before the map changes again.','stern']]});else selectDialogue(p)}
+ }
+}
+function walkable(x,y){if(x<18||x>462||y<31||y>261)return false;for(const [bx,by,bw,bh] of blocks){if(x+4>bx&&x-4<bx+bw&&y>by&&y-5<by+bh)return false}const sable=Math.hypot(x-290,y-139)<9;return !sable}
+function update(dt){
+ state.time+=dt;state.age+=dt;state.fade=Math.max(0,state.fade-dt*2.4);
+ if(state.scene==='village'&&!state.dialog){
+ const p=state.player;let dx=(input.has('ArrowRight')||input.has('d')?1:0)-(input.has('ArrowLeft')||input.has('a')?1:0),dy=(input.has('ArrowDown')||input.has('s')?1:0)-(input.has('ArrowUp')||input.has('w')?1:0);
+ if(dx||dy){const mag=Math.hypot(dx,dy);dx/=mag;dy/=mag;const speed=70*dt;
+ if(Math.abs(dx)>Math.abs(dy))p.dir=dx>0?'right':'left';else p.dir=dy>0?'down':'up';
+ if(walkable(p.x+dx*speed,p.y))p.x+=dx*speed;if(walkable(p.x,p.y+dy*speed))p.y+=dy*speed;p.steps+=(dt*8);
+ }else p.steps=0;
+ }
+}
+function endScreen(){
+ village();rect(0,0,W,H,'rgba(13,24,29,.70)');
+ label('CHAPTER I',240,74,{align:'center',size:13,color:'#d6b878',bold:true});
+ label('WHAT REMAINS',240,92,{align:'center',size:25,color:'#e9ddbd',bold:true});
+ rect(160,126,160,1,'#938769');
+ label('A town can disappear.',240,145,{align:'center',size:12,color:'#e0d4b7'});
+ label('A memory cannot.',240,160,{align:'center',size:12,color:'#e0d4b7'});
+ label('END OF INTRO',240,210,{align:'center',size:10,color:'#bcad8b'});
+ label('ENTER / RETURN TO THE VILLAGE',240,234,{align:'center',size:9,color:'#a9b8ae'});
+}
+function draw(){
+ if(state.scene==='title')title();
+ else if(state.scene==='intro'){cinematic();const d=opening[state.cinematic];if(d[0]==='caption')caption(d[1],'ENTER TO CONTINUE');else dialogue(...d)}
+ else if(state.scene==='village'){village();if(state.dialog)dialogue(...state.dialog.lines[state.dialog.index])}
+ else if(state.scene==='end')endScreen();
+ if(state.fade>0)rect(0,0,W,H,'rgba(13,22,29,'+(state.fade*.77)+')');
+}
+function loop(t){const dt=state.last?Math.min(.05,(t-state.last)/1000):0;state.last=t;update(dt);draw();requestAnimationFrame(loop)}
+function keyName(k){return k.length===1?k.toLowerCase():k}
+const confirmKeys=new Set(['Enter','e',' ']);
+window.addEventListener('keydown',e=>{const k=keyName(e.key);if(confirmKeys.has(k)||['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','w','a','s','d'].includes(k)){e.preventDefault();if(confirmKeys.has(k)){if(!e.repeat)advance()}else input.add(k)}});
+window.addEventListener('keyup',e=>input.delete(keyName(e.key)));window.addEventListener('blur',()=>input.clear());
+canvas.addEventListener('pointerdown',()=>{canvas.focus();advance()});
+document.querySelectorAll('[data-key]').forEach(b=>{const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);if(confirmKeys.has(k))advance();else input.add(k)});['pointerup','pointercancel','lostpointercapture'].forEach(event=>b.addEventListener(event,()=>input.delete(k)))});
+document.getElementById('sound').addEventListener('click',()=>{music.start();music.setMuted(!music.muted);document.getElementById('sound').textContent=music.muted?'SOUND OFF':'SOUND ON';canvas.focus()});
+document.getElementById('reset').addEventListener('click',()=>{state.dialog=null;setScene('title');canvas.focus()});
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<body style="margin:0"><canvas width="2400" height="1200"></canvas><script>
+const ctx=document.querySelector('canvas').getContext('2d'),art={};
+const images={face:'venn mantle cowl comb back flight curl temple ember glint fringe look speech',friends:'sable sable-low sable-high sable-light sable-wisp pendant pip wing escapement pipEyes pipMouth sableEyes sableMouth',plates:'town veil sun'}
+window.build=async()=>{
+await Promise.all(Object.entries(images).flatMap(([dir,files])=>files.split(' ').map(n=>{let pic=art[n]=new Image;pic.src='../../../../outputs/STILLWORLD-First-Light/theater/'+dir+'/'+n+'.png';return pic.decode()})))
+const c=ctx;c.scale(1.5,1.5)
+function stamp(n,x=0,y=0,w,h){c.drawImage(art[n],x,y,w||art[n].width,h||art[n].height)}
+function cel(n,x,y,w,h,k=0){c.drawImage(art[n],k*w,0,w,h,x,y,w,h)}
+function light(x,y,r,color,power){
+ c.save();c.globalCompositeOperation='screen';c.globalAlpha=power;let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(.35,color+'65');g.addColorStop(1,color+'00');c.fillStyle=g;c.fillRect(x-r,y-r,r*2,r*2);c.restore()
+}
+function actor(x,y,k,draw){
+ 
+ c.save();c.translate(x,y);c.scale(k,k);draw();c.restore()
+}
+c.save();c.filter='blur(3px)';stamp('town',-942,-7,2580,1451);c.restore()
+light(816,220,360,'#ff8833',.38)
+const mist=c.createLinearGradient(0,185,0,681);mist.addColorStop(0,'#0a143000');mist.addColorStop(.66,'#111136a3');mist.addColorStop(1,'#131633dd');c.fillStyle=mist;c.fillRect(0,0,1600,800)
+actor(-204,-62,1.90,()=>{
+stamp('cowl',315,346);stamp('venn');cel('look',244,126,188,120);cel('speech',292,288,100,60)
+for(const [n,x,y] of [['back',0,220],['comb',0,106],['flight',0,41],['curl',175,124],['temple',222,88],['ember',403,136],['glint',400,92],['fringe',281,42],['mantle',0,321]])stamp(n,x,y)
+})
+actor(795,-31,2.03,()=>{
+ stamp('sable');cel('sableEyes',176,128,133,65);cel('sableMouth',183,216,57,47)
+ for(let [n,x,y] of [['low',50,203],['high',53,90],['light',37,124],['wisp',259,145]])stamp('sable-'+n,x,y)
+ stamp('pendant',330,236)
+})
+c.save();c.shadowColor='#0b0824bc';c.shadowBlur=32;c.shadowOffsetY=16;
+actor(575,387,1.46,()=>{
+ stamp('wing',0,162);stamp('pip');c.shadowColor='transparent';stamp('escapement',83,133);cel('pipEyes',155,98,120,79);cel('pipMouth',210,169,51,34)
+})
+c.restore();
+// Warm bounce from the eclipse and cool light in the shade
+light(760,186,151,'#ff973c',.38)
+light(968,322,180,'#ffa542',.24)
+light(840,435,113,'#ffc35e',.22)
+light(20,120,550,'#1964bd',.29)
+light(1560,32,485,'#412d9f',.23)
+light(879,610,80,'#ff9c20',.24)
+light(960,600,50,'#ffb72f',.22)
+c.save();c.globalCompositeOperation='screen';c.globalAlpha=.49;stamp('sun',674,15,366,230);c.restore()
+let seed=4315;const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+function spark(x,y,a,k){
+ c.save();c.translate(x,y);c.rotate(a);c.scale(k,k);light(0,0,32,'#ff6723',.71);c.fillStyle='#ff923c'
+ c.beginPath();c.moveTo(-12,2);c.lineTo(6,-3);c.lineTo(11,-2);c.lineTo(-3,3);c.fill()
+ c.fillStyle='#ffec9e';c.fillRect(-5,-1,12,1.7);c.restore()
+}
+for(let i=0;i<199;i++){
+ const x=rand()*1600,y=rand()*800
+ if(y>198&&y<646&&(x>205&&x<611||x>1080&&x<1520)||y>421&&x>686&&x<1004||Math.hypot(x-800,y-155)<95)continue
+ c.save();c.globalAlpha=.2+rand()*.76;
+ if(i%6===0)spark(x,y,-.43+rand()*.42,.27+rand()**3*.96)
+ else{const size=.35+rand()**3*2.6; light(x,y,size*4,'#ffa13e',.51);c.fillStyle='#ffecac';c.beginPath();c.arc(x,y,size*.62,0,Math.PI*2);c.fill()}
+ c.restore()
+}
+const shade=c.createRadialGradient(807,371,255,807,371,933)
+shade.addColorStop(0,'#120e2800');shade.addColorStop(.66,'#0510361a');shade.addColorStop(1,'#050821ad')
+c.fillStyle=shade;c.fillRect(0,0,1600,800)
+c.save();c.filter='blur(6px)';spark(83,706,-.38,3.2);spark(1465,593,-.46,2.7);spark(1328,762,-.34,1.84);c.restore()
+
+}
+</script>

@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,"><style>html,body{margin:0;background:#17172b;color:#ece5cb}canvas{display:block;image-rendering:pixelated}</style>
+<canvas width="1152" height="648"></canvas><output>Loading atlas</output>
+<script src="actors.js"></script>
+<script>
+(async()=>{
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d')
+const images={}
+await Promise.all(Object.entries({...TideActors.assets,room:'preview-room.png'}).map(async([k,url])=>{let im=images[k]=new Image(); im.src=url; await im.decode()}))
+ctx.drawImage(images.room,0,0)
+let frameCount=0, urls=[]
+const old=ctx.drawImage.bind(ctx)
+ctx.drawImage=(img,sx,sy,w,h,x,y,sw,sh)=>{
+ if(sx<0||sy<0||sx+w>img.width||sy+h>img.height||x%1!==0||y%1!==0||w!==sw||h!==sh)throw Error('sprite registration')
+ if(img instanceof HTMLImageElement) urls.push((sy/96%5)*16+sx/96)
+ frameCount++
+ old(img,sx,sy,w,h,x,y,sw,sh)
+}
+const show=(s)=>TideActors.draw(ctx,images,{who:'venn',x:550,y:425,time:0,distance:0,...s})
+const ks=[
+ {x:176,y:391,dir:'W',action:.5},
+ {x:317,y:390,dir:'S',idle:2.6},
+ {x:483,y:365,dir:'S',idle:1.8,who:'sable'},
+ {x:630,y:395,dir:'N',idle:1.8},
+ {x:829,y:343,dir:'N',target:'bell',action:.5},
+ {x:923,y:424,dir:'E',speed:106,stride:1.65}
+]
+for(const step of ks)show(step)
+for(let i=0;i<9;i++)show({x:245+i*87,y:486,time:3+i*.05,dir:'E',stride:i/4,speed:188,run:true})
+for(let i=0;i<9;i++)show({x:245+i*87,y:573,time:4+i*.05,dir:'W',stride:i/4,speed:106})
+for(let dt of [.01,.07,.17])show({x:980+dt*560,y:567,time:4.4+dt,dir:'W',idle:dt})
+if(urls.slice(-3).join(',')!=='14,15,0')throw Error('incorrect stop frames')
+ctx.save()
+ctx.beginPath();ctx.rect(0,0,1,1);ctx.clip()
+let t=5
+for(let dir of 'ESWN')for(let run of [false,true]) {
+ let n=TideActors.stepDistance(run)
+ for(let i=0;i<n;i++) {
+  t+=1/60
+  show({x:55,y:70,dir,time:t,run,stride:2*i/n,speed:run?188:106})
+  if(urls.at(-1)!==(run?44:16)+i) throw Error('wrong frame at '+dir+i)
+ }
+}
+ctx.restore()
+document.querySelector('output').textContent='Verified '+frameCount+' actual Canvas draws, all Walk and Run cels, and stop cels '+urls.slice(24,27).join(', ')
+})().catch(error=>document.querySelector('output').textContent=error)
+</script>

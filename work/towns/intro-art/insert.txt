@@ -1,0 +1,64 @@
+ // Before Venn reaches the ridge. Follow the horizontal light from the
+ // river to the bell rim to the doorstep. The last shot loses the house.
+ const valley={id:'Larkwell at first light',frames:82,transition:{type:'fade',frames:9},
+   camera:{x:move(-4,34,81),scale:move(1,1.17,81),px:434,py:115},
+   layers:[
+     img('homes',-27,-11,.421),
+     mist('cloud',182,38,528,43,-64,82,.62,1.08),
+     mist('veil',-118,106,688,81,-98,82,.37,1.21),
+     ...[[195,170],[445,121],[338,165]].map(([x,y],i)=>
+       img('smoke',move(x,x-24,81),move(y,y-13,81),.24+i*.025,{opacity:.56,blend:'screen'})),
+     light(454,38,1.68,[[0,.24],[44,.62],[81,.27]]),
+     flash(187,268,.57,[[0,.18],[21,.87],[35,0]]),
+     flash(623,111,.67,[[0,0],[67,0],[78,.95],[81,.29]]),
+     dust(82,.58,1.35),grasses(58,418,1.1,1.56),
+     fall([[-8,76,689,129,-474,-16,3,270,.19,-58,'maple'],[17,84,763,286,-649,-36,56,-317,.41,-116]],1.47)
+   ]};
+ // Tide's distant answering bell strikes at 1.70 + .88n seconds. The
+ // first cut lands one exposure before the first stroke. The heavy bell
+ // changes direction on the strike and swings back under its own weight.
+ const strokes=[1,22,43,64,85,106];
+ const bronze={id:'His father’s bell',frames:111,
+   camera:{scale:move(1,1.145,110),x:move(18,-11,110),px:325,py:169},
+   layers:[
+     {id:'six',x:453,y:183,scale:.94,children:mechanism(6,0),depth:.61},
+     img('beacon',-24,-42,1.31,{blend:'screen',opacity:.17,depth:.48}),
+     wash('#250e28',.37,'multiply'),
+     mist('veil',-87,184,940,147,-213,111,.33,.67),
+     img('bell',315,-43,.812,{px:211,py:39,rotation:[[0,-12],...strokes.map((f,i)=>[f,i%2?13:-13,'ease']),[127,-12,'ease']]}),
+     light(83,55,2.18,[[0,.61],...strokes.flatMap(f=>[[f,.92],[f+15,.39,'out']])]),
+     ...strokes.map((f,i)=>flash(i%2?171:314,198,.81,[[f-1,0],[f+1,.78],[f+12,0,'out']])),
+     dust(111,.84,1.22)
+   ]};
+ const doorstep={id:'Number Eight, Mill Lane',frames:95,
+   camera:{scale:move(1.11,1,94),px:315,py:176},
+   layers:[
+     img('town',-709,-446,1.5),
+     wash('#173067',.36,'multiply'),
+     {id:'the missing step',opacity:[[0,1],[22,1],[46,0,'ease']],children:[
+       {src:'laneAfter',x:-524,y:-90,width:1580,height:889},
+       light(319,145,1.41,move(.71,.18,27)),light(323,227,1.87,move(.63,.11,24))
+     ]},
+     flash(322,229,1.46,[[0,0],[20,0],[23,.91],[37,0,'out']]),
+     mist('bank',-166,113,997,204,-197,95,[[0,.09],[28,.7],[72,.22]],1.24),
+     fall([[-6,91,668,108,-391,152,30,288,.39,-9,'maple']],1.33),
+     wash('#050411',[[0,0],[72,0],[94,1,'ease']])
+   ]};
+ const before=[valley,bronze,doorstep],lead=before.reduce((n,s)=>n+s.frames,0);
+ // Keep the original mix, dialogue cuts and volume automation locked to
+ // the first footstep shot. Trims always refer to the source recording.
+ const speech=[[52,134,'Venn','The bell should have rung by now.\nI could always hear it from here.'],
+   [199,290,'Venn','We used to race it. From this post to the bridge\nbefore the sixth chime.'],
+   [428,478,'Venn','Where is everyone?']];
+ const level=[[0,1],[47,1],[51,.47],[134,.47],[150,1],[194,1],[199,.46],[291,.46],[311,1],[419,1],[427,.44],[471,.44],[491,1]];
+ const ridge={...opening,shots:[...before,arrival,reveal,face(true),clock,title],
+   captions:[[11,79,'Narrator','Larkwell. This morning.'],
+     [88,186,'Narrator','Venn’s father rang the town bell.'],
+     [195,283,'Narrator','Venn sent his father a letter.\nBy the time it arrived, Larkwell was gone.'],
+     ...speech.map(([a,b,...text])=>[a+lead,b+lead,...text])],
+   audio:[{src:'score',to:89,volume:[[0,0],[11,.68],[63,.68],[89,0]]},
+     {src:'tide',at:66,trim:24,to:lead,volume:[[66,0],[81,.92],[216,.92],[265,.37],[281,0]]},
+     {src:'score',at:lead,volume:level.map(([f,v])=>[f+lead,v])},
+     {src:'sound',at:lead},
+     ...[[52,10,136],[199,95,292],[428,275,478]].map(([at,trim,to])=>({src:'voice-ridge',voice:true,at:at+lead,trim,to:to+lead}))]
+ };

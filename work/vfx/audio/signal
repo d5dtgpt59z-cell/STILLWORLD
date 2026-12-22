@@ -1,0 +1,187 @@
+  // All timestamps in seconds, relative to an actual resolver event. Windups
+  // end at the contact frame. Only the impact and response events can land hits.
+  function event(type,d={}){
+    if(!ac||paused)return;
+    if(type==='end'){
+      if(!finale){finale=d.result;transition()}
+      return
+    }
+    if(type==='phase')level=2;
+    if(muted||!effects)return;
+    if(type==='ready'||type==='warning'){cue(type);return}
+    const t=now()+.004, key=d.key;
+    const hero=[.12,.35,.58], foe=mine?(d.foe===1?-.56:-.25):-.39;
+    const src=hero[d.actor]??foe,dest=d.actor===-1?(hero[d.target]??.29):foe;
+    const shot=(sample,pitch,vol,x,delay=0,len=.23,to=pitch,y=x,rise=.002,tail=.096)=>
+      play(effects,sample,pitch,t+delay,len,vol,to,rise,tail,x,y);
+    const ring=(p,a,x,dt=0)=>shot('chime',2**((p-69)/12),a,x,dt,.4);
+    const ping=(pitches,x,v,start=0,interval=.05)=>
+      pitches.forEach((p,i)=>ring(p,v*(1-i*.08),x+(i%2?.07:-.07),start+i*interval));
+    const sweep=(x,y,start,len,v,p=.65,to=2)=>shot('air',p,v,x,start,len,to,y,len*.74,.038);
+    const paper=(x,dt=0,v=.17)=>{
+      shot('fiber',1.55,v,x,dt,.057,.75,x,.012,.044);
+      shot('fiber',.86,v*.9,x,dt+.072,.079,2,x,.032,.059)
+    };
+    const stamp=(x,v=1)=>{
+      shot('crack',1.36,.225*v,x,0,.155);
+      shot('thud',1.95,.193*v,x,.01,.16);
+      shot('plate',1.52,.101*v,x,.026,.25)
+    };
+    const punch=(x,v=1)=>{
+      shot('crack',.82,.34*v,x,0,.155);
+      shot('thud',1.08,.37*v,x,.005,.29);
+      shot('air',1.54,.19*v,x,.014,.095,.45,x,.006,.092);
+      shot('crack',.54,.085*v,-x,.087,.16)
+    };
+    const armor=(x,p,v)=>{
+      shot('plate',p,.25*v,x);
+      shot('plate',p*1.508,.147*v,x,.023,.36);
+      shot('thud',1.44,.2*v,x,.007)
+    };
+    switch(type){
+      case 'begin':{
+        const contact=d.impact;
+        if(d.actor>=0)cue('choose');
+        if(key==='attack'){
+          if(d.actor===0){
+            // Venn plants his heel, then the scarf whips past the listener.
+            shot('thud',1.36,.11,src,.064,.1);
+            sweep(src,foe,.105,contact-.126,.28,.23,1.89);
+            shot('fiber',1.53,.11,src,contact-.129,.12,.42,foe,.092,.029)
+          }else if(d.actor===1){
+            ring(85,.153,src);
+            shot('whistle',1.26,.095,src,.105,.29,2.58,foe,.094,.026);
+            sweep(src,foe,.18,.21,.11,2.5,.8)
+          }else{
+            paper(src);shot('plate',1.74,.12,src,.09);
+            sweep(src,foe,.147,.25,.215,.42,2.21)
+          }
+        }else if(key==='map'){
+          paper(src,0,.11);
+          // The compass ratchet resolves into Sable's three-note figure.
+          for(let j=0;j<5;j++)shot('crack',2.62-j*.23,.071,src,j*.045,.021);
+          ping([73,80,85],src,.171,.082,.094);
+          sweep(src,foe,.245,.246,.165,.68,2.15)
+        }else if(key==='redirect'){
+          paper(src);paper(src-.17,.19,.096);
+          ping([76,73,76,81],src,.142,.064,.066);
+          sweep(src-.15,src,.19,.19,.114)
+        }else if(key==='counter'||key==='guard'){
+          sweep(src+.07,src-.07,.028,contact-.045,.16,1.2,.28);
+          shot('plate',.77,.123,src,.088)
+        }else if(key==='tonic'){
+          shot('bubble',1.15,.17,src,.05,.1);
+          sweep(src,hero[d.target],.118,contact-.14,.119,.7,2.36)
+        }else if(key==='fist'||key==='crush'||key==='march'){
+          const bearer=key==='march';
+          shot('rumble',.68,.24,foe,.024,.54,1.24,dest,.27,.087);
+          for(let j=0;j<4;j++){
+            const x=foe+(dest-foe)*j/4;
+            shot('crack',.53+.13*j,.11+j*.02,x,.23+.082*j,.128);
+            if(bearer||j%2===0)shot('thud',.84,.13,x,.213+.082*j,.16)
+          }
+          sweep(foe,dest,.292,.273,key==='crush'?.26:.19,.49,1.37)
+        }else if(key==='toll'){
+          shot('plate',.42,.21,foe);
+          shot('whistle',.314,.154,foe,.044,.51,.633,0,.39,.058);
+          sweep(foe,0,.06,.517,.147,.28,1.21)
+        }else if(key==='coals'){
+          shot('crackle',1.24,.237,foe,.026,.502,.82,dest,.166);
+          sweep(foe,dest,.22,.35,.257,1.55,.29)
+        }else if(key==='shift'||key==='shriek'){
+          const help=key==='shift',x=help?-.25:dest;
+          for(const [j,hz] of (help?[.92,1.18,1.49]:[2.1,1.97,1.82]).entries()){
+            shot('whistle',hz,.104,foe,.044+j*.132,.116,hz*(help?1.16:.72),x,.034,.061)
+          }
+          sweep(foe,x,.205,.35,.139,.53,1.83)
+        }else if(key==='curtain'){
+          for(let j=0;j<7;j++)shot('bubble',.63+j*.19,.074,foe+(dest-foe)*j/7,.024+j*.064,.117);
+          shot('fiber',.64,.092,foe,.185,.343,1.31,dest,.24)
+        }else if(key==='refract'||key==='glare'){
+          ping(key==='glare'?[81,80,76]:[73,78,85,90],foe,.165,.014,.073);
+          const red=key==='glare';
+          shot('whistle',red?.75:1.25,.143,foe,.226,.337,red?2.56:2.98,dest,.269,.042);
+          sweep(foe,dest,.36,.228,.19,.32,2.07)
+        }
+        break
+      }
+      case 'impact':
+        if(key==='attack'){
+          if(d.actor===0)punch(foe);
+          else if(d.actor===1){
+            shot('crack',1.35,.19,foe);shot('thud',1.45,.174,foe);ping([85,92],foe,.148)
+          }else stamp(foe,1.27)
+        }else if(key==='counter'||key==='guard'){
+          armor(src,key==='counter'?.88:1.21,.9);
+          if(key==='counter')ring(73,.139,src,.051)
+        }else if(key==='map'){
+          shot('plate',1.11,.163,foe);ping([78,85,90],foe,.202,0,.043);
+          shot('air',2.04,.148,foe,.032,.178,.54,foe,.013,.19)
+        }else if(key==='redirect'){
+          stamp(src);ring(81,.139,src,.041)
+        }else if(key==='toll'){
+          cue('toll');shot('rumble',.76,.247,foe,0,.94,.41,.3,.015,.21)
+        }else if(key==='fist'||key==='crush'||key==='march'){
+          const heavy=key==='crush';
+          shot('thud',heavy?.73:.95,heavy?.429:.337,dest);
+          shot('rumble',1.43,.39,dest,.012,.347,.29,dest,.008,.279);
+          for(let j=0;j<5;j++)shot('crack',.4+(j*7%5)*.2,.212-j*.031,dest+(.14-.069*j),.021+j*j*.017,.108)
+        }else if(key==='coals'){
+          shot('thud',.81,.35,dest);shot('crackle',.78,.266,dest,.018,.59,1.42,dest,.015);
+          shot('air',1.43,.239,dest,0,.31,.38,dest,.005,.172)
+        }else if(key==='shift'){
+          shot('plate',2.09,.148,-.25);ping([69,76,81],-.25,.17,0,.063)
+        }else if(key==='shriek'||key==='glare'){
+          shot('whistle',key==='shriek'?2.6:2.04,.153,dest,0,.171,.438,dest,.005);
+          shot('fiber',.96,.198,dest,0,.146,.24);shot('thud',1.36,.24,dest)
+        }else if(key==='curtain'){
+          shot('bubble',.5,.15,dest,.016,.19);shot('fiber',.31,.192,dest,0,.27,1.7);
+          shot('thud',1.52,.172,dest)
+        }else if(key==='refract'){
+          hero.forEach((x,i)=>{shot('plate',1.51+i*.29,.16,x,i*.023);ring([76,81,85][i],.155,x,.031+i*.04)});
+          shot('air',2,.195,.11,0,.24,.57,.54);shot('thud',1.25,.179,.12)
+        }
+        break;
+      case 'block':{
+        const x=hero[d.target];
+        armor(x,1.65,.97);
+        if(d.kind==='relay'||d.kind==='mail'){
+          paper(.56,.057,.16);
+          ping([76,81],.47,.167,.11,.069)
+        }
+        sweep(x,foe,.219,.338,.267,.51,2.27);
+        break
+      }
+      case 'response':
+        if(d.returnType==='mail')stamp(foe,1.39);
+        else{
+          const relay=d.returnType==='relay';
+          punch(foe,relay?1.16:1.02);
+          if(relay){
+            shot('rumble',1.4,.256,foe,0,.279,.46,.24,.012,.24);
+            ping([73,81,85,90],foe,.195,.034,.048);
+            ring(85,.087,.37,.244)
+          }
+        }
+        break;
+      case 'heal':
+        ping([66,69,73,76,81],hero[d.target],.162,.012,.059);
+        if(d.revived)ping([85,90],hero[d.target],.147,.317,.085);
+        sweep(hero[d.target],0,.045,.375,.116,.51,1.39);break;
+      case 'damage':
+        if(d.target>=0){
+          if(d.guarded)armor(hero[d.target],1.53,.67);
+          if(d.down)cue('down')
+        }else if(d.marked){
+          ring(90,.109,foe,.036);ring(85,.092,foe,.116)
+        }
+        break;
+      case 'defeat':
+        shot('crackle',1.65,.183,foe,.107,.49,.61,foe,.122,.14);
+        sweep(foe,0,.158,.51,.175,1.54,.37);
+        ping([81,76,73,69],foe,.117,.128,.069);break;
+      case 'phase':
+        cue('phase');shot('bell',1.51,.229,foe,.36,.96);
+        shot('rumble',1.31,.212,foe,.217,.917,.38,0,.26,.3);break;
+    }
+  }

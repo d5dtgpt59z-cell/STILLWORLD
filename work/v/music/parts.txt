@@ -1,0 +1,45 @@
+  // The later chapters share the same measured score format. Voicings are
+  // bass, tenor and alto, followed by responses and the main melody.
+  function crossing(chart,index,step,volume,lead,t) {
+    const [[bass,tenor,alto],figures,melody]=chart[index];
+    const play=(voice,key,beat,len,gain)=>note(voice,key,t+step*beat,len*step,gain*volume);
+    let singer='flute',answer='harp',answerGain=.101;
+    if(chart===quay){
+      play('strings',bass,0,8.7,.111);
+      for(const beat of [0,6]){
+        play('lute',bass+12,beat,3.1,.158);
+        play('lute',tenor,beat+3,1.7,.093);
+        play('lute',alto,beat+3.08,1.65,.082)
+      }
+      answer='key';answerGain=index>=8&&index<12?.105:.079
+    }else if(chart===city){
+      play('strings',bass,0,11.5,.126);
+      play('strings',tenor,.24,10.6,.066);
+      play('harp',alto,3,5,.095);
+      play('harp',tenor,9,4,.084);
+      for(const beat of [0,3,6,9])play('tick',beat%6?63:68,beat,.17,.036);
+      singer=index<8?'reed':'flute';answer='chime';answerGain=.082
+    }else if(chart===spire){
+      play('strings',bass,0,13.3,.137);
+      play('strings',tenor,.14,12.7,.083);
+      for (const beat of [0,6,10]){
+        if(index===23&&beat===10)continue;
+        play('drum',beat?45:40,beat,3.3,beat?.066:.103);
+        play('lute',beat===6?alto:bass+12,beat,3,beat===6?.096:.139)
+      }
+      if(index>=16)play('pipe',alto,.15,12.8,.046);
+      singer='reed'
+    }else if(chart===home){
+      play('strings',bass,0,11.4,.119);
+      play('strings',tenor,.3,11,.085);
+      play('strings',alto,.5,10.3,.056);
+      singer=index<8?'reed':'flute';
+      if(index>=8)for(let i=0;i<melody.length;i+=3)
+        play('reed',melody[i+1]-12,melody[i]+.10,melody[i+2],.046)
+    }else{
+      play('strings',bass,0,11.5,.109);
+      singer='key';answerGain=.085
+    }
+    for(let i=0;i<figures.length;i+=2)play(answer,figures[i+1],figures[i],6,answerGain);
+    for(let i=0;i<melody.length;i+=3)play(singer,melody[i+1],melody[i],melody[i+2],lead)
+  }

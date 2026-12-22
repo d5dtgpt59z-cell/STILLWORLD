@@ -1,0 +1,64 @@
+{
+  "fps": 24,
+  "frames": 396,
+  "artworks": 24,
+  "poses": 396,
+  "stride": [
+    {
+      "start": 0,
+      "until": 12,
+      "boot": "venn-farBoot",
+      "drift": 0.01
+    },
+    {
+      "start": 12,
+      "until": 34,
+      "boot": "venn-boot",
+      "drift": 0.01
+    },
+    {
+      "start": 34,
+      "until": 56,
+      "boot": "venn-farBoot",
+      "drift": 0.01
+    },
+    {
+      "start": 56,
+      "until": 77,
+      "boot": "venn-boot",
+      "drift": 0.01
+    },
+    {
+      "start": 77,
+      "until": 99,
+      "boot": "venn-farBoot",
+      "drift": 0.01
+    },
+    {
+      "start": 99,
+      "until": 120,
+      "boot": "venn-boot",
+      "drift": 0.01
+    },
+    {
+      "start": 120,
+      "until": 142,
+      "boot": "venn-farBoot",
+      "drift": 0.01
+    },
+    {
+      "start": 142,
+      "until": 164,
+      "boot": "venn-boot",
+      "drift": 0.298
+    }
+  ],
+  "bounds": [
+    25,
+    30,
+    256,
+    272
+  ],
+  "largestDetached": 18,
+  "reverse": true
+}

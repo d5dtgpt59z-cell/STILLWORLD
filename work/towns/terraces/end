@@ -1,0 +1,51 @@
+ const [X,Y]=stops.local;
+ oval(X,Y-27,16,11);
+ let base;
+ function animate(c,t){
+   c.save();c.scale(2,2);
+   for(const [x,y,color] of lights)cast(c,x,y,57,52,color+(Math.round(68+sin(t*3+x)*8)).toString(16));
+   for(const [x,y,w,h] of motifs){
+     for(let k=0;k<14;k++){
+       const a=k*1.732,u=(k*.391+t*.51)%1;
+       c.globalAlpha=.85*sin(u*PI);c.fillStyle=k%3?'#fffff2':'#9cffff';
+       c.fillRect(round(x+w*sin(a)+u*6),round(y+h*cos(2.7*a)),1+round(sin(u*PI)*5),1)
+     }
+   }
+   if(variant==='pilgrim'||variant==='rill'){
+     const spring=variant==='rill';
+     for(let k=0;k<30;k++){
+       const q=(t*1.6+k*.593)%1,a=sin(k*2.33);
+       const x=spring?360+a*18:759+26*a,y=spring?253+q*25:358+q*41;
+       c.globalAlpha=sin(q*PI)*.72;c.fillStyle='#cfecff';
+       c.fillRect(round(x),round(y),1,k%2?4:2)
+     }
+   }
+   if(variant==='sky'){
+     for(let k=0;k<125;k++){
+       c.globalAlpha=.58+.31*sin(k+t);c.fillStyle='#fff';
+       c.fillRect(round((k*123.44+10*sin(t*.93+k)+W) % W),round((k*46.22+t*(20+k%15))%H),k%3?1:2,2)
+     }
+   }
+   c.restore();
+   c.save();c.translate(X*2,(Y-27)*2);c.scale(scale,scale);
+   cast(c,0,0,26,7,'#1b112999');
+   c.imageSmoothingEnabled=false;
+   c.drawImage(im.residents,64*(Math.floor(t*4)%17),96*row,64,96,-32,-90+round(sin(t*2.4)),64,96);
+   c.restore()
+ }
+ function front(c,x,y){
+   if(!base)return;
+   for(const [u,v,w,h,d,mask] of foreground)if(y<d*2&&y>2*v&&x>=u*2-128&&x<=2*(u+w)+128){
+     c.save();
+     if(mask){
+       c.beginPath();
+       for(let j=0;j<mask.length;j+=2)c.lineTo((u+mask[j])*2,(v+mask[j+1])*2);
+       c.closePath();c.clip()
+     }
+     c.drawImage(base,u*2,v*2,w*2,h*2,u*2,v*2,w*2,h*2);c.restore()
+   }
+ }
+ return {width:W*2,height:H*2,scale,zoom:[.74,1.1,1.42],open,
+   paint(c){foreground.length=0;base=c.canvas;c.save();c.scale(2,2);c.imageSmoothingEnabled=true;paint(brush(c));c.restore()},
+   animate,front,stops:Object.fromEntries(Object.entries(stops).map(([id,[x,y,r,a,b]])=>[id,[x*2,y*2,r,a*2,b*2]]))}
+};

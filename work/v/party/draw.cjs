@@ -1,0 +1,25 @@
+const fs=require('fs'),path=require('path'),vm=require('vm');
+const {createCanvas, loadImage}=require('@napi-rs/canvas');
+const c=createCanvas(960,540),ctx=c.getContext('2d'),im={};
+const env={};env.window=env;
+for(const name of ['type','combat/growth','combat/battle','combat/paint','combat/icons','combat/party'])vm.runInNewContext(fs.readFileSync(name+'.js','utf8'),env);
+const G=env.TrailGrowth;
+const p=G.restore(),page=env.PartyPage(ctx,im,()=>{});
+const press=(...xs)=> xs.forEach(k=> page.key(k.length>1?k:'Key'+k.toUpperCase(),p));
+const snap=name=>{ctx.clearRect(0,0,960,540);ctx.drawImage(im[p.voyage===6?'quillShop':'salvageShop']||im.luthier,0,0,960,540);page.draw(p);fs.writeFileSync(path.join(__dirname,name+'.png'),c.toBuffer('image/png'))};
+(async()=>{
+for(let n of ['venn0','sable0','pip0','morrow0','orrik0','vesper0','noll0','hush0','underbough','chandlery','meadow','luthier','tansyShop','salvageShop','quillShop'])if(fs.existsSync('assets/'+n+'.png'))im[n]=await loadImage('assets/'+n+'.png');
+G.beginChapter(p);G.recruit(p);G.swap(p,0);G.beginVoyage(p,3);G.join(p,4);G.grant(p,'ticket');G.grant(p,'gauge');
+G.beginVoyage(p,4);G.join(p,5);G.grant(p,'choir');G.grant(p,'postbag');for(const id of ['latch','tidebell','echo','chorus','bridge','warden'])G.award(p,id);for(let i=0;i<6;i++)G.train(p,i,1);
+page.open(false,'lineup');snap('six');press('D','E','A','E');
+G.beginVoyage(p,5);G.join(p,6);G.grant(p,'freight');G.grant(p,'salvage');
+page.open(false,'lineup');snap('seven');press('D','E');snap('sevenSwap');press('Digit1','D','E');snap('flotsam');
+page.open(false,'shop');press(...Array(6).fill('Tab'),...Array(5).fill('S'),'E');snap('coral');press('E','W','W','W','W','W','W','W','E');snap('pearls');press('E'); 
+G.beginVoyage(p,6);G.join(p,7);G.grant(p,'pension');G.grant(p,'register');
+page.open(false,'lineup');snap('eight');press('E');snap('eightSwap');press('Digit1','D','E');snap('shadow');
+page.open(false,'shop');press(...Array(7).fill('Tab'),...Array(6).fill('S'),'E');snap('quill');press('E',...Array(8).fill('W'),'E');snap('mail');press('E'); 
+G.beginVoyage(p,7);G.grant(p,'provisions');G.grant(p,'regulator');G.award(p,'governor');G.equip(p,7,p.bag.length-1);
+page.open(false,'shop');press(...Array(7).fill('Tab'),...Array(7).fill('S'),'E');snap('lance');press('E',...Array(9).fill('W'),'E');snap('plate');press('E'); 
+page.open(false,'gear');snap('gear');press('Digit3');snap('lineup');
+console.log(p.lineup,p.pack,p.weapon,p.armor);
+})();

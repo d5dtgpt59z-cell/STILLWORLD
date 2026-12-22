@@ -1,0 +1,53 @@
+{
+  "htmlHash": "5ee9512c007378b60f72c591ffedb5dd8e92523619db12dc97a3a6f17a80a12a",
+  "tests": [
+    {
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "webkit",
+      "version": "26.4",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "browser": "firefox",
+      "version": "148.0.2",
+      "checks": [
+        "Fresh title, preferences and first checkpoint",
+        "Keyboard-only movement, pause, map, notes, release on resume",
+        "File reload, stored settings, new game cancellation, position and next objective",
+        "Solved clock restored before the bell",
+        "Recording restored by reload",
+        "Letter choice and Pip’s recruitment persisted",
+        "Road encounters preserved on reload",
+        "Explicit new game resets story and preserves preferences"
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

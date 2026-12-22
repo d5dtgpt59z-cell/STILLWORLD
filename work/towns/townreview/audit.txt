@@ -1,0 +1,17 @@
+bay reachable 110988
+bayAfter reachable 110988
+stores reachable 150638
+mill reachable 155572
+post reachable 141430
+music reachable 154578
+inn reachable 155938
+autumn reachable 181270
+morning reachable 181270
+snow reachable 181776
+abbey reachable 111523
+port reachable 109670
+city reachable 126856
+cityAfter reachable 126856
+forest reachable 151709
+forestAfter reachable 151709
+forge reachable 184950

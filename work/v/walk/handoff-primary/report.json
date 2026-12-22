@@ -1,0 +1,116 @@
+{
+  "sha256": "b4cd03e92579c8c3b11cf3a1eea084da5f84364e9383030da56866fe9c36a854",
+  "chapter": 4,
+  "bypass": false,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 310.6,
+      "words": 1989,
+      "fights": {
+        "voyageWild2": {
+          "commands": 7,
+          "hp": [
+            82,
+            216,
+            70
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 0,
+            "total": 30,
+            "level": 2,
+            "up": true,
+            "next": 84,
+            "base": 30,
+            "item": 4,
+            "name": "Shrine bell",
+            "coins": 20
+          }
+        },
+        "voyageWild3": {
+          "commands": 6,
+          "hp": [
+            122,
+            174,
+            157
+          ],
+          "reward": {
+            "xp": 30,
+            "old": 30,
+            "total": 60,
+            "level": 2,
+            "up": false,
+            "next": 84,
+            "base": 30,
+            "item": 3,
+            "name": "Veil silk",
+            "coins": 20
+          }
+        },
+        "echo": {
+          "commands": 10,
+          "hp": [
+            81,
+            221,
+            69
+          ],
+          "reward": {
+            "xp": 55,
+            "old": 60,
+            "total": 115,
+            "level": 3,
+            "up": true,
+            "next": 145,
+            "base": 84,
+            "item": 12,
+            "name": "Tuning fork",
+            "coins": 45
+          }
+        },
+        "chorus": {
+          "commands": 26,
+          "hp": [
+            68,
+            0,
+            56
+          ],
+          "reward": {
+            "xp": 90,
+            "old": 115,
+            "total": 205,
+            "level": 4,
+            "up": true,
+            "next": 215,
+            "base": 145,
+            "item": 13,
+            "name": "Choir pin",
+            "coins": 90
+          }
+        }
+      },
+      "completed": true,
+      "coins": 400,
+      "stay": true,
+      "reload": true,
+      "slot": 4,
+      "transfers": [
+        {
+          "chapter": 5,
+          "slot": 4,
+          "coins": 490,
+          "choice": "voice",
+          "selected": true,
+          "reply": "He heard me."
+        }
+      ],
+      "arrival": "quay",
+      "arrivalCoins": 490,
+      "reply": "He heard me."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "sha256": "634305e4408ff838336b09a37d2d7c3a8e014f449489924b6b752f61125f332d",
+  "bytes": 50074874,
+  "tests": [
+    {
+      "migration": false,
+      "readyMs": 1102,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 1023,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "passed": true,
+      "browser": "webkit",
+      "version": "26.4",
+      "errors": []
+    },
+    {
+      "migration": false,
+      "readyMs": 1317,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 1428,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "passed": true,
+      "browser": "firefox",
+      "version": "148.0.2",
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "quests": [
+    {
+      "id": "vow0",
+      "hero": "Venn",
+      "title": "The Short Handle",
+      "chapter": "IX",
+      "place": "West Mill",
+      "boss": "Milljaw",
+      "weapon": "Millwright’s Fist",
+      "skill": "Anvil"
+    },
+    {
+      "id": "vow1",
+      "hero": "Sable",
+      "title": "The Shore in Pencil",
+      "chapter": "IX",
+      "place": "Chalk Head",
+      "boss": "White Squall",
+      "weapon": "True North",
+      "skill": "Landfall"
+    },
+    {
+      "id": "vow2",
+      "hero": "Pip",
+      "title": "One Stamp Short",
+      "chapter": "IX",
+      "place": "Parcel Loft",
+      "boss": "Dead Weight",
+      "weapon": "Penny Black",
+      "skill": "Postpaid"
+    },
+    {
+      "id": "vow3",
+      "hero": "Morrow",
+      "title": "The Blank Lamp",
+      "chapter": "X",
+      "place": "Wick Orchard",
+      "boss": "Wick Eater",
+      "weapon": "Heartwood",
+      "skill": "Kindle"
+    },
+    {
+      "id": "vow4",
+      "hero": "Orrik",
+      "title": "A Place at the Bench",
+      "chapter": "XI",
+      "place": "Old Pump House",
+      "boss": "Backlash",
+      "weapon": "Twin Ratchet",
+      "skill": "Twin Pawl"
+    },
+    {
+      "id": "vow5",
+      "hero": "Vesper",
+      "title": "The Missing Rest",
+      "chapter": "XI",
+      "place": "West Choir",
+      "boss": "Undertone",
+      "weapon": "Hushstring",
+      "skill": "Cadence"
+    },
+    {
+      "id": "vow6",
+      "hero": "Noll",
+      "title": "Property of Nobody",
+      "chapter": "XII",
+      "place": "Tide Store",
+      "boss": "Keel Collector",
+      "weapon": "Anchor Button",
+      "skill": "All Hands"
+    },
+    {
+      "id": "vow7",
+      "hero": "Hush",
+      "title": "In My Own Hand",
+      "chapter": "XIII",
+      "place": "Carbon Room",
+      "boss": "The Facsimile",
+      "weapon": "Freehand",
+      "skill": "Ink Echo"
+    }
+  ],
+  "lines": 195,
+  "answers": 16,
+  "passed": true
+}

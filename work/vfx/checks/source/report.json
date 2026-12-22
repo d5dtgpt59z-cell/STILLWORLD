@@ -1,0 +1,898 @@
+{
+  "sha256": {
+    "index.html": "9cf24f700094fc7a6cfd342bfaf11e5129b8cf22623a2b27610d9ab842a45335",
+    "battle.js": "aa8eeaf20c013435896e8d239ceca88e830ac95374dd1f1c122276a891178b80",
+    "creature-fx.js": "dce81996a61edd7c161dc33f7b9bc9fce013a8c17f55bd3fbf12ad5547d753ed",
+    "effects.js": "62b4052b67271d245fc1d5f36d8b3592036d41432d68f9e798eba1326e1fe82a",
+    "field.js": "645a730c98fba273fd3ed06bd7def96cc1ca5a5effdf091566a1f8e158097413",
+    "hud.js": "29709469041695e5421e145a238ffe8146b9eb7973a71e6a0225d7c2bece06cf",
+    "icons.js": "c9348434a6b93ff01a7493ac8c1d7503cb25b4aa4eb96dc388d45903da2567cd",
+    "paint.js": "2def8c1d30cceb87266a542d6b2bbd86aaf3f40079bfe49032799c7b79715b26",
+    "scene.js": "39cd42747b7e88cd12038a401376b93b78d9f85424c1fe41ec2dfc05cf0a571f",
+    "sound.js": "f7d97a321e5ec467fc4983c09d2f050b37ff8c6a8aebb2bf8a1ebec979a3974f"
+  },
+  "tests": [
+    {
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 4.1,
+          "p95": 5,
+          "max": 17.7
+        },
+        "reduced": {
+          "median": 3.9,
+          "p95": 4.6,
+          "max": 6
+        }
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.4",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 8,
+          "p95": 10,
+          "max": 15
+        },
+        "reduced": {
+          "median": 6,
+          "p95": 8,
+          "max": 10
+        }
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "148.0.2",
+      "errors": [],
+      "passed": true,
+      "runs": [
+        {
+          "id": "bridge",
+          "plan": "skills",
+          "result": "win",
+          "commands": 20,
+          "best": 243,
+          "team": [
+            184,
+            72,
+            152
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "bridge",
+          "plan": "mail",
+          "result": "loss",
+          "commands": 20,
+          "best": 112,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "bridge",
+          "plan": "guard",
+          "result": "loss",
+          "commands": 20,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 2
+        },
+        {
+          "id": "mine",
+          "plan": "skills",
+          "result": "win",
+          "commands": 9,
+          "best": 243,
+          "team": [
+            158,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "quick",
+          "result": "win",
+          "commands": 14,
+          "best": 58,
+          "team": [
+            0,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "mine",
+          "plan": "guard",
+          "result": "win",
+          "commands": 19,
+          "best": 65,
+          "team": [
+            0,
+            100,
+            143
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            128,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "parasol",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "skills",
+          "result": "win",
+          "commands": 6,
+          "best": 243,
+          "team": [
+            230,
+            175,
+            152
+          ],
+          "phase": 1
+        },
+        {
+          "id": "coffin",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "skills",
+          "result": "win",
+          "commands": 5,
+          "best": 174,
+          "team": [
+            230,
+            87,
+            120
+          ],
+          "phase": 1
+        },
+        {
+          "id": "ray",
+          "plan": "idle",
+          "result": "loss",
+          "commands": 1,
+          "best": 58,
+          "team": [
+            0,
+            0,
+            0
+          ],
+          "phase": 1
+        }
+      ],
+      "frames": 624,
+      "reducedFrames": 624,
+      "protectedRows": 194688,
+      "actions": {
+        "0/counter": 13,
+        "1/map": 9,
+        "2/redirect": 15,
+        "-1/fist": 12,
+        "1/attack": 27,
+        "-1/crush": 15,
+        "2/attack": 23,
+        "-1/toll": 11,
+        "-2/phase": 3,
+        "0/tonic": 5,
+        "2/tonic": 1,
+        "0/attack": 25,
+        "0/guard": 2,
+        "1/guard": 2,
+        "2/guard": 2,
+        "-1/shift": 8,
+        "-1/coals": 20,
+        "-1/shriek": 9,
+        "-1/curtain": 15,
+        "-1/march": 10,
+        "-1/refract": 5,
+        "-1/glare": 7
+      },
+      "hits": {
+        "counter": 13,
+        "map": 9,
+        "redirect": 15,
+        "fist": 14,
+        "attack": 75,
+        "crush": 21,
+        "toll": 13,
+        "tonic": 6,
+        "guard": 6,
+        "shift": 8,
+        "coals": 22,
+        "shriek": 10,
+        "curtain": 16,
+        "march": 12,
+        "refract": 6,
+        "glare": 7
+      },
+      "returns": {
+        "relay": 8,
+        "counter": 3,
+        "mail": 6
+      },
+      "status": {
+        "Counter": 13,
+        "Exposed ×3": 9,
+        "Redirect": 15,
+        "Guard": 6,
+        "Haste": 8,
+        "Exposed ×2": 1,
+        "Slowed": 2
+      },
+      "defeats": {
+        "keeper": 1,
+        "whistle": 3,
+        "slag": 3,
+        "parasol": 1,
+        "coffin": 1,
+        "ray": 1
+      },
+      "revivals": 1,
+      "stableReduced": [
+        "coals",
+        "counter",
+        "crush",
+        "curtain",
+        "express",
+        "fist",
+        "glare",
+        "guard",
+        "map",
+        "march",
+        "north star",
+        "phase",
+        "redirect",
+        "refract",
+        "return-counter",
+        "return-mail",
+        "return-relay",
+        "rush",
+        "shift",
+        "shriek",
+        "toll",
+        "tonic"
+      ],
+      "drawAndReadMs": {
+        "animated": {
+          "median": 4,
+          "p95": 5,
+          "max": 6
+        },
+        "reduced": {
+          "median": 4,
+          "p95": 5,
+          "max": 6
+        }
+      }
+    }
+  ]
+}

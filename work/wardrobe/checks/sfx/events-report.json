@@ -1,0 +1,107 @@
+{
+  "chromium": {
+    "offline": 0.4940410554409027,
+    "errors": [],
+    "heard": [
+      "stepGrass",
+      "stepWood",
+      "stepDirt",
+      "stepWater",
+      "stepStone",
+      "cursor",
+      "reject",
+      "page",
+      "page",
+      "lever",
+      "stepWood",
+      "cursor",
+      "back",
+      "pickup",
+      "bell",
+      "swing",
+      "strike",
+      "block",
+      "block",
+      "heavy",
+      "break",
+      "heal",
+      "magic",
+      "defeat"
+    ],
+    "peaks": [
+      0.17554916441440582,
+      0.4387649595737457,
+      0.8781467080116272
+    ]
+  },
+  "webkit": {
+    "offline": 0.49434882402420044,
+    "errors": [],
+    "heard": [
+      "stepGrass",
+      "stepWood",
+      "stepDirt",
+      "stepWater",
+      "stepStone",
+      "cursor",
+      "reject",
+      "page",
+      "page",
+      "lever",
+      "stepWood",
+      "cursor",
+      "back",
+      "pickup",
+      "bell",
+      "swing",
+      "strike",
+      "block",
+      "block",
+      "heavy",
+      "break",
+      "heal",
+      "magic",
+      "defeat"
+    ],
+    "peaks": [
+      0.10147315263748169,
+      0.6426512002944946,
+      0.5542114973068237
+    ]
+  },
+  "firefox": {
+    "offline": 0.4636443257331848,
+    "errors": [],
+    "heard": [
+      "stepGrass",
+      "stepWood",
+      "stepDirt",
+      "stepWater",
+      "stepStone",
+      "cursor",
+      "reject",
+      "page",
+      "page",
+      "lever",
+      "stepWood",
+      "cursor",
+      "back",
+      "pickup",
+      "bell",
+      "swing",
+      "strike",
+      "block",
+      "block",
+      "heavy",
+      "break",
+      "heal",
+      "magic",
+      "defeat"
+    ],
+    "peaks": [
+      0.07949739694595337,
+      0.5573127269744873,
+      0.6931653618812561
+    ]
+  }
+}

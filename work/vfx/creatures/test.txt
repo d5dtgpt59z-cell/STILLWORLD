@@ -1,0 +1,7 @@
+file 'glare57.png'
+file 'refract57.png'
+file 'curtain57.png'
+file 'march57.png'
+file 'coals57.png'
+file 'shift57.png'
+file 'shriek57.png'

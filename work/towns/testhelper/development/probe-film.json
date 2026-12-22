@@ -1,0 +1,102 @@
+{
+  "sha256": "ef6267bac6da147ec67867101b0c225011a9ba4b377cc716a9c9a8bb7b218908",
+  "fps": 20,
+  "size": [
+    960,
+    540
+  ],
+  "sound": false,
+  "cues": [
+    {
+      "seconds": 0.0,
+      "label": "Lantern Bay",
+      "stage": "bay",
+      "mode": "town"
+    },
+    {
+      "seconds": 5.8,
+      "label": "Nell's counter",
+      "stage": "bay",
+      "mode": "dialogue"
+    },
+    {
+      "seconds": 19.4,
+      "label": "Buy Sable a weapon",
+      "stage": "bay",
+      "mode": "paused"
+    },
+    {
+      "seconds": 25.0,
+      "label": "Reload the same local file",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 27.6,
+      "label": "Resume at the counter",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 29.9,
+      "label": "South steps",
+      "stage": "bay",
+      "mode": "interior"
+    },
+    {
+      "seconds": 32.15,
+      "label": "Return through the front entrance",
+      "stage": "bay",
+      "mode": "town"
+    }
+  ],
+  "landings": [
+    {
+      "name": "Front steps",
+      "district": null,
+      "position": [
+        831,
+        722
+      ]
+    },
+    {
+      "name": "Back in Lantern Bay",
+      "district": null,
+      "position": [
+        621.2000000000037,
+        770.8000000000004
+      ]
+    },
+    {
+      "name": "Front entrance",
+      "district": null,
+      "position": [
+        831,
+        722
+      ]
+    },
+    {
+      "name": "Same step",
+      "district": null,
+      "position": [
+        621.2000000000037,
+        770.8000000000004
+      ]
+    }
+  ],
+  "errors": [],
+  "frames": 808,
+  "seconds": 40.4,
+  "coins": 5,
+  "weapon": [
+    -1,
+    0,
+    -1
+  ],
+  "doorstep": [
+    621.2000000000037,
+    770.8000000000004
+  ],
+  "bytes": 6474269,
+  "videoSha256": "84584cd382d26a2e09b6f2a09b5db52f58dadf5f80776876e8a1eba299594a39"
+}

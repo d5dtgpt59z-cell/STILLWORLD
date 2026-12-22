@@ -1,0 +1,13 @@
+#home .moreFilm{color:#ffe6ae;display:inline-block;font:600 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:1.9px;margin-top:20px;text-shadow:0 1px 6px #0c1024;border-bottom:1px solid #f5cd8255;padding:3px}
+#home .moreFilm:hover{border-color:#fff;color:white}
+#premiere{margin:auto;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden;background:#000;color:white}
+#premiere::backdrop{background:black}
+#flight{width:100%;height:100%;object-fit:contain;max-height:none;max-width:none;outline:0}
+#premiere button{background:#080d1caa;display:grid;place-items:center;width:48px;height:48px;position:absolute;border:1px solid #ffeba890;border-radius:50%;color:#ffe4a0}
+#leaveFilm{top:18px;right:18px;opacity:0;transition:opacity .22s}
+#premiere.showTools #leaveFilm,#leaveFilm:focus-visible,#flight:paused~#leaveFilm{opacity:1}
+#premiere #resumeFilm{top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:68px;display:none}
+#premiere #flight:paused+#resumeFilm{display:grid}
+#premiere:not(.showTools){cursor:none}
+#premiere button:hover{background:#261f37}
+@media(max-width:760px){#home .moreFilm{margin-top:12px;font-size:10px}}

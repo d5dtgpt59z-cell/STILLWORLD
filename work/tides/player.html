@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>STILLWORLD · The Road Home</title><link rel="icon" href="stillworld/Pip.webp">
+<style>*{box-sizing:border-box}body{margin:0;color:#ffdf9b;background:linear-gradient(#060b1c99,#08091dfa),url(stillworld/cover.webp) center/cover;min-height:100svh;display:grid;place-content:center;text-align:center;font:16px Georgia,serif}img{width:min(76vw,550px)}progress{display:block;accent-color:#f7cb79;width:72%;height:7px;margin:30px auto 16px}p{letter-spacing:1px}a{color:#fff1cd;padding:12px;font:14px Arial}</style></head>
+<body><main><img src="stillworld/logo.png" alt="Stillworld"><progress max="39430922" value="0"></progress><p role="status">Opening the mailbag…</p><a href="./">Back to the site</a><a href="STILLWORLD-First-Light.zip" download>Download for offline play</a></main>
+<script>
+(async()=>{
+const bar=document.querySelector('progress'),line=document.querySelector('p');
+try{
+ if(!window.DecompressionStream||!crypto.subtle)throw Error('Use a current browser or download the offline game.');
+ const res=await fetch('STILLWORLD-First-Light.zip');
+ if(!res.ok)throw Error('Game unavailable. Please try again.');
+ const reader=res.body.getReader(),zip=new Uint8Array(bar.max);
+ let offset=0;
+ while(true){
+  const {done,value}=await reader.read();if(done)break;
+  zip.set(value,offset);offset+=value.length;bar.value=offset;
+  line.textContent='Loading the game · '+Math.floor(offset*100/zip.length)+'%';
+ }
+ line.textContent='Preparing the first delivery…';
+ const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',zip)),b=>b.toString(16).padStart(2,'0')).join('');
+ if(offset!==zip.length||sum!=='f6e5b897dbbe8d3ecdc32090da1c6bb91c34e4e8f87456ada4abbca431c6232e')throw Error('The game download was incomplete. Refresh to retry.');
+ const h=new DataView(zip.buffer),start=30+h.getUint16(26,true)+h.getUint16(28,true);
+ const payload=new Blob([zip.subarray(start,start+h.getUint32(18,true))]);
+ const html=await new Response(payload.stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+ document.open();document.write(html);document.close();
+}catch(e){bar.hidden=true;line.textContent='Couldn’t start the game. Refresh or play offline.';console.error(e)}
+})();
+</script></body><script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508345'},{'dcenter':'p3'},{'cp_id':'10951826'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>*{margin:0;padding:0}canvas{display:block}</style></head><body>
+<canvas id="view" width="960" height="540"></canvas>
+<script src="../../../outputs/STILLWORLD-First-Light/type.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/actors.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/dialogue.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/towns.js"></script>
+<script>
+let im={},keys=new Set(),c=view.getContext("2d");
+const api={c,im,keys,reduced:false,target:()=>goals,label:id=>'Inspect '+id,use:id=>fired.push(id),step(){},flag:name=>false};
+let town,goals=[],fired=[];
+function reset(id='bay',spawn){goals=id==='bay'?['lighthouse','pip']:['mill','lift'];town=SliceTown(api,id,spawn);town.tick(.01);town.draw()}
+function animate(n,steps=true){
+ for(let i=0;i<n;i++){
+    town.tick(1/60); if(steps) town.draw()
+ }
+ town.draw();return town.state()
+}
+window.addEventListener('keydown',e=>{keys.add(e.code);if(!e.repeat)town.key(e.code)});
+window.addEventListener('keyup',e=>keys.delete(e.code));
+Promise.all(['bay','works','vennField','pipField'].map(async k=>{const i=im[k]=new Image(); i.src='../../../outputs/STILLWORLD-First-Light/assets/'+k+'.png';await i.decode()})).then(()=>{reset();window.ready=true});
+</script>
+</body></html>

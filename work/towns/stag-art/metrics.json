@@ -1,0 +1,61 @@
+{
+  "report": [
+    {
+      "who": "venn",
+      "dir": "N",
+      "width": 75,
+      "height": 95,
+      "mspf": "0.360"
+    },
+    {
+      "who": "venn",
+      "dir": "E",
+      "width": 108,
+      "height": 95,
+      "mspf": "0.333"
+    },
+    {
+      "who": "venn",
+      "dir": "S",
+      "width": 75,
+      "height": 93,
+      "mspf": "0.364"
+    },
+    {
+      "who": "venn",
+      "dir": "W",
+      "width": 108,
+      "height": 95,
+      "mspf": "0.310"
+    },
+    {
+      "who": "pip",
+      "dir": "N",
+      "width": 75,
+      "height": 95,
+      "mspf": "0.294"
+    },
+    {
+      "who": "pip",
+      "dir": "E",
+      "width": 108,
+      "height": 95,
+      "mspf": "0.307"
+    },
+    {
+      "who": "pip",
+      "dir": "S",
+      "width": 75,
+      "height": 89,
+      "mspf": "0.360"
+    },
+    {
+      "who": "pip",
+      "dir": "W",
+      "width": 108,
+      "height": 95,
+      "mspf": "0.300"
+    }
+  ],
+  "errors": []
+}

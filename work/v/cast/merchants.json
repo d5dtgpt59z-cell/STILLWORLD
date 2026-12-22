@@ -1,0 +1,26 @@
+{
+  "Kit": {
+    "frames": 32,
+    "unique": 32,
+    "aboveCounter": 32,
+    "bootPositions": 1
+  },
+  "Ivo": {
+    "frames": 32,
+    "unique": 31,
+    "aboveCounter": 31,
+    "bootPositions": 1
+  },
+  "Dad": {
+    "frames": 32,
+    "unique": 31,
+    "aboveCounter": 31,
+    "bootPositions": 1
+  },
+  "Mrs. Fenn": {
+    "frames": 32,
+    "unique": 17,
+    "aboveCounter": 17,
+    "bootPositions": 1
+  }
+}

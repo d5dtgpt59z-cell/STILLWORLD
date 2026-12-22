@@ -1,0 +1,11 @@
+{
+  "sha256": "fbd02822fbe93199b32dc0f5afc4792687d659bb8867cfa934cdd6a3e4cdc564",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "talk": true
+    }
+  ]
+}

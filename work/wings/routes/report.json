@@ -1,0 +1,211 @@
+{
+  "browser": "chromium",
+  "sha256": "c503f90360abf311fe7ee72dfa779a32e1b21f2cd9ca580fc03e5d272e81ba65",
+  "route": {
+    "foot": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "minimap-off": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": false
+    },
+    "fountain-market": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": "rill",
+      "cabin": false,
+      "compass": true
+    },
+    "atlas": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "foot-moving": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 231.34999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "mount-moving": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 236.59999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "landship-cabin": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "boat": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 251,
+      "y": 451.00000000000546,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "sea-patrol": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 121.64647907963081,
+      "y": 445.2783721281212,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "battle": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 81.22350379201544,
+      "y": 443.49036341815736,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "reward": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 81.22350379201544,
+      "y": 443.49036341815736,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "boat-resumed": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 81.22350379201544,
+      "y": 443.49036341815736,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "air-resumed": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 335.9899999999566,
+      "heading": -4.163336342344337e-17,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "flying-deck": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 279,
+      "heading": 0,
+      "near": "pilgrim",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "air": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 110.08999999999014,
+      "heading": -4.163336342344337e-17,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    }
+  },
+  "errors": [],
+  "version": "147.0.7727.15",
+  "battle": {
+    "encounter": "ray",
+    "commands": 3,
+    "reward": {
+      "xp": 14,
+      "coins": 4,
+      "old": 215,
+      "total": 229,
+      "level": 5,
+      "up": false,
+      "next": 310,
+      "base": 215,
+      "item": 61,
+      "name": "Prism lens II"
+    }
+  },
+  "flight": {
+    "cruise": 63.49999999999909,
+    "fast": 105.41000000001077,
+    "crossings": 2
+  },
+  "passed": true,
+  "ticks": 631
+}

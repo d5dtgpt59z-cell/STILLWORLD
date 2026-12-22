@@ -1,0 +1,116 @@
+// Upper markets and station platforms. Layout numbers use a 2:1 reference grid.
+// The art comes from the town the player just left, including on the local map.
+window.TownTerrace=function(variant,im){
+ 'use strict';
+ const W=1072,H=616,{sin,cos,PI,round}=Math;
+ const bank=variant==='sky'?'summit':variant;
+ const obstacles=[],lights=[],motifs=[],foreground=[];
+ let outline,stops,paint,row=0,scale=1.05;
+ function polygon(a,x,y){
+   let inside=false;
+   for(let i=0,j=a.length-2;i<a.length;j=i,i+=2){
+     if((a[i+1]>y)!==(a[j+1]>y)&&x<(a[j]-a[i])*(y-a[i+1])/(a[j+1]-a[i+1])+a[i])inside=!inside
+   }
+   return inside
+ }
+ function open(x,y){
+   x/=2;y/=2;
+   return polygon(outline,x,y)&&!obstacles.some(f=>f(x,y))
+ }
+ const oval=(x,y,w,h)=>obstacles.push((a,b)=>((a-x)/w)**2+((b-y)/h)**2<1);
+ const box=(x,y,w,h)=>obstacles.push((a,b)=>a>x&&a<x+w&&b>y&&b<y+h);
+ function cast(c,x,y,w,h,color){
+   c.save();c.translate(x,y);c.scale(w,h);
+   const glow=c.createRadialGradient(0,0,0,0,0,1);
+   glow.addColorStop(0,color);glow.addColorStop(1,color.slice(0,7)+'00');
+   c.fillStyle=glow;c.fillRect(-1,-1,2,2);c.restore()
+ }
+ function brush(c){
+   // Resolve the artwork once for this build of the map. Blend the ground
+   // only at joins. Masks follow the rooflines and the fronts of the stands.
+   const cache={};
+   function stamp(id,x,y,w,h,trim,mask,crop){
+     const key=id||bank,tag=key.includes('.');
+     const [art,u,v,sw,sh]=cache[key]||=(tag?TileStamps.rect(im,key):[im[key],0,0,im[key].width,im[key].height]);
+     const [a,b,d,e]=crop||[0,0,836,471],src=[art,u+a*sw/836,v+b*sh/471,d*sw/836,e*sh/471];
+     c.save();c.translate(x,y);if(w<0){c.scale(-1,1);w=-w}
+     if(mask){
+       c.beginPath();
+       for(let i=0;i<mask.length;i+=2)c.lineTo(mask[i],mask[i+1]);
+       c.closePath();c.clip()
+     }
+     if(trim){
+       const sheet=window.OffscreenCanvas?new window.OffscreenCanvas(2*w,2*h):window.document.createElement('canvas');
+       sheet.width=w*2;sheet.height=h*2;
+       const g=sheet.getContext('2d');g.scale(2,2);g.drawImage(...src,0,0,w,h);
+       const [L,T,R,B]=Array.isArray(trim)?trim:[trim,trim,trim,trim];
+       g.globalCompositeOperation='destination-in';
+       for(const [i,j,k,l,n] of [[0,0,L,0,L],[0,0,0,T,T],[w,0,w-R,0,R],[0,h,0,h-B,B]]){
+         if(!n)continue;
+         const fade=g.createLinearGradient(i,j,k,l);fade.addColorStop(0,'#0000');fade.addColorStop(1,'#000');
+         g.fillStyle=fade;g.fillRect(0,0,w,h)
+       }
+       c.drawImage(sheet,0,0,w,h);sheet.width=sheet.height=1
+     }else c.drawImage(...src,0,0,w,h);
+     c.restore()
+   }
+   const cut=(x,y,w,h,a,b,d,e,trim,mask,key)=>stamp(key,x,y,w,h,trim,mask,[a,b,d,e]);
+   const shadow=(x,y,w,h)=>cast(c,x,y,w,h,'#12093699');
+   const front=(x,y,w,h,below,mask)=>foreground.push([x,y,w,h,below,mask]);
+   return {stamp,cut,shadow,front}
+ }
+ if(variant==='rill'){
+   row=3;scale=1.01;
+   paint=({stamp,cut,shadow,front})=>{
+     // The bridge and the steps run on different axes. The covered stalls,
+     // spring, and orange trees divide the open space between them.
+     cut(0,0,W,H,0,0,836,471);
+     for(let j=0;j<4;j++)for(let i=0;i<4;i++){
+       const flip=(i+j)%2;
+       cut(71+i*218+(flip?274:0),121+j*98,flip?-274:274,141,310,174,181,102,23)
+     }
+     cut(0,0,578,271,0,0,519,245,[0,0,27,50]);
+     cut(512,0,560,347,334,0,502,315,[54,0,0,42]);
+     cut(401,0,138,198,364,0,125,161,[9,0,13,22]);
+     cut(477,0,326,185,474,248,326,185,0,[0,85,47,66,58,22,130,0,183,24,192,52,277,53,282,68,298,77,313,117,321,176,280,181,17,175]);
+     cut(0,157,208,136,324,193,161,87,[0,9,21,15]);
+     cut(0,200,266,180,304,174,181,102,[0,26,20,0]);
+     cut(143,218,245,197,304,174,181,102,37);
+     cut(0,309,242,121,173,185,207,100,[0,32,34,25]);
+     cut(0,162,123,239,0,12,95,194,[0,17,11,16]);
+     cut(20,139,100,81,33,111,85,73,10);
+     cut(391,0,127,190,353,0,118,171,[9,0,14,27]);
+
+     cut(695,268,227,131,331,170,172,108,[25,24,24,0]);
+     cut(805,278,267,217,749,210,87,81,[40,27,0,0]);
+     cut(747,248,198,120,530,163,190,102,[29,30,11,10]);
+     cut(706,248,166,116,314,185,181,79,[22,28,14,8]);
+     cut(910,224,162,217,735,208,101,107,[27,35,0,20]);
+     cut(908,243,52,113,711,216,87,99,16);
+     cut(484,164,285,65,318,185,189,67,[25,16,22,27]);
+     cut(333,384,344,232,286,186,220,96,27);
+     cut(318,368,366,248,252,250,264,222,[27,21,28,0]);
+     cut(0,355,W,261,0,241,836,230,0,[0,20,42,20,57,38,217,38,225,25,253,45,323,41,349,59,414,56,451,92,452,261,564,261,568,86,689,47,776,10,801,27,823,64,967,72,992,96,1072,108,1072,261,0,261]);
+
+
+
+
+     shadow(359,328,113,25);
+     stamp('rill.fountain',276,195,172,153,0,[0,83,26,77,32,62,69,43,67,27,76,22,79,8,93,4,96,20,105,27,103,45,142,68,147,81,167,83,172,124,148,131,122,141,54,141,26,128,5,124]);
+     front(281,204,157,127,291,[0,73,25,72,39,52,60,39,73,7,84,4,109,48,133,64,156,79,157,127,0,127]);
+     const tree=(x,y)=>{
+       shadow(x,y,86,23);
+       cut(x-66,y-106,130,112,155,277,111,119,0,[23,32,47,20,85,19,109,32,116,56,111,72,82,72,77,96,84,96,81,109,51,109,51,98,62,97,60,82,53,75,22,75,16,49]);
+       front(x-66,y-105,130,94,y-17,[26,34,45,19,81,19,108,34,118,70,76,75,76,93,54,93,54,73,23,72,18,49])
+     };
+     tree(645,354);
+     shadow(781,358,105,24);
+     cut(713,265,146,104,249,90,124,93,0,[13,17,92,16,114,47,105,48,105,58,133,66,131,90,118,98,27,101,27,81,10,70,8,36,4,29]);
+     front(713,265,146,95,312,[11,16,91,16,115,49,102,50,102,57,133,67,132,94,28,94,9,66]);
+   };
+   outline=[144,243,220,226,316,224,407,178,444,24,485,24,485,186,551,197,561,164,596,164,613,190,737,211,749,260,843,265,851,294,717,306,707,390,579,405,540,445,535,595,464,595,453,452,413,424,369,400,251,389,134,386,117,327];
+   oval(360,312,92,44);oval(644,338,42,27);box(718,316,136,53);
+   stops={west:[464,66,73,462,29],east:[498,561,78,498,591],door:[578,179,69,580,100],local:[686,269,71,686,208],find:[640,378,71,652,305],look:[359,375,72,361,263]};
+   lights.push([138,122,'#ffe896'],[362,267,'#5cffff'],[606,112,'#ffa535']);
+   motifs.push([360,286,39,11],[981,275,56,38],[916,90,74,59])
+ }

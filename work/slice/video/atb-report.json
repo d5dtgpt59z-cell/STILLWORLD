@@ -1,0 +1,37 @@
+{
+  "fps": 20,
+  "routeTicks": 217,
+  "frames": 206,
+  "seconds": 10.3,
+  "clips": [
+    {
+      "name": "Approach",
+      "startTick": 1,
+      "firstFrame": 0,
+      "endTick": 41,
+      "frames": 40
+    },
+    {
+      "name": "Commit",
+      "startTick": 51,
+      "firstFrame": 40,
+      "endTick": 217,
+      "frames": 166
+    }
+  ],
+  "routeHash": "f94c6759f4d527a952381a947337920cc9ec3f78a625c972a137cb7a918e18cd",
+  "htmlHash": "f030f129adf03790db57a05908fbe7d83f53515854840f3e2345c9f359fea487",
+  "chromium": "147.0.7727.15",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "20/1",
+      "duration": "10.300000",
+      "nb_frames": "206"
+    }
+  ],
+  "videoHash": "62574bc8d940ef6164cc639ad5bce382ce6568fb26e61e998a67902c6b3f6ade"
+}

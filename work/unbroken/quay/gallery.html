@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#18182c"><canvas id="sheet" width="1920" height="1280"></canvas>
+<script src="three.min.js"></script><script src="townsfolk.js"></script><script src="cast.js"></script><script src="market.js"></script><script>
+const T=THREE,draw=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true}),pen=sheet.getContext('2d'),cam=new T.OrthographicCamera(-.47,.47,.47,-.47,.01,12);
+draw.setSize(900,900);draw.outputColorSpace=T.SRGBColorSpace;
+cam.position.set(0,1.596,4);
+let geometry=[];
+for(const [id,p] of townsfolk.entries()){
+ const scene=new T.Scene(),model=buildMarket(scene,{id,angle:(1-id%3)*.39});
+ geometry.push(model.geometry(id+2));
+ const key=new T.DirectionalLight(0xffe2b8,1.66),rim=new T.DirectionalLight(0xff9d52,2.1);
+ key.position.set(-3,4,5);rim.position.set(4,1,-2);
+ scene.add(new T.HemisphereLight(0xfff3ee,0xa788be,1.27),key,rim)
+ draw.render(scene,cam);pen.save();pen.translate(id%3*640,Math.floor(id/3)*640);
+ const grad=pen.createRadialGradient(320,260,0,320,260,455);grad.addColorStop(0,'#55767d');grad.addColorStop(1,'#141930');pen.fillStyle=grad;pen.fillRect(0,0,640,640);pen.drawImage(draw.domElement,0,0,640,640);pen.restore()
+}
+function obj(id){
+ const g=geometry[id],a=g.attributes;let s='o '+townsfolk[id].name+'\n';
+ for(let [key,attr] of [['v',a.position],['vt',a.uv],['vn',a.normal]])for(let i=0;i<attr.array.length;i+=attr.itemSize)s+=key+' '+Array.from(attr.array.slice(i,i+attr.itemSize)).map(n=>n.toFixed(6)).join(' ')+'\n'
+ for(let i=0;i<g.index.count;i+=3)s+='f '+Array.from(g.index.array.slice(i,i+3)).map(v=>[v+1,v+1,v+1].join('/')).join(' ')+'\n'
+ return s
+}
+</script>

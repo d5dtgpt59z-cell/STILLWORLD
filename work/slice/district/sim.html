@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0;padding:0}canvas{display:block}</style></head><body>
+<canvas id="view" width="960" height="540"></canvas>
+<script src="../../../outputs/STILLWORLD-First-Light/type.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/actors.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/dialogue.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/journey.js"></script>
+<script>
+let im={},keys=new Set(),c=view.getContext('2d'),road,flags,done;
+const api={c,im,keys,reduced:false,zoom:1,flag:n=>flags.has(n),mark:n=>flags.add(n),ok:k=>k==='KeyE',step(){},say:(v,cb)=>cb(),tip(){},done:()=>{done=true}};
+function begin(id,z){api.zoom=z;flags=new Set();done=false;road=Journey(api,id);render()}
+function render(){let calls=0;road.draw(false,(h,x,y,z)=>{calls++;if (!c.getTransform().isIdentity)throw Error('Context not identity')});if(calls!==1)throw Error('Callback count');return {...road.state(),done}}
+function move(n){for(let i=0;i<n;i++){road.tick(.05);if(i%10===1)render()}return render()}
+window.addEventListener('keydown',e=>{keys.add(e.code);if(!e.repeat)road.key(e.code)});
+window.addEventListener('keyup',e=>keys.delete(e.code));
+Promise.all(['district','vennField'].map(async k=>{const i=im[k]=new Image(); i.src='../../../outputs/STILLWORLD-First-Light/assets/'+k+'.png';await i.decode()})).then(()=>{window.ready=true});
+</script>
+</body></html>

@@ -1,0 +1,41 @@
+<html><base href="../../outputs/STILLWORLD-First-Light/"><body style="margin:0">
+<canvas id="view" width="960" height="540"></canvas>
+<script src="type.js"></script><script src="actors.js"></script><script src="dialogue.js"></script><script src="living.js"></script><script src="trail.js"></script><script src="journey.js"></script><script src="roaming.js"></script>
+<script>
+window.LivingScene ||= ()=>({paint(){}});const im={},c=document.getElementById("view").getContext("2d"),keys=new Set();let scene,wild,walk;
+const loaded=Promise.all(['district','vennField','sableTrail','sableField','pipField','rayField','coffinField','parasolField'].map(async name=>{let i=new Image();i.src='assets/'+name+'.png';await i.decode();im[name]=i;}))
+function start(id,passed=false,z=2,reduced=false){
+ const api={im,c,keys,reduced,zoom:z,step(){},fx(){},flag(k){return k==='joined'?id!=='coast':k===id+'Stop'?passed:false}};
+ scene=Journey(api,id);wild=id==='coast'?null:Roadlife(api,id,1);wild?.tick(0,scene.state());scene.draw(false,wild?.draw)
+}
+function tick(command,n,run=true,draw=true){
+ keys.clear();if(run)keys.add('ShiftLeft');
+ for(let k of command)keys.add('Key'+k);
+ for(let i=0;i<n;i++){scene.tick(1/60);wild?.tick(1/60,scene.state());if(draw)scene.draw(false,wild?.draw)}
+ return scene.state()
+}
+function isolate(dir,run){
+ const hero={who:'venn',x:480,y:310,distance:0,stride:0,dir,idle:0,speed:0,run:false,time:0};
+ const api={c,im,flag:()=>true,reduced:false};
+ const crew=TravelParty(api,'north',hero,false,(x,y)=>({x,y}));
+ const strip=document.createElement('canvas');strip.width=8*100;strip.height=3*100;
+ const mask=strip.getContext('2d');mask.imageSmoothingEnabled=false;
+ const [x,y]={W:[-1,0],E:[1,0],N:[0,-1],S:[0,1]}[dir]
+ const step=(run?130:72)/60;hero.run=run;hero.speed=run?130:72;
+ const arr=[];let pos=0;
+ for(let f=0;f<360;f++){
+    hero.x+=x*step;hero.y+=y*step;hero.time+=1/60;hero.distance+=step;hero.stride+=step/(run?40.5:31.5);
+    crew.tick(1/60,x*step,y*step)
+    if(f<160||pos>7||((f-160)%(run?4:6)))continue;
+    const cached=c.drawImage.bind(c);
+    c.fillStyle='#37374c';c.fillRect(0,0,960,540);crew.draw(Math.round(hero.x-480),Math.round(hero.y-280),1);
+    const offsets=run?[0,71,132]:[0,66,126];
+    for(let i=0;i<3;i++){
+      const off=i?i===1?-26:26:0;
+      mask.drawImage(c.canvas,480-x*offsets[i]+off*Math.abs(y)-55,280-y*offsets[i]-1+(i?i===1?-4:4:0)-102,110,110,pos*100,i*100,100,100)
+    }
+    pos++
+ }
+ c.drawImage(strip,0,0)
+}
+</script>

@@ -1,0 +1,530 @@
+{
+  "noll": {
+    "count": 8,
+    "unique": 8,
+    "rows": [
+      {
+        "distinct": 4,
+        "bounds": [
+          32,
+          52,
+          123,
+          133
+        ]
+      },
+      {
+        "distinct": 4,
+        "bounds": [
+          35,
+          50,
+          138,
+          133
+        ]
+      }
+    ]
+  },
+  "nollP": {
+    "count": 6,
+    "unique": 6,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          8,
+          13,
+          312,
+          319
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          5,
+          5,
+          315,
+          319
+        ]
+      }
+    ]
+  },
+  "nollField": {
+    "count": 12,
+    "unique": 12,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          19,
+          35,
+          78,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          15,
+          32,
+          74,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          20,
+          34,
+          78,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          22,
+          32,
+          81,
+          89
+        ]
+      }
+    ]
+  },
+  "nollMotion": {
+    "count": 143,
+    "unique": 116,
+    "rows": [
+      {
+        "distinct": 12,
+        "bounds": [
+          57,
+          76,
+          135,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          57,
+          74,
+          135,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          56,
+          77,
+          135,
+          160
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          56,
+          78,
+          136,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          37,
+          76,
+          154,
+          157
+        ]
+      },
+      {
+        "distinct": 10,
+        "bounds": [
+          57,
+          76,
+          154,
+          157
+        ]
+      },
+      {
+        "distinct": 9,
+        "bounds": [
+          48,
+          76,
+          154,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          57,
+          73,
+          154,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          43,
+          74,
+          153,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          52,
+          77,
+          153,
+          158
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          45,
+          70,
+          142,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          48,
+          65,
+          143,
+          157
+        ]
+      }
+    ]
+  },
+  "noll0": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          3,
+          6,
+          124,
+          127
+        ]
+      }
+    ]
+  },
+  "noll1": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          2,
+          12,
+          126,
+          127
+        ]
+      }
+    ]
+  },
+  "noll2": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          4,
+          6,
+          123,
+          127
+        ]
+      }
+    ]
+  },
+  "noll3": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          3,
+          5,
+          124,
+          127
+        ]
+      }
+    ]
+  },
+  "hush": {
+    "count": 8,
+    "unique": 8,
+    "rows": [
+      {
+        "distinct": 4,
+        "bounds": [
+          22,
+          19,
+          138,
+          133
+        ]
+      },
+      {
+        "distinct": 4,
+        "bounds": [
+          3,
+          12,
+          143,
+          133
+        ]
+      }
+    ]
+  },
+  "hushP": {
+    "count": 6,
+    "unique": 6,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          6,
+          15,
+          313,
+          319
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          3,
+          9,
+          316,
+          319
+        ]
+      }
+    ]
+  },
+  "hushField": {
+    "count": 12,
+    "unique": 12,
+    "rows": [
+      {
+        "distinct": 3,
+        "bounds": [
+          25,
+          8,
+          69,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          21,
+          8,
+          75,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          27,
+          8,
+          69,
+          89
+        ]
+      },
+      {
+        "distinct": 3,
+        "bounds": [
+          21,
+          8,
+          75,
+          89
+        ]
+      }
+    ]
+  },
+  "hushMotion": {
+    "count": 143,
+    "unique": 117,
+    "rows": [
+      {
+        "distinct": 12,
+        "bounds": [
+          54,
+          43,
+          139,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          53,
+          42,
+          139,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          49,
+          44,
+          143,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          50,
+          48,
+          141,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          18,
+          43,
+          152,
+          157
+        ]
+      },
+      {
+        "distinct": 10,
+        "bounds": [
+          24,
+          43,
+          150,
+          157
+        ]
+      },
+      {
+        "distinct": 10,
+        "bounds": [
+          19,
+          40,
+          172,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          37,
+          35,
+          142,
+          157
+        ]
+      },
+      {
+        "distinct": 12,
+        "bounds": [
+          37,
+          42,
+          161,
+          158
+        ]
+      },
+      {
+        "distinct": 10,
+        "bounds": [
+          37,
+          44,
+          154,
+          161
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          52,
+          35,
+          150,
+          157
+        ]
+      },
+      {
+        "distinct": 11,
+        "bounds": [
+          58,
+          35,
+          133,
+          157
+        ]
+      }
+    ]
+  },
+  "hush0": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          5,
+          6,
+          122,
+          127
+        ]
+      }
+    ]
+  },
+  "hush1": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          6,
+          8,
+          122,
+          127
+        ]
+      }
+    ]
+  },
+  "hush2": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          3,
+          9,
+          124,
+          127
+        ]
+      }
+    ]
+  },
+  "hush3": {
+    "count": 1,
+    "unique": 1,
+    "rows": [
+      {
+        "distinct": 1,
+        "bounds": [
+          2,
+          9,
+          125,
+          127
+        ]
+      }
+    ]
+  }
+}

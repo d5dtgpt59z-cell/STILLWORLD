@@ -1,0 +1,41 @@
+<!DOCTYPE html><meta charset=UTF-8><base href="../../../outputs/STILLWORLD-First-Light/">
+<style>body{margin:0}</style>
+<canvas width="960" height="540"></canvas>
+<script src="type.js"></script>
+<script src="actors.js"></script>
+<script src="combat/sound.js"></script>
+<script src="combat/icons.js"></script>
+<script src="combat/paint.js"></script>
+<script src="combat/field.js"></script>
+<script src="combat/battle.js"></script>
+<script src="combat/scene.js"></script>
+<script src="combat/hud.js"></script>
+<script src="encounter.js"></script>
+<script src="../STILLWORLD-Battle-System/assets.js"></script>
+<script>
+let c=document.querySelector('canvas').getContext('2d'),im={},sound=BattleSound(), keys=new Set(), game, saved=[], done=[];
+let api={c,im,sound,keys,reduced:false,mode:'wait',mute:false,save(r){saved.push(r)},done(r){done.push(r);if(keys.size)throw Error('held key escaped')}};
+function begin(id,clear){
+  game?.destroy();keys.clear();saved=[];done=[];game=SliceEncounter(api,id,clear);return tick()
+}
+function state(){return {...game.state(),goal:game.goal(),keys:[...keys],saved,done}}
+function tick(n=0,stop=false){
+   for(let j=0;j<n;++j){
+     game.tick(.05);
+     if(stop&&['command','win','loss','exit'].includes(game.state().state))break
+   }
+   game.draw();return state()
+}
+addEventListener('keydown',e=>{
+  if(e.repeat)return;
+  e.preventDefault();keys.add(e.code);sound.unlock();
+  if(e.code==='KeyT')api.mode=api.mode==='wait'?'active':'wait'
+  else if(e.code==='KeyH')game.pause(game.state().state!=='paused')
+  else game.key(e.code)
+});
+addEventListener('keyup',e=>keys.delete(e.code));
+for(let k of ['coffin','parasol','ray','meadow'])Illustrations[k]='assets/'+k+'.png';
+Promise.all(Object.entries(Illustrations).map(async ([k,p])=>{
+  const img=new Image();img.src=p;await img.decode();im[k]=img
+})).then(()=>{begin('bridge');window.ready=true})
+</script>

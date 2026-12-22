@@ -1,0 +1,142 @@
+{
+  "browser": "chromium",
+  "sha256": "5a30fd985bc86b084f7e2374be75c0418583ca87a2c71598de9dcf571bbeb98a",
+  "route": {
+    "foot": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "minimap-off": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": false
+    },
+    "fountain-market": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": "rill",
+      "cabin": false,
+      "compass": true
+    },
+    "atlas": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "foot-moving": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 231.34999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "mount-moving": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 236.59999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "landship-cabin": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "boat": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 251,
+      "y": 451.00000000000546,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "sea-patrol": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 245.61026996165128,
+      "y": 450.76159883867695,
+      "heading": -1.5265926535897951,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "battle": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": -39.423678805364034,
+      "y": 410.0655346953263,
+      "heading": -0.9565926535897941,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "first-flight": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 279,
+      "heading": 0,
+      "near": "pilgrim",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    }
+  },
+  "errors": [],
+  "version": "147.0.7727.15",
+  "passed": true,
+  "ticks": 520
+}

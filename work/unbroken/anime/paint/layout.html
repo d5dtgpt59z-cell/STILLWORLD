@@ -1,0 +1,31 @@
+<body style="margin:0"><canvas width="2400" height="1200"></canvas><script>
+const ctx=document.querySelector('canvas').getContext('2d'),art={};
+const images={face:'venn mantle cowl comb back flight curl temple ember glint fringe look speech',friends:'sable sable-low sable-high sable-light sable-wisp pendant pip wing escapement pipEyes pipMouth sableEyes sableMouth',plates:'town veil sun'}
+window.build=async()=>{
+await Promise.all(Object.entries(images).flatMap(([dir,files])=>files.split(' ').map(n=>{let pic=art[n]=new Image;pic.src='../../../../outputs/STILLWORLD-First-Light/theater/'+dir+'/'+n+'.png';return pic.decode()})))
+const c=ctx;c.scale(1.5,1.5)
+function stamp(n,x=0,y=0,w,h){c.drawImage(art[n],x,y,w||art[n].width,h||art[n].height)}
+function cel(n,x,y,w,h,k=0){c.drawImage(art[n],k*w,0,w,h,x,y,w,h)}
+function light(x,y,r,color,power){
+ c.save();c.globalCompositeOperation='screen';c.globalAlpha=power;let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(.35,color+'65');g.addColorStop(1,color+'00');c.fillStyle=g;c.fillRect(x-r,y-r,r*2,r*2);c.restore()
+}
+function actor(x,y,k,draw){
+ let l=document.createElement('canvas');l.width=1040;l.height=1050;let b=l.getContext('2d');b.scale(2,2)
+ c.save();c.translate(x,y);c.scale(k,k);draw();c.restore()
+}
+c.save();c.filter='blur(3px)';stamp('town',-942,-7,2580,1451);c.restore()
+light(816,220,360,'#ff8833',.38)
+actor(-179,-62,1.90,()=>{
+stamp('cowl',315,346);stamp('venn');cel('look',244,126,188,120);cel('speech',292,288,100,60)
+for(const [n,x,y] of [['back',0,220],['comb',0,106],['flight',0,41],['curl',175,124],['temple',222,88],['ember',403,136],['glint',400,92],['fringe',281,42],['mantle',0,321]])stamp(n,x,y)
+})
+actor(837,-31,2.03,()=>{
+ stamp('sable');cel('sableEyes',176,128,133,65);cel('sableMouth',183,216,57,47)
+ for(let [n,x,y] of [['low',50,203],['high',53,90],['light',37,124],['wisp',259,145]])stamp('sable-'+n,x,y)
+ stamp('pendant',330,236)
+})
+actor(575,387,1.46,()=>{
+ stamp('wing',0,162);stamp('pip');stamp('escapement',83,133);cel('pipEyes',155,98,120,79);cel('pipMouth',210,169,51,34)
+})
+}
+</script>

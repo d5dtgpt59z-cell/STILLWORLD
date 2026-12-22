@@ -1,0 +1,123 @@
+{
+  "sha256": "b4cd03e92579c8c3b11cf3a1eea084da5f84364e9383030da56866fe9c36a854",
+  "chapter": 5,
+  "bypass": true,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "webkit",
+      "errors": [],
+      "passed": true,
+      "seconds": 113.5,
+      "words": 1558,
+      "chapters": [
+        {
+          "chapter": 5,
+          "seconds": 113.25,
+          "words": 1558,
+          "coins": 305,
+          "fights": [],
+          "visits": [
+            "noll",
+            "crate",
+            "store",
+            "kit",
+            "bottle",
+            "hose",
+            "out",
+            "lunch",
+            "dock",
+            "winchLock",
+            "winchLock",
+            "old",
+            "chain",
+            "bell",
+            "blue",
+            "red",
+            "chest",
+            "spool",
+            "up",
+            "pier",
+            "coach"
+          ],
+          "decision": "owner",
+          "selected": false
+        }
+      ],
+      "fights": {},
+      "coins": 305,
+      "completed": true,
+      "reload": true,
+      "reloads": 3,
+      "transfers": [],
+      "purchases": [
+        {
+          "chapter": 5,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 175,
+          "coins": 215
+        }
+      ],
+      "slot": 5
+    },
+    {
+      "browser": "firefox",
+      "errors": [],
+      "passed": true,
+      "seconds": 113.5,
+      "words": 1558,
+      "chapters": [
+        {
+          "chapter": 5,
+          "seconds": 113.25,
+          "words": 1558,
+          "coins": 305,
+          "fights": [],
+          "visits": [
+            "noll",
+            "crate",
+            "store",
+            "kit",
+            "bottle",
+            "hose",
+            "out",
+            "lunch",
+            "dock",
+            "winchLock",
+            "winchLock",
+            "old",
+            "chain",
+            "bell",
+            "blue",
+            "red",
+            "chest",
+            "spool",
+            "up",
+            "pier",
+            "coach"
+          ],
+          "decision": "owner",
+          "selected": false
+        }
+      ],
+      "fights": {},
+      "coins": 305,
+      "completed": true,
+      "reload": true,
+      "reloads": 3,
+      "transfers": [],
+      "purchases": [
+        {
+          "chapter": 5,
+          "merchant": "kit",
+          "traveler": "noll",
+          "price": 175,
+          "coins": 215
+        }
+      ],
+      "slot": 5
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sha256": "b4cd03e92579c8c3b11cf3a1eea084da5f84364e9383030da56866fe9c36a854",
+  "chapter": 4,
+  "bypass": true,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 126.9,
+      "words": 2009,
+      "fights": {},
+      "completed": true,
+      "coins": 225,
+      "stay": false,
+      "reload": true,
+      "slot": 4,
+      "transfers": [
+        {
+          "chapter": 5,
+          "slot": 4,
+          "coins": 315,
+          "choice": "voice",
+          "selected": false,
+          "reply": "I kept drawing till the light went out."
+        }
+      ],
+      "arrival": "quay",
+      "arrivalCoins": 315,
+      "reply": "I kept drawing till the light went out."
+    }
+  ]
+}

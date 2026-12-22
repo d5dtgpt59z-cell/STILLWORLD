@@ -1,0 +1,49 @@
+  // These short one-shots are cached once. Separate a strike's transient,
+  // pitched body and texture so the same gesture can land on different materials.
+  function foley() {
+    let seed=2397;
+    const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/2147483648)-1;
+    // Several bands of one fixed noise source, sampled in lockstep.
+    let mid=0,low=0,sub=0;
+    const air=sample(.9,t=>{
+      const n=rand();mid+=.54*(n-mid);low+=.136*(mid-low);sub+=.036*(low-sub);
+      return (low-sub)*1.9;
+    });
+    const fiber=sample(.48,t=>{
+      const n=rand();mid+=.48*(n-mid);low+=.11*(mid-low);
+      return .75*(mid-low)+.32*(n-mid);
+    });
+    const thud=sample(.56,t=>{
+      const x=tau*(69*t+1.23*(1-exp(-134*t))+.62*(1-exp(-19*t)));
+      return (.77*sin(x)+.18*sin(x*2.14))*exp(-9*t)+.37*rand()*exp(-165*t)
+    });
+    const crack=sample(.31,t=>{
+      const x=tau*255*t+2.6*(1-exp(-146*t));
+      return .32*sin(x)*exp(-37*t)+.38*rand()*exp(-32*t)+.26*rand()*exp(-130*t)
+    });
+    const rumble=sample(1.2,t=>{
+      const n=rand(); low+=.058*(n-low);sub+=.015*(low-sub);
+      return (low-sub)*2.6+.18*sin(tau*46*t+2.2*sin(32*t))
+    });
+    const crackle=sample(.81,t=>{
+      const v=sin(61*t+4.3*sin(347*t))*sin(177*t);
+      return rand()*(.13+.86*v**6)
+    });
+    const chime=sample(1.42,t=>{
+      const x=tau*440*t;
+      return .49*sin(x)*exp(-4*t)+.22*sin(x*2.004)*exp(-6*t)
+        +.12*sin(x*3.99)*exp(-9*t)+.13*sin(x*5.306)*exp(-14*t)
+    });
+    const plate=sample(.95,t=>{
+      const x=tau*250*t;
+      return .31*sin(x)*exp(-7*t)+.28*sin(2.87*x)*exp(-11*t)
+        +.14*sin(x*4.92)*exp(-18*t)+.1*sin(x*7.815)*exp(-14*t)
+        +.28*rand()*exp(-92*t)
+    });
+    const whistle=sample(1,t=>{
+      const x=tau*440*t+.088*sin(39*t);
+      return .47*sin(x)+.13*sin(x*2+.4*sin(6*t))+.035*rand()
+    });
+    const bubble=sample(.14,t=>sin(tau*(343*t+1900*t*t))*.8*exp(-25*t));
+    return {air,fiber,thud,crack,rumble,crackle,chime,plate,whistle,bubble}
+  }

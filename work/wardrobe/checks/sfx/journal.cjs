@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('node:assert/strict');
+const root='../../../../outputs/STILLWORLD-First-Light';
+const {TrailGrowth:G}=require(root+'/combat/growth.js');
+const heard=[], events=[];
+global.window={GameEffects:{play(k){heard.push(k)}}};
+global.TrailGrowth=G;global.BellPaint=()=>({});
+require(root+'/combat/party.js');
+let writes=0;
+const book=window.PartyPage(null,null,()=>writes++);
+const party=G.restore();
+assert(G.beginChapter(party));assert(G.recruit(party));
+const k=(input,expected,stay=true)=>{
+ const key=input.length===1?'Key'+input:input;
+ heard.length=0;
+ const before=writes;
+ assert.equal(book.key(key,party),stay,input);
+ assert.deepEqual(heard,expected?[expected]:[],input);
+ events.push([key,book.state().mode,heard[0],writes-before]);
+};
+book.open(false,'shop');
+k('D','cursor');k('E','reject');k('A','cursor');
+k('E','accept');k('Tab',null);k('Digit2',null);k('X','back');
+k('Tab','cursor');k('E','accept');k('E','coin');
+assert.equal(party.coins,25);
+k('E','reject');k('Tab','cursor');k('E','reject');
+k('S','cursor');k('E','reject');assert.equal(party.coins,25);
+k('D','cursor');k('E','reject');k('Digit2','page');k('E','accept');k('W','cursor');k('E','equip');k('X','back');
+k('E','accept');k('E','coin');assert.equal(party.coins,45);
+k('X',null,false);
+book.open(false);k('Digit3','page');k('D','cursor');k('E','equip');
+k('Digit1','page');k('S','cursor');k('E','reject');k('W','cursor');k('E','pickup');k('D','cursor');k('E','reject');k('A','cursor');k('E','back');
+k('W','cursor');k('E','accept');k('S','cursor');k('E','equip');
+k('Tab','page');k('E','accept');k('S','cursor');k('E','equip');
+book.open(true);k('E','reject');k('Digit3','page');k('E','reject');k('Digit2','page');k('E','reject');
+k('X',null,false);
+assert.equal(writes,8);
+console.log(JSON.stringify({writes,events},null,2))

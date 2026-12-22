@@ -1,0 +1,55 @@
+{
+  "sha256": "0ba482a95d53fc1978d88ca3518ac2b64222920d98ace66c3f87a32b88a61b16",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "clippedDisplay": true,
+      "ending": true,
+      "slot": 15,
+      "elapsed": 301.9500000000344,
+      "receipts": {
+        "archive": "archive"
+      },
+      "reloads": 5,
+      "visits": [
+        "lostLetter",
+        "stairs",
+        "ferry",
+        "shop",
+        "kit",
+        "supper",
+        "out",
+        "bell",
+        "gate",
+        "circuit",
+        "circuit",
+        "tools",
+        "glass",
+        "rope",
+        "turn",
+        "down",
+        "pencil",
+        "chair",
+        "lantern",
+        "garden",
+        "baker",
+        "survey",
+        "arch",
+        "stone",
+        "call",
+        "back",
+        "reed",
+        "clerk",
+        "bill",
+        "tea",
+        "billfold",
+        "boots",
+        "meal",
+        "bill",
+        "window"
+      ]
+    }
+  ]
+}

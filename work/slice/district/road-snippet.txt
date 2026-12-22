@@ -1,0 +1,27 @@
+    def road(self, name):
+        self.enter(name)
+        self.dialogue()
+        seq = {
+          'coast': ['a98 wa7 a44','a49'],
+          'east': ['s30 as40 s12 sd15 d38 sd13 d38 sd10 d48','w19 aw23 w62 d39 sd13 d75'],
+          'north': ['a78 aw13 a40 w36','w24 aw19 a18']
+        }
+        for i, goal in enumerate(('stop','end')):
+            for part in seq[name][i].split():
+                held = part.rstrip('0123456789')
+                ticks = int(part[len(held):])
+                for k in held:
+                    self.input('down', k)
+                if name=='coast' and part=='a98':
+                    self.clip('West road')
+                    self.wait(39)
+                    self.shot('road')
+                    self.clip()
+                    ticks -= 39
+                self.wait(ticks)
+                for k in held:
+                    self.input('up', k)
+            self.check(self.d.get('near')==goal, 'Missed '+name+' '+goal)
+            self.tap()
+            if goal=='stop':
+                self.dialogue()

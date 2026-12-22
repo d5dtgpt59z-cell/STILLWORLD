@@ -1,0 +1,442 @@
+[
+ {
+  "stage": "ridge",
+  "speaker": "Venn",
+  "line": "The bell should have rung by now.\nI could always hear it from here."
+ },
+ {
+  "stage": "ridge",
+  "speaker": "Venn",
+  "line": "We used to race it. From this post to the bridge\nbefore the sixth chime."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "The bell should have rung by now.\nI could always hear it from here."
+ },
+ {
+  "stage": "ridge",
+  "speaker": "Venn",
+  "line": "Where is everyone?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "The bell should have rung by now.\nI could always hear it from here."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "The bell should have rung by now.\nI could always hear it from here."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "Wait. You know this place?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "I grew up here.\nWho are you?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "Sable. I draw maps.\nOr I used to."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "I drew this one this morning.\nShow me where you lived."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "I only beat the bell once.\nAnd I started halfway down the hill."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "The clock ran seven minutes fast.\nWe set our watches by it anyway."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "There. The blue door.\nThat’s my window above it."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "Keep your eyes on that window."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "How did you do that?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "Venn, I put the pen away\nthree miles ago."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "I never told you my name."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "It’s here, under the window.\nVenn. Mill Lane."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "That’s Dad’s handwriting."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "Let me see your hand."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "What for?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "I thought you’d written it while\nI was looking away."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "No ink. Look for yourself."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "There were people here this morning.\nI bought a pear by the bridge."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "You saw them? Did you go up to the tower?"
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "No. I was mapping the ferry landings.\nI got as far as the fruit stall."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "The ferry. If anybody got out,\nthey’d be across at Lantern Bay."
+ },
+ {
+  "stage": "ridge",
+  "speaker": null,
+  "line": "There’s a path west of here.\nHelp me fold this."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Venn",
+  "line": "The wall used to be higher."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Sable",
+  "line": "These stones come up to my shoulder."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Venn",
+  "line": "I used to need a leg up to steal the pears."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Sable",
+  "line": "Would it help if I turned around?"
+ },
+ {
+  "stage": "coast",
+  "speaker": "Venn",
+  "line": "You said you bought one this morning. Have you still got it?"
+ },
+ {
+  "stage": "coast",
+  "speaker": "Sable",
+  "line": "Half of it. Here."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Venn",
+  "line": "It tastes the same."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Sable",
+  "line": "I’ve been carrying that pear for three miles. I keep checking to see\nif it’s still there."
+ },
+ {
+  "stage": "coast",
+  "speaker": "Venn",
+  "line": "Do me a favor. Keep the seeds."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "The pier’s empty. The ferry usually ties up on the right."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "I can see the pilot’s log hanging from the last post."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "And somebody’s sorting mail under those little bells. Maybe they\nsaw who got off."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Larkwell?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "How did you know?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "I ask everyone. You’re my first yes."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Pip. Redpost night delivery. I’m looking for the man who rings the\nbell in Larkwell."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "My dad. What’s happened?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "I have a letter for him. I tried his house on Mill Lane this morning."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "How far did you get?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Fourth house on the right. That’s where the front step should have\nbeen."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "I stepped up anyway. Fell on my face."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Do you know what time that was?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Ten past nine. I filed a report about the step."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "I left the fruit stall at nine. I’d have heard the place come down."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "Show me the letter."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "I’m afraid I can only show you the envelope."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "That’s my writing."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Then perhaps you can tell me where to deliver it."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Last night’s ferry carried twelve passengers. All twelve got off\nhere."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "Any names?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Two families from the coast. Three mill hands. A woman with a\ncrate of chickens."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Here’s the pilot’s entry for this morning. “Turned back. Could see\nthe slip. Couldn’t find the town.”"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "So nobody came across this morning."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "The pilot drew a little boat in the margin. See the envelope on the\nsail?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "That’s the skiff below the steps. She only carries mail."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "The mail skiff. Dad taught me to row in this thing."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Mind your sleeve. There’s black grease on the gunwale."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "It’s under the seat, too. Here, pull this end."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "A mail pouch. Empty except for a brass ticket."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "“Bell Bridge. East arch. Last collection held.”"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "There’s a tiny clock set into the brass. Both hands have snapped\noff."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "It’s a claim ticket. The arch has a box for letters that miss the\nboat."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "Let’s have a look at that ticket. Oh, good. The night mail is still in\nthe arch."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "Can you open it?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "With this, yes. If we can find the time of the last collection."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "The schedule says six."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "It says “when the tower strikes six.” The box records the exact\nminute it hears the bell, by the harbor clock."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "The keeper tapes the bells. He once made me listen to an entire\nafternoon in Rillport."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "Where does he keep the tapes?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Sable",
+  "line": "Up in the lighthouse, past the sorting shed. Come on."
+ },
+ {
+  "stage": "bay",
+  "speaker": "Pip",
+  "line": "I’ll watch the post. If anyone comes asking for you, what do I tell\nthem?"
+ },
+ {
+  "stage": "bay",
+  "speaker": "Venn",
+  "line": "Tell them I’m on my way home."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Sable",
+  "line": "The lighthouse keeper collected recordings\nfrom every bell tower on the ferry route."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Venn",
+  "line": "Any from Larkwell?"
+ },
+ {
+  "stage": "tide",
+  "speaker": "Sable",
+  "line": "One. From the night before the town vanished.\nHe marked the time of the last ferry."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Sable",
+  "line": "Listen to what he wrote.\n“Six o’clock, Lantern Bay time. No bell.”"
+ },
+ {
+  "stage": "tide",
+  "speaker": "Venn",
+  "line": "The ferries ran on lighthouse time.\nOur clock was seven minutes fast."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Venn",
+  "line": "Dad set it that way. When we heard the bell,\nwe still had time to run."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Sable",
+  "line": "Then the keeper listened too late."
+ },
+ {
+  "stage": "tide",
+  "speaker": "Sable",
+  "line": "Set the dial to the minute your bell rang,\nby Lantern Bay time. The red rope plays it back."
+ }
+]

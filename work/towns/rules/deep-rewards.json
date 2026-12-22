@@ -1,0 +1,207 @@
+{
+  "orders": 336,
+  "reloads": 1717,
+  "rejected": 1652,
+  "encounters": [
+    {
+      "chapter": 2,
+      "kind": "deep2",
+      "enemies": [
+        "parasol",
+        "lacewing"
+      ],
+      "commands": 8,
+      "party": [
+        238,
+        136,
+        72
+      ]
+    },
+    {
+      "chapter": 3,
+      "kind": "deep3",
+      "enemies": [
+        "ray",
+        "whistle"
+      ],
+      "commands": 9,
+      "party": [
+        246,
+        71,
+        48
+      ]
+    },
+    {
+      "chapter": 4,
+      "kind": "deep4",
+      "enemies": [
+        "parasol",
+        "whistle"
+      ],
+      "commands": 10,
+      "party": [
+        254,
+        152,
+        129
+      ]
+    },
+    {
+      "chapter": 5,
+      "kind": "deep5",
+      "enemies": [
+        "slag",
+        "ray"
+      ],
+      "commands": 12,
+      "party": [
+        118,
+        119,
+        152
+      ]
+    },
+    {
+      "chapter": 6,
+      "kind": "deep6",
+      "enemies": [
+        "lacewing",
+        "whistle"
+      ],
+      "commands": 12,
+      "party": [
+        270,
+        171,
+        104
+      ]
+    },
+    {
+      "chapter": 7,
+      "kind": "deep7",
+      "enemies": [
+        "slag",
+        "lacewing"
+      ],
+      "commands": 11,
+      "party": [
+        278,
+        223,
+        156
+      ]
+    },
+    {
+      "chapter": 8,
+      "kind": "deep8",
+      "enemies": [
+        "coffin",
+        "whistle"
+      ],
+      "commands": 11,
+      "party": [
+        44,
+        253
+      ]
+    },
+    {
+      "chapter": 9,
+      "kind": "deep9",
+      "enemies": [
+        "ray",
+        "lacewing"
+      ],
+      "commands": 14,
+      "party": [
+        218,
+        119,
+        108
+      ]
+    },
+    {
+      "chapter": 10,
+      "kind": "deep10",
+      "enemies": [
+        "coffin",
+        "parasol"
+      ],
+      "commands": 14,
+      "party": [
+        138,
+        118,
+        177
+      ]
+    },
+    {
+      "chapter": 11,
+      "kind": "deep11",
+      "enemies": [
+        "coffin",
+        "ray"
+      ],
+      "commands": 13,
+      "party": [
+        114,
+        79,
+        112
+      ]
+    },
+    {
+      "chapter": 12,
+      "kind": "deep12",
+      "enemies": [
+        "slag",
+        "parasol"
+      ],
+      "commands": 14,
+      "party": [
+        174,
+        216,
+        193
+      ]
+    },
+    {
+      "chapter": 13,
+      "kind": "deep13",
+      "enemies": [
+        "ray",
+        "parasol"
+      ],
+      "commands": 13,
+      "party": [
+        247,
+        1,
+        90
+      ]
+    },
+    {
+      "chapter": 14,
+      "kind": "deep14",
+      "enemies": [
+        "coffin",
+        "lacewing"
+      ],
+      "commands": 14,
+      "party": [
+        252,
+        279,
+        130
+      ]
+    },
+    {
+      "chapter": 15,
+      "kind": "deep15",
+      "enemies": [
+        "slag",
+        "coffin"
+      ],
+      "commands": 17,
+      "party": [
+        126,
+        287,
+        264
+      ]
+    }
+  ],
+  "coins": {
+    "chests": 340,
+    "patrols": 560
+  },
+  "passed": true
+}

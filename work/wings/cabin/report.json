@@ -1,0 +1,120 @@
+{
+  "sha256": "a076320b8d7bfcfe41e4047909f2eb34f85db89fbdf8a1d267df2df1a8876456",
+  "route": {
+    "default-world": {
+      "chapter": 1,
+      "mode": "foot",
+      "x": 248.00206304970243,
+      "y": 198.00403864844134,
+      "heading": 3.141592653589793,
+      "near": "lane",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "road": {
+      "compass": true
+    },
+    "arrival": {
+      "compass": true
+    },
+    "east-pier": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "bunks": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "chart": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "gear": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "mail": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "mount-resumed": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "exit": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "boarding": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 250.1999999999971,
+      "y": 408.59999999999854,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    }
+  },
+  "errors": []
+}

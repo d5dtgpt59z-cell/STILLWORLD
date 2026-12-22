@@ -1,0 +1,602 @@
+{
+  "sha256": "6d15cddf93f3174f42efaefbd375fd4b0fd9aeda4b2365a44190ce8db2ab9175",
+  "browsers": {
+    "chromium": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 5 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "The last ferry’s gone."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then we have time to read the tide book."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s been singing since we got here."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought you’d never ask."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "A globe for a sailor who never leaves port."
+          },
+          {
+            "speaker": "Venn",
+            "line": "He gets to turn the whole world instead."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Could you pick out your own bell in a fog?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I could find my way home by it."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then look at the last page of the tide book."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Venn",
+            "line": "It’s warm."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It comes straight in from the sea."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I know."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "Which way do I turn the little brass key?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "Check the tide book first.\nIt’s open on the desk."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The keeper writes down every bell he hears.\nLook. Larkwell, six o’clock."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That can’t be ours."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Are you sure?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Our clock ran seven minutes fast.\nMy father set it that way."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then give it seven minutes.\nI’ll listen when you pull the rope."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Seven minutes fast. Just like home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Try the bell rope, by the window."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The rope’s beside the window.\nGo on. I’ll count."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "That last sound. Did you hear it?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "My father wore a heavy ring.\nHe’d tap it on the bell after the last stroke."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How far away could you hear that?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "As far as our kitchen."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Never across the sea."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a light at the bottom."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That’s the lamp above our front door."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ve drawn the road as far as the bridge."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I can draw the last bit."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a new line under Larkwell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "“Heard in answer.”"
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll finish the chart.\nYou can ring it once more if you like."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "147.0.7727.15"
+    },
+    "webkit": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 5 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "The last ferry’s gone."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then we have time to read the tide book."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s been singing since we got here."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought you’d never ask."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "A globe for a sailor who never leaves port."
+          },
+          {
+            "speaker": "Venn",
+            "line": "He gets to turn the whole world instead."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Could you pick out your own bell in a fog?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I could find my way home by it."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then look at the last page of the tide book."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Venn",
+            "line": "It’s warm."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It comes straight in from the sea."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I know."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "Which way do I turn the little brass key?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "Check the tide book first.\nIt’s open on the desk."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The keeper writes down every bell he hears.\nLook. Larkwell, six o’clock."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That can’t be ours."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Are you sure?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Our clock ran seven minutes fast.\nMy father set it that way."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then give it seven minutes.\nI’ll listen when you pull the rope."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Seven minutes fast. Just like home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Try the bell rope, by the window."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The rope’s beside the window.\nGo on. I’ll count."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "That last sound. Did you hear it?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "My father wore a heavy ring.\nHe’d tap it on the bell after the last stroke."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How far away could you hear that?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "As far as our kitchen."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Never across the sea."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a light at the bottom."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That’s the lamp above our front door."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ve drawn the road as far as the bridge."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I can draw the last bit."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a new line under Larkwell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "“Heard in answer.”"
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll finish the chart.\nYou can ring it once more if you like."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "26.4"
+    },
+    "firefox": {
+      "passed": true,
+      "checks": [
+        "Offline initialization",
+        "No pointer or arrow movement",
+        "Pause, sound, walk, run, short and long R",
+        "stairs · 2 pages",
+        "fire · 3 pages",
+        "chart · 2 pages",
+        "sable · 3 pages",
+        "well · 3 pages",
+        "bell before book · 2 pages",
+        "book · 5 pages",
+        "Seven clock ticks",
+        "book before bell · 2 pages",
+        "Sable before bell · 1 pages",
+        "Bell requires close approach",
+        "reply · 5 pages",
+        "Repeat bell",
+        "well after bell · 2 pages",
+        "Sable after bell · 2 pages",
+        "book after bell · 2 pages",
+        "stairs after bell · 1 pages",
+        "Reset after story",
+        "Reduced motion"
+      ],
+      "dialogue": {
+        "stairs": [
+          {
+            "speaker": "Venn",
+            "line": "The last ferry’s gone."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then we have time to read the tide book."
+          }
+        ],
+        "fire": [
+          {
+            "speaker": "Venn",
+            "line": "The kettle’s been singing since we got here."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Tea?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I thought you’d never ask."
+          }
+        ],
+        "chart": [
+          {
+            "speaker": "Sable",
+            "line": "A globe for a sailor who never leaves port."
+          },
+          {
+            "speaker": "Venn",
+            "line": "He gets to turn the whole world instead."
+          }
+        ],
+        "sable": [
+          {
+            "speaker": "Sable",
+            "line": "Could you pick out your own bell in a fog?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "I could find my way home by it."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then look at the last page of the tide book."
+          }
+        ],
+        "well": [
+          {
+            "speaker": "Venn",
+            "line": "It’s warm."
+          },
+          {
+            "speaker": "Sable",
+            "line": "It comes straight in from the sea."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I know."
+          }
+        ],
+        "bell before book": [
+          {
+            "speaker": "Venn",
+            "line": "Which way do I turn the little brass key?"
+          },
+          {
+            "speaker": "Sable",
+            "line": "Check the tide book first.\nIt’s open on the desk."
+          }
+        ],
+        "book": [
+          {
+            "speaker": "Sable",
+            "line": "The keeper writes down every bell he hears.\nLook. Larkwell, six o’clock."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That can’t be ours."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Are you sure?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "Our clock ran seven minutes fast.\nMy father set it that way."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Then give it seven minutes.\nI’ll listen when you pull the rope."
+          }
+        ],
+        "book before bell": [
+          {
+            "speaker": "Venn",
+            "line": "Seven minutes fast. Just like home."
+          },
+          {
+            "speaker": "Sable",
+            "line": "Try the bell rope, by the window."
+          }
+        ],
+        "Sable before bell": [
+          {
+            "speaker": "Sable",
+            "line": "The rope’s beside the window.\nGo on. I’ll count."
+          }
+        ],
+        "reply": [
+          {
+            "speaker": "Sable",
+            "line": "That last sound. Did you hear it?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "My father wore a heavy ring.\nHe’d tap it on the bell after the last stroke."
+          },
+          {
+            "speaker": "Sable",
+            "line": "How far away could you hear that?"
+          },
+          {
+            "speaker": "Venn",
+            "line": "As far as our kitchen."
+          },
+          {
+            "speaker": "Venn",
+            "line": "Never across the sea."
+          }
+        ],
+        "well after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a light at the bottom."
+          },
+          {
+            "speaker": "Venn",
+            "line": "That’s the lamp above our front door."
+          }
+        ],
+        "Sable after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ve drawn the road as far as the bridge."
+          },
+          {
+            "speaker": "Venn",
+            "line": "I can draw the last bit."
+          }
+        ],
+        "book after bell": [
+          {
+            "speaker": "Sable",
+            "line": "There’s a new line under Larkwell."
+          },
+          {
+            "speaker": "Venn",
+            "line": "“Heard in answer.”"
+          }
+        ],
+        "stairs after bell": [
+          {
+            "speaker": "Sable",
+            "line": "I’ll finish the chart.\nYou can ring it once more if you like."
+          }
+        ]
+      },
+      "errors": [],
+      "version": "148.0.2"
+    }
+  }
+}

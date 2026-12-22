@@ -1,0 +1,37 @@
+{
+  "fps": 20,
+  "routeTicks": 58,
+  "frames": 40,
+  "seconds": 2.0,
+  "clips": [
+    {
+      "name": "First",
+      "startTick": 4,
+      "firstFrame": 0,
+      "endTick": 29,
+      "frames": 25
+    },
+    {
+      "name": "Second",
+      "startTick": 39,
+      "firstFrame": 25,
+      "endTick": 54,
+      "frames": 15
+    }
+  ],
+  "routeHash": "c8524b07cd501a246f247c67c80e70497052e4d82b7858d8014cf4d5eeea7461",
+  "htmlHash": "b2b302cc741d0f7541a43aaae50b24a0ac9e4b5257ec43d5af266844ff03dfc9",
+  "chromium": "147.0.7727.15",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "20/1",
+      "duration": "2.000000",
+      "nb_frames": "40"
+    }
+  ],
+  "videoHash": "29eaee8651821f58316cc153978d6dee4b1dbc56a9d1935ba1bd760d3139267d"
+}

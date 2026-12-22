@@ -1,0 +1,61 @@
+{
+  "stems": {
+    "score": {
+      "frames48k": 1728000,
+      "integratedLUFS": -18.5,
+      "truePeakDBTP": -4.6,
+      "sha256": "866bbd200e159585a3f7137f0f5ae6f1b4b2d7bef1f269d02380ba8766bffb46",
+      "seconds": 36,
+      "channels": 2
+    },
+    "sound": {
+      "frames48k": 1728000,
+      "integratedLUFS": -30.4,
+      "truePeakDBTP": -7.9,
+      "sha256": "155a468e7c800d9447043a6ea80605a7288a58d7b0744c9a5b0ab238c78b2a02",
+      "seconds": 36,
+      "channels": 2
+    },
+    "promo": {
+      "frames48k": 2160000,
+      "integratedLUFS": -18.0,
+      "truePeakDBTP": -4.4,
+      "sha256": "0d6cf38bb825ce9941e805f3d8453f088f0e2e29674d4dcd8a6703e2b232c4b0",
+      "seconds": 45,
+      "channels": 2
+    },
+    "tide": {
+      "frames48k": 672000,
+      "integratedLUFS": -23.2,
+      "truePeakDBTP": -6.7,
+      "sha256": "a368421a4521e2f3eee7821135ddbdcefdddb160c737b6329c4f498a523101b2",
+      "seconds": 14,
+      "channels": 2
+    },
+    "wire": {
+      "frames48k": 864000,
+      "integratedLUFS": -29.5,
+      "truePeakDBTP": -8.2,
+      "sha256": "97cd6919a105c359ef66b0f8c6604491462e4917a914e29e61ee777d996777fa",
+      "seconds": 18,
+      "channels": 2
+    }
+  },
+  "mixes": {
+    "opening": {
+      "frames48k": 1728000,
+      "integratedLUFS": -18.5,
+      "truePeakDBTP": -4.5
+    },
+    "tide": {
+      "frames48k": 672000,
+      "integratedLUFS": -19.4,
+      "truePeakDBTP": -4.6
+    },
+    "wire": {
+      "frames48k": 864000,
+      "integratedLUFS": -17.8,
+      "truePeakDBTP": -5.3
+    }
+  }
+}

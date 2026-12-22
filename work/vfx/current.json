@@ -1,0 +1,1445 @@
+{
+  "count": 1572,
+  "rows": [
+    [
+      "bridge",
+      "Counter",
+      0,
+      66,
+      1340
+    ],
+    [
+      "bridge",
+      "Survey",
+      66,
+      150,
+      1317
+    ],
+    [
+      "bridge",
+      "Redirect",
+      150,
+      224,
+      1317
+    ],
+    [
+      "bridge",
+      "fist",
+      224,
+      356,
+      1074
+    ],
+    [
+      "mine",
+      "Rush",
+      356,
+      433,
+      490
+    ],
+    [
+      "mine",
+      "North Star",
+      433,
+      505,
+      389
+    ],
+    [
+      "mine",
+      "Express",
+      505,
+      581,
+      389
+    ],
+    [
+      "mine",
+      "shift",
+      581,
+      663,
+      353
+    ],
+    [
+      "mine",
+      "coals",
+      663,
+      753,
+      353
+    ],
+    [
+      "coffin",
+      "march",
+      753,
+      843,
+      221
+    ],
+    [
+      "parasol",
+      "curtain",
+      843,
+      967,
+      150
+    ],
+    [
+      "ray",
+      "refract",
+      967,
+      1057,
+      172
+    ],
+    [
+      "ray",
+      "Tonic",
+      1057,
+      1137,
+      172
+    ],
+    [
+      "bridge",
+      "crush",
+      1137,
+      1224,
+      1066
+    ],
+    [
+      "bridge",
+      "toll",
+      1224,
+      1315,
+      972
+    ],
+    [
+      "bridge",
+      "phase",
+      1315,
+      1418,
+      650
+    ],
+    [
+      "bridge",
+      "Finish",
+      1418,
+      1572,
+      0
+    ]
+  ],
+  "sounds": [
+    [
+      0,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      0.16666666666666666,
+      "begin",
+      {
+        "actor": 0,
+        "key": "counter",
+        "title": "Counter",
+        "age": 0,
+        "duration": 0.78,
+        "impact": 0.3744,
+        "target": 0,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      0.5333333333333333,
+      "impact",
+      {
+        "actor": 0,
+        "key": "counter",
+        "title": "Counter",
+        "age": 0.37500000000000033,
+        "duration": 0.78,
+        "impact": 0.3744,
+        "target": 0,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      0.5333333333333333,
+      "status",
+      {
+        "target": 0,
+        "label": "Counter"
+      },
+      "bridge"
+    ],
+    [
+      1.2666666666666666,
+      "begin",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "impact",
+      {
+        "actor": 1,
+        "key": "map",
+        "title": "Survey",
+        "age": 0.508333333333334,
+        "duration": 1.05,
+        "impact": 0.504,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 23,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      1.7666666666666666,
+      "status",
+      {
+        "foe": 0,
+        "target": -1,
+        "label": "Exposed \u00d73"
+      },
+      "bridge"
+    ],
+    [
+      2.6666666666666665,
+      "begin",
+      {
+        "actor": 2,
+        "key": "redirect",
+        "title": "Redirect",
+        "age": 0,
+        "duration": 0.91,
+        "impact": 0.4368,
+        "target": 2,
+        "foe": 0,
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      3.1,
+      "impact",
+      {
+        "actor": 2,
+        "key": "redirect",
+        "title": "Redirect",
+        "age": 0.4416666666666672,
+        "duration": 0.91,
+        "impact": 0.4368,
+        "target": 2,
+        "foe": 0,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      3.1,
+      "status",
+      {
+        "target": 2,
+        "label": "Redirect"
+      },
+      "bridge"
+    ],
+    [
+      3.7333333333333334,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      4.316666666666666,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Stone Fist",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      4.316666666666666,
+      "block",
+      {
+        "target": 0,
+        "foe": 0,
+        "kind": "relay"
+      },
+      "bridge"
+    ],
+    [
+      4.9,
+      "response",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "fist",
+        "title": "Relay counter",
+        "defense": {
+          "counter": true,
+          "guard": false,
+          "redirect": true,
+          "relay": true
+        },
+        "target": 0,
+        "age": 1.1166666666666651,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "fist",
+          "name": "Stone Fist",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 64,
+          "delay": 3.75,
+          "warned": true
+        },
+        "hit": true,
+        "returnType": "relay",
+        "returned": true
+      },
+      "bridge"
+    ],
+    [
+      4.9,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 243,
+        "marked": true,
+        "source": 0,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      5.933333333333334,
+      "reset",
+      {},
+      "mine"
+    ],
+    [
+      6.1,
+      "begin",
+      {
+        "actor": 0,
+        "key": "attack",
+        "title": "Rush",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 0,
+        "foe": 1,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      6.516666666666667,
+      "impact",
+      {
+        "actor": 0,
+        "key": "attack",
+        "title": "Rush",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 0,
+        "foe": 1,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      6.516666666666667,
+      "damage",
+      {
+        "target": -1,
+        "foe": 1,
+        "damage": 58,
+        "marked": false,
+        "source": 0,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      7.383333333333334,
+      "begin",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      7.8,
+      "impact",
+      {
+        "actor": 1,
+        "key": "attack",
+        "title": "North Star",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      7.8,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 43,
+        "marked": false,
+        "source": 1,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      8.583333333333334,
+      "begin",
+      {
+        "actor": 2,
+        "key": "attack",
+        "title": "Express",
+        "age": 0,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 2,
+        "foe": 1,
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      9,
+      "impact",
+      {
+        "actor": 2,
+        "key": "attack",
+        "title": "Express",
+        "age": 0.43333333333333385,
+        "duration": 0.9,
+        "impact": 0.432,
+        "target": 2,
+        "foe": 1,
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      9,
+      "damage",
+      {
+        "target": -1,
+        "foe": 1,
+        "damage": 36,
+        "marked": false,
+        "source": 2,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      9.683333333333334,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 1,
+        "key": "shift",
+        "title": "Shift Change",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 1,
+          "key": "shift",
+          "name": "Shift Change",
+          "target": -1,
+          "area": false,
+          "support": true,
+          "damage": 0,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      10.266666666666667,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 1,
+        "key": "shift",
+        "title": "Shift Change",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 1,
+          "key": "shift",
+          "name": "Shift Change",
+          "target": -1,
+          "area": false,
+          "support": true,
+          "damage": 0,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      10.266666666666667,
+      "status",
+      {
+        "target": -1,
+        "foe": 0,
+        "label": "Haste"
+      },
+      "mine"
+    ],
+    [
+      10.95,
+      "warning",
+      {
+        "foe": 0
+      },
+      "mine"
+    ],
+    [
+      11,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      11.05,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": false
+      },
+      "mine"
+    ],
+    [
+      11.633333333333333,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "coals",
+        "title": "Hot Coals",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "coals",
+          "name": "Hot Coals",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 72,
+          "delay": 5.2,
+          "warned": true
+        },
+        "hit": true
+      },
+      "mine"
+    ],
+    [
+      11.633333333333333,
+      "damage",
+      {
+        "target": 0,
+        "foe": 0,
+        "guarded": false,
+        "damage": 72,
+        "down": false
+      },
+      "mine"
+    ],
+    [
+      12.55,
+      "reset",
+      {},
+      "coffin"
+    ],
+    [
+      12.55,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "march",
+        "title": "Procession",
+        "defense": {
+          "counter": false,
+          "guard": true,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "march",
+          "name": "Procession",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 82,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": false
+      },
+      "coffin"
+    ],
+    [
+      13.133333333333333,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "march",
+        "title": "Procession",
+        "defense": {
+          "counter": false,
+          "guard": true,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "march",
+          "name": "Procession",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 82,
+          "delay": 4.25,
+          "warned": true
+        },
+        "hit": true
+      },
+      "coffin"
+    ],
+    [
+      13.133333333333333,
+      "damage",
+      {
+        "target": 0,
+        "foe": 0,
+        "guarded": true,
+        "damage": 21,
+        "down": false
+      },
+      "coffin"
+    ],
+    [
+      13.133333333333333,
+      "status",
+      {
+        "foe": 0,
+        "target": -1,
+        "label": "Exposed \u00d72"
+      },
+      "coffin"
+    ],
+    [
+      14.05,
+      "reset",
+      {},
+      "parasol"
+    ],
+    [
+      14.05,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "curtain",
+        "title": "Curtain Call",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "curtain",
+          "name": "Curtain Call",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 47,
+          "delay": 3.55,
+          "warned": true
+        },
+        "hit": false
+      },
+      "parasol"
+    ],
+    [
+      14.633333333333333,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "curtain",
+        "title": "Curtain Call",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 0,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "curtain",
+          "name": "Curtain Call",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 47,
+          "delay": 3.55,
+          "warned": true
+        },
+        "hit": true
+      },
+      "parasol"
+    ],
+    [
+      14.633333333333333,
+      "block",
+      {
+        "target": 0,
+        "foe": 0,
+        "kind": "mail"
+      },
+      "parasol"
+    ],
+    [
+      15.216666666666667,
+      "response",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "curtain",
+        "title": "Return to sender",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 0,
+        "age": 1.1166666666666651,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "curtain",
+          "name": "Curtain Call",
+          "target": 0,
+          "area": false,
+          "support": false,
+          "damage": 47,
+          "delay": 3.55,
+          "warned": true
+        },
+        "hit": true,
+        "returnType": "mail",
+        "returned": true
+      },
+      "parasol"
+    ],
+    [
+      15.216666666666667,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 47,
+        "marked": false,
+        "source": 2,
+        "down": false
+      },
+      "parasol"
+    ],
+    [
+      16.116666666666667,
+      "reset",
+      {},
+      "ray"
+    ],
+    [
+      16.116666666666667,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "refract",
+        "title": "Refraction",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "refract",
+          "name": "Refraction",
+          "target": -1,
+          "area": true,
+          "support": false,
+          "damage": 32,
+          "delay": 3.45,
+          "warned": true
+        },
+        "hit": false
+      },
+      "ray"
+    ],
+    [
+      16.7,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "refract",
+        "title": "Refraction",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "refract",
+          "name": "Refraction",
+          "target": -1,
+          "area": true,
+          "support": false,
+          "damage": 32,
+          "delay": 3.45,
+          "warned": true
+        },
+        "hit": true
+      },
+      "ray"
+    ],
+    [
+      16.7,
+      "damage",
+      {
+        "target": 0,
+        "foe": 0,
+        "guarded": false,
+        "damage": 32,
+        "down": false
+      },
+      "ray"
+    ],
+    [
+      16.7,
+      "damage",
+      {
+        "target": 1,
+        "foe": 0,
+        "guarded": false,
+        "damage": 32,
+        "down": false
+      },
+      "ray"
+    ],
+    [
+      16.7,
+      "damage",
+      {
+        "target": 2,
+        "foe": 0,
+        "guarded": false,
+        "damage": 32,
+        "down": false
+      },
+      "ray"
+    ],
+    [
+      17.783333333333335,
+      "begin",
+      {
+        "actor": 0,
+        "key": "tonic",
+        "title": "Tonic",
+        "age": 0,
+        "duration": 0.96,
+        "impact": 0.4608,
+        "target": 1,
+        "foe": 0,
+        "hit": false
+      },
+      "ray"
+    ],
+    [
+      18.233333333333334,
+      "impact",
+      {
+        "actor": 0,
+        "key": "tonic",
+        "title": "Tonic",
+        "age": 0.4666666666666673,
+        "duration": 0.96,
+        "impact": 0.4608,
+        "target": 1,
+        "foe": 0,
+        "hit": true
+      },
+      "ray"
+    ],
+    [
+      18.233333333333334,
+      "heal",
+      {
+        "target": 1,
+        "amount": 32,
+        "revived": false
+      },
+      "ray"
+    ],
+    [
+      18.95,
+      "reset",
+      {},
+      "bridge"
+    ],
+    [
+      18.95,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      19.533333333333335,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": 1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 1,
+          "area": false,
+          "support": false,
+          "damage": 92,
+          "delay": 4.55,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      19.533333333333335,
+      "damage",
+      {
+        "target": 1,
+        "foe": 0,
+        "guarded": false,
+        "damage": 92,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      20.4,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "toll",
+        "title": "Last Toll",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.008333333333333333,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "toll",
+          "name": "Last Toll",
+          "target": -1,
+          "area": true,
+          "support": false,
+          "damage": 38,
+          "delay": 4.35,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      20.983333333333334,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "toll",
+        "title": "Last Toll",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": false,
+          "relay": false
+        },
+        "target": -1,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "toll",
+          "name": "Last Toll",
+          "target": -1,
+          "area": true,
+          "support": false,
+          "damage": 38,
+          "delay": 4.35,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      20.983333333333334,
+      "damage",
+      {
+        "target": 0,
+        "foe": 0,
+        "guarded": false,
+        "damage": 38,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      20.983333333333334,
+      "damage",
+      {
+        "target": 1,
+        "foe": 0,
+        "guarded": false,
+        "damage": 38,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      20.983333333333334,
+      "damage",
+      {
+        "target": 2,
+        "foe": 0,
+        "guarded": false,
+        "damage": 38,
+        "down": false
+      },
+      "bridge"
+    ],
+    [
+      21.916666666666668,
+      "phase",
+      {
+        "actor": -2,
+        "key": "phase",
+        "foe": 0,
+        "title": "The bell quickens",
+        "age": 0.008333333333333333,
+        "duration": 1.65,
+        "impact": 0.4,
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      23.633333333333333,
+      "begin",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 2,
+        "age": 0,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 2,
+          "area": false,
+          "support": false,
+          "damage": 112,
+          "delay": 3.8219999999999996,
+          "warned": true
+        },
+        "hit": false
+      },
+      "bridge"
+    ],
+    [
+      24.216666666666665,
+      "impact",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Hammerfall",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 2,
+        "age": 0.6000000000000003,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 2,
+          "area": false,
+          "support": false,
+          "damage": 112,
+          "delay": 3.8219999999999996,
+          "warned": true
+        },
+        "hit": true
+      },
+      "bridge"
+    ],
+    [
+      24.216666666666665,
+      "block",
+      {
+        "target": 2,
+        "foe": 0,
+        "kind": "mail"
+      },
+      "bridge"
+    ],
+    [
+      24.8,
+      "response",
+      {
+        "actor": -1,
+        "foe": 0,
+        "key": "crush",
+        "title": "Return to sender",
+        "defense": {
+          "counter": false,
+          "guard": false,
+          "redirect": true,
+          "relay": false
+        },
+        "target": 2,
+        "age": 1.1166666666666651,
+        "duration": 1.28,
+        "impact": 0.6,
+        "intent": {
+          "foe": 0,
+          "key": "crush",
+          "name": "Hammerfall",
+          "target": 2,
+          "area": false,
+          "support": false,
+          "damage": 112,
+          "delay": 3.8219999999999996,
+          "warned": true
+        },
+        "hit": true,
+        "returnType": "mail",
+        "returned": true
+      },
+      "bridge"
+    ],
+    [
+      24.8,
+      "damage",
+      {
+        "target": -1,
+        "foe": 0,
+        "damage": 168,
+        "marked": true,
+        "source": 2,
+        "down": true
+      },
+      "bridge"
+    ],
+    [
+      24.8,
+      "defeat",
+      {
+        "foe": 0,
+        "target": -1
+      },
+      "bridge"
+    ],
+    [
+      25.583333333333332,
+      "end",
+      {
+        "result": "win"
+      },
+      "bridge"
+    ]
+  ]
+}

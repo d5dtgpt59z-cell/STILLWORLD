@@ -1,0 +1,20 @@
+    // Two courses of gut strings, a wooden reed and a tuned frame drum.
+    // The reed vibrato closes on the same phase at either end of the loop.
+    const lute = sample(1.8,1,(t,n)=>{
+      const x=tau*220*t,e=Math.exp(-4.7*t);
+      return e*(.41*sin(x)+.24*sin(1.004*x)+.21*sin(2*x)*e+
+        .17*sin(3.008*x)*e*e)+.08*texture[n]*Math.exp(-70*t)
+    });
+    const reed = sample(2,1,t=>{
+      const x=tau*440*t+.23*sin(tau*5.5*t);
+      return .54*sin(x)+.11*sin(2*x)+.17*sin(3*x)+.058*sin(5*x)
+    });
+    const drum = sample(1.2,1,(t,n)=>{
+      const x=tau*110*t-4*Math.exp(-39*t);
+      return Math.exp(-8*t)*(.62*sin(x)+.17*sin(1.54*x))+.10*texture[n]*Math.exp(-52*t)
+    });
+    const chime = sample(3.6,1,t=>{
+      const x=tau*440*t,e=Math.exp(-2.15*t);
+      return e*(.44*sin(x)+.12*sin(2.006*x)+.07*sin(.5*x))+
+        e*e*(.09*sin(2.72*x)+.028*sin(5.1*x))
+    });

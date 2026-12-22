@@ -1,0 +1,29 @@
+<canvas id="view" width="960" height="540"></canvas>
+<script>
+const c = view.getContext("2d");
+let x=200, v=0, mode="explore", t=0, sound;
+window.onkeydown=e=>{
+if(!sound){
+  sound=new AudioContext();
+  const osc=sound.createOscillator(),g=sound.createGain();
+  osc.connect(g).connect(sound.destination);
+  g.gain.value=.1;
+  osc.start();sound.resume();
+}
+if(e.code==="KeyD") v=2;
+if(e.code==="Space") mode="dialogue";
+};
+window.onkeyup=e=>v=0;
+function loop(ts){
+ x+=v; t=ts;
+ c.fillStyle="#203888";
+ c.fillRect(0,0,960,540);
+ c.fillStyle=mode==="explore"?"#ee7799":"#dff033";
+ c.fillRect(x,100,64,128);
+ c.fillText(String(ts),50,50);
+ requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+window.tideState=()=>({x,y:228,mode,actorRect:[x,100,64,128],time:t});
+window.tideReady=true;
+</script>

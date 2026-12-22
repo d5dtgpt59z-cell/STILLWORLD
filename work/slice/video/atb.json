@@ -1,0 +1,1 @@
+[["wait",1],["down","KeyW"],["start","Approach"],["wait",40],["up","KeyW"],["end"],["wait",10],["start","Commit"],["wait",10],["tap","KeyE"],["wait",45],["tap","KeyE"],["wait",56],["tap","KeyE"],["wait",55],["end"]]

@@ -1,0 +1,77 @@
+{
+  "sha256": "b4cd03e92579c8c3b11cf3a1eea084da5f84364e9383030da56866fe9c36a854",
+  "chapter": 7,
+  "bypass": true,
+  "pace": 0,
+  "all": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 164.95,
+      "words": 2085,
+      "chapters": [
+        {
+          "chapter": 7,
+          "seconds": 164.7,
+          "words": 2085,
+          "coins": 480,
+          "payments": {
+            "provisions": 70,
+            "regulator": 120
+          },
+          "fights": [],
+          "visits": [
+            "kitBoat",
+            "kit",
+            "screw",
+            "supper",
+            "out",
+            "tide",
+            "horn",
+            "lock",
+            "catwalk",
+            "ivory",
+            "jade",
+            "scarlet",
+            "scarlet",
+            "north",
+            "brake",
+            "cut",
+            "wind",
+            "fenn",
+            "pie",
+            "home",
+            "dad",
+            "kettle",
+            "soup",
+            "street",
+            "tower",
+            "letters",
+            "box",
+            "westGate"
+          ],
+          "decision": "warn",
+          "selected": false
+        }
+      ],
+      "fights": {},
+      "coins": 480,
+      "completed": true,
+      "reload": true,
+      "reloads": 3,
+      "transfers": [],
+      "purchases": [
+        {
+          "chapter": 7,
+          "merchant": "kit",
+          "traveler": "hush",
+          "price": 225,
+          "coins": 290
+        }
+      ],
+      "slot": 7
+    }
+  ]
+}

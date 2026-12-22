@@ -1,0 +1,10 @@
+const fs=require('fs')
+let page=fs.readFileSync('layout.html','utf8')
+.replace('-179,-62','-204,-62').replace('837,-31','795,-31')
+.replace('let l=document.createElement(\'canvas\');l.width=1040;l.height=1050;let b=l.getContext(\'2d\');b.scale(2,2)','')
+.replace('actor(-204',`const mist=c.createLinearGradient(0,185,0,681);mist.addColorStop(0,'#0a143000');mist.addColorStop(.66,'#111136a3');mist.addColorStop(1,'#131633dd');c.fillStyle=mist;c.fillRect(0,0,1600,800)
+actor(-204`)
+.replace('actor(575',`c.save();c.shadowColor='#0b0824bc';c.shadowBlur=32;c.shadowOffsetY=16;
+actor(575`)
+.replace('\n}\n</script>','\nc.restore();\n'+fs.readFileSync('finish.js','utf8')+'\n}\n</script>')
+fs.writeFileSync('scene.html',page)

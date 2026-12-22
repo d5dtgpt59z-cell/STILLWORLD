@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STILLWORLD　·　The Tide Room　|　Magnusoft</title>
+<style>
+*{box-sizing:border-box}
+body{background:#080811;color:#faeac7;margin:0;height:100dvh;display:grid;place-items:center;overscroll-behavior:none}
+main{position:relative;overflow:hidden;width:min(100vw,177.777778dvh);aspect-ratio:16/9;box-shadow:0 0 96px #1c233374;background:#0b101c;isolation:isolate}
+canvas{display:block;width:100%;height:100%;outline:none;image-rendering:pixelated;cursor:default}
+canvas.hot{cursor:pointer}canvas.quiet{cursor:none}
+main:fullscreen{height:100dvh;width:100vw;display:grid;place-items:center;background:#080811}
+main:fullscreen canvas{width:min(100vw,177.777778dvh);height:auto}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#101222;letter-spacing:4px;font:18px Georgia,serif}
+#loading[hidden]{display:none}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap;overflow:hidden}
+</style>
+</head>
+<body>
+<main aria-label="STILLWORLD, The Tide Room">
+<canvas id="view" width="960" height="540" tabindex="0" aria-label="Lantern Bay. Explore the lighthouse workshop as Venn." aria-describedby="instructions"></canvas>
+<div id="loading">Lantern Bay</div>
+<div class="sr" id="instructions">Move with the arrow keys or W A S D. Hold Shift to run. Use E, Space or Enter to examine an object, speak or continue. You can also click a destination or an object. H shows controls. M toggles audio. F toggles fullscreen. Escape pauses or resumes.</div>
+<div id="live" role="status" class="sr" aria-live="polite" aria-atomic="true"></div>
+</main>
+<script src="type.js"></script>
+<script src="actors.js"></script>
+<script src="audio.js"></script>
+<script src="scene.js"></script>
+<script src="room-fx.js"></script><script src="atmosphere.js"></script>
+<script src="dialogue.js"></script>
+<script src="room.js"></script>
+</body>
+</html>
