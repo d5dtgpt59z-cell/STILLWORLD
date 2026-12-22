@@ -1,0 +1,471 @@
+{
+  "sha256": "d8f2cf98199548c1a5df9c482d78e43af4fb9072da036d808d5294cc2f277aef",
+  "browser": "chromium",
+  "stops": [
+    {
+      "id": "morrow",
+      "room": "square",
+      "xy": [
+        916,
+        537
+      ],
+      "clock": 5.73,
+      "stats": {
+        "built": 1,
+        "blocks": 39,
+        "hits": 278,
+        "evictions": 0,
+        "shared": 1480,
+        "local": 8061,
+        "active": [
+          "underbough"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "pauseInk",
+          "map",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "ledger",
+      "room": "square",
+      "xy": [
+        1429,
+        509
+      ],
+      "clock": 9.56,
+      "stats": {
+        "built": 1,
+        "blocks": 40,
+        "hits": 571,
+        "evictions": 0,
+        "shared": 1527,
+        "local": 8190,
+        "active": [
+          "underbough"
+        ],
+        "scaled": [
+          "tansyP",
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow"
+        ]
+      }
+    },
+    {
+      "id": "rue",
+      "room": "office",
+      "xy": [
+        821,
+        489
+      ],
+      "clock": 10.81,
+      "stats": {
+        "built": 2,
+        "blocks": 80,
+        "hits": 801,
+        "evictions": 0,
+        "shared": 6190,
+        "local": 13639,
+        "active": [
+          "underbough",
+          "office"
+        ],
+        "scaled": [
+          "tansyP",
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow"
+        ]
+      }
+    },
+    {
+      "id": "officeOut",
+      "room": "office",
+      "xy": [
+        821,
+        841
+      ],
+      "clock": 12.96,
+      "stats": {
+        "built": 2,
+        "blocks": 80,
+        "hits": 1293,
+        "evictions": 0,
+        "shared": 6190,
+        "local": 13639,
+        "active": [
+          "underbough",
+          "office"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "pantry",
+      "room": "square",
+      "xy": [
+        858,
+        410
+      ],
+      "clock": 16.44,
+      "stats": {
+        "built": 2,
+        "blocks": 80,
+        "hits": 1517,
+        "evictions": 0,
+        "shared": 6190,
+        "local": 13639,
+        "active": [
+          "office",
+          "underbough"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "moss",
+      "room": "inn",
+      "xy": [
+        828,
+        498
+      ],
+      "clock": 17.64,
+      "stats": {
+        "built": 3,
+        "blocks": 120,
+        "hits": 1738,
+        "evictions": 0,
+        "shared": 11947,
+        "local": 17994,
+        "active": [
+          "office",
+          "underbough",
+          "inn"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "innOut",
+      "room": "inn",
+      "xy": [
+        828,
+        841
+      ],
+      "clock": 19.46,
+      "stats": {
+        "built": 3,
+        "blocks": 120,
+        "hits": 2122,
+        "evictions": 0,
+        "shared": 11947,
+        "local": 17994,
+        "active": [
+          "office",
+          "underbough",
+          "inn"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "picnic",
+      "room": "square",
+      "xy": [
+        1085,
+        676
+      ],
+      "clock": 21.49,
+      "stats": {
+        "built": 3,
+        "blocks": 120,
+        "hits": 2254,
+        "evictions": 0,
+        "shared": 11947,
+        "local": 17994,
+        "active": [
+          "office",
+          "inn",
+          "underbough"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "pauseInk",
+          "posterMorrow",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "shop",
+      "room": "square",
+      "xy": [
+        425,
+        470
+      ],
+      "clock": 25.58,
+      "stats": {
+        "built": 3,
+        "blocks": 125,
+        "hits": 2536,
+        "evictions": 0,
+        "shared": 12106,
+        "local": 19099,
+        "active": [
+          "office",
+          "inn",
+          "underbough"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "parcel",
+      "room": "counter",
+      "xy": [
+        1182,
+        369
+      ],
+      "clock": 27.71,
+      "stats": {
+        "built": 4,
+        "blocks": 170,
+        "hits": 2928,
+        "evictions": 0,
+        "shared": 15589,
+        "local": 26676,
+        "active": [
+          "office",
+          "inn",
+          "underbough",
+          "tansyShop"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "tansy",
+      "room": "counter",
+      "xy": [
+        832,
+        388
+      ],
+      "clock": 29.44,
+      "stats": {
+        "built": 4,
+        "blocks": 170,
+        "hits": 3276,
+        "evictions": 0,
+        "shared": 15589,
+        "local": 26676,
+        "active": [
+          "office",
+          "inn",
+          "underbough",
+          "tansyShop"
+        ],
+        "scaled": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "out",
+      "room": "counter",
+      "xy": [
+        843,
+        852
+      ],
+      "clock": 32.11,
+      "stats": {
+        "built": 4,
+        "blocks": 170,
+        "hits": 3852,
+        "evictions": 0,
+        "shared": 15589,
+        "local": 26676,
+        "active": [
+          "office",
+          "inn",
+          "underbough",
+          "tansyShop"
+        ],
+        "scaled": [
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "tansyP",
+          "pauseInk",
+          "pauseVenn"
+        ]
+      }
+    },
+    {
+      "id": "olin",
+      "room": "square",
+      "xy": [
+        235,
+        532
+      ],
+      "clock": 33.44,
+      "stats": {
+        "built": 4,
+        "blocks": 170,
+        "hits": 3938,
+        "evictions": 0,
+        "shared": 15589,
+        "local": 26676,
+        "active": [
+          "office",
+          "inn",
+          "tansyShop",
+          "underbough"
+        ],
+        "scaled": [
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "tansyP",
+          "pauseInk",
+          "pauseVenn"
+        ]
+      }
+    },
+    {
+      "id": "west",
+      "room": "square",
+      "xy": [
+        96,
+        493
+      ],
+      "clock": 34.88,
+      "stats": {
+        "built": 4,
+        "blocks": 170,
+        "hits": 4050,
+        "evictions": 0,
+        "shared": 15589,
+        "local": 26676,
+        "active": [
+          "office",
+          "inn",
+          "tansyShop",
+          "underbough"
+        ],
+        "scaled": [
+          "posterSable",
+          "pausePip",
+          "posterMorrow",
+          "pauseInk",
+          "pauseVenn",
+          "tansyP"
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "version": "147.0.7727.15",
+  "readyMs": 1234,
+  "initial": {
+    "built": 1,
+    "blocks": 32,
+    "hits": 109,
+    "evictions": 0,
+    "shared": 992,
+    "local": 6757,
+    "active": [
+      "underbough"
+    ],
+    "scaled": [
+      "posterVesper",
+      "posterNoll",
+      "posterHush",
+      "pauseInk",
+      "map",
+      "tansyP"
+    ]
+  },
+  "ending": {
+    "built": 5,
+    "blocks": 198,
+    "hits": 4080,
+    "evictions": 1,
+    "shared": 17237,
+    "local": 32084,
+    "active": [
+      "inn",
+      "tansyShop",
+      "underbough",
+      "groveFloor"
+    ],
+    "scaled": [
+      "posterSable",
+      "pausePip",
+      "posterMorrow",
+      "pauseInk",
+      "pauseVenn",
+      "tansyP"
+    ]
+  },
+  "room": "grove",
+  "resumed": true,
+  "passed": true
+}

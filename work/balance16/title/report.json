@@ -1,0 +1,47 @@
+{
+  "sha256": "46f6fe74bed4a3bf47b309c5bd6d57fadef0963113bf3802e1c4358da1140ea3",
+  "tests": [
+    {
+      "browser": "webkit",
+      "errors": [],
+      "passed": true,
+      "options": [
+        "Start",
+        "Continue",
+        "Options"
+      ],
+      "start": "ridge",
+      "selectedOnReturn": "Continue",
+      "cancelReset": true,
+      "slot": 1
+    },
+    {
+      "browser": "firefox",
+      "errors": [],
+      "passed": true,
+      "options": [
+        "Start",
+        "Continue",
+        "Options"
+      ],
+      "start": "ridge",
+      "selectedOnReturn": "Continue",
+      "cancelReset": true,
+      "slot": 1
+    },
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "options": [
+        "Start",
+        "Continue",
+        "Options"
+      ],
+      "start": "ridge",
+      "selectedOnReturn": "Continue",
+      "cancelReset": true,
+      "slot": 1
+    }
+  ]
+}

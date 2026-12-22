@@ -1,0 +1,10 @@
+Name,ID,Room,Location,Era,Signature move,Field sheet,Battle sheet,Field data,Battle data
+Bell Keeper,keeper,Bell Bridge,Larkwell,Before,Stone Fist,beasts/export/keeper/field.png,beasts/export/keeper/battle.png,beasts/export/keeper/field.json,beasts/export/keeper/battle.json
+Slagback,slag,The Copper Lift,Cinderwick,Before,Hot Coals,beasts/export/slag/field.png,beasts/export/slag/battle.png,beasts/export/slag/field.json,beasts/export/slag/battle.json
+Tinwhistle,whistle,The Copper Lift,Cinderwick,Before,Shift Change,beasts/export/whistle/field.png,beasts/export/whistle/battle.png,beasts/export/whistle/field.json,beasts/export/whistle/battle.json
+Veilcap,parasol,The Lantern Grove,Underbough,Before,Curtain Call,beasts/export/parasol/field.png,beasts/export/parasol/battle.png,beasts/export/parasol/field.json,beasts/export/parasol/battle.json
+Pallbear,coffin,The Lantern Grove,Underbough,Before,Procession,beasts/export/coffin/field.png,beasts/export/coffin/battle.png,beasts/export/coffin/field.json,beasts/export/coffin/battle.json
+Last Conductor,conductor,Platform Seven,The Drowned Line,After,"Tickets, Please",beasts/export/conductor/field.png,beasts/export/conductor/battle.png,beasts/export/conductor/field.json,beasts/export/conductor/battle.json
+Glass Ray,ray,Platform Seven,The Drowned Line,After,Refraction,beasts/export/ray/field.png,beasts/export/ray/battle.png,beasts/export/ray/field.json,beasts/export/ray/battle.json
+Hour Warden,warden,Meridian Vault,The Spindle,After,Borrowed Time,beasts/export/warden/field.png,beasts/export/warden/battle.png,beasts/export/warden/field.json,beasts/export/warden/battle.json
+Latchwing,lacewing,Meridian Vault,The Spindle,After,Turnkey,beasts/export/lacewing/field.png,beasts/export/lacewing/battle.png,beasts/export/lacewing/field.json,beasts/export/lacewing/battle.json

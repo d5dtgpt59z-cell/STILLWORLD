@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0}</style>
+<canvas width=960 height=540></canvas>
+<script src="game/type.js"></script>
+<script src="game/paint.js"></script>
+<script src="game/actors.js"></script>
+<script src="game/field.js"></script>
+<script>
+let c=document.querySelector('canvas').getContext('2d'),paint=BellPaint(c),im={};
+let game,clock=0;
+function reset(id,cleared=false){game=FieldScene(c,im,paint,id,cleared);clock=0;game.draw(clock,true)}
+function advance({keys='',dt=0,motion=true,draw=false}){
+  let held=new Set(keys.split(' ').filter(Boolean).map(k=>k==='Shift'?'ShiftLeft':'Key'+k));
+  for(let i=0;i<Math.round(dt*60);i++){
+    let result=game.update(1/60,held,motion);clock+=1/60;
+    if(draw||result)game.draw(clock,motion);
+    if(result)break;
+  }
+  game.draw(clock,motion);
+  return {...game.state(),clock}
+}
+Promise.all(['venn','bridge','mine','whistle','keeper','slag'].map(async a=>{
+ const key=a+'Field',img=im[key]=new Image();img.src='game/assets/'+key+'.png';await img.decode();
+})).then(()=>ready=true);
+</script>

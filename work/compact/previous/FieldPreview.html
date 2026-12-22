@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070612">
+<title>STILLWORLD · Field preview</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070612;color:#f5dda1;height:100dvh;display:grid;place-items:center;overflow:hidden}
+main{width:min(100vw,177.777778dvh);aspect-ratio:16/9;position:relative;overflow:hidden;box-shadow:0 0 96px #13203d7d}
+canvas{display:block;outline:none;image-rendering:pixelated;cursor:none;width:100%;height:100%}
+.theater{position:absolute;inset:0;pointer-events:none}
+.theater[hidden]{display:none}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#0c1020;font:20px Georgia,serif;letter-spacing:4px}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+</style>
+</head>
+<body>
+<main aria-label="STILLWORLD, field preview">
+<canvas id="view" width="960" height="540" role="application" aria-label="STILLWORLD" aria-describedby="controls" tabindex="0"></canvas>
+<div class="sr" id="controls">Desktop keyboard. Move and select with W A S D. Shift runs. E confirms. X goes back. H or Escape pauses. W and S select, E confirms and X goes back. J opens field notes. Y opens the map. B opens Sable’s field guide. K opens the party. From Chapter Eight onward C opens Pets. Q asks a companion to search for lost mail. After recruiting Morrow use 1 for training, 2 for gear and 3 for lineup. At the title, W and S select Start, Continue or Options. E confirms. Start opens the selected field in a separate preview save. Pause and choose Chapters for the contents. Continue loads the most recent save. O plays the wordless overture. In a film use H to pause or X to skip. At the title, keys 2 through 9 open a separate journey from each chapter. 5 uses a learned team attack. 6 opens Summon in battle. R in Pets previews evolution at bond three. M toggles sound. T switches between Wait and Active battle timing. F toggles full screen.</div>
+<div class="sr" id="live" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="loading">M A G N U S O F T</div><noscript>Enable JavaScript to play.</noscript>
+</main>
+<script src="assets.js"></script>
+<script src="audio/bank.js"></script>
+<script src="audio/effects.js"></script>
+<script src="audio/score.js"></script>
+<script src="type.js"></script>
+<script src="actors.js"></script>
+<script src="dialogue.js"></script>
+<script src="ridge/cape.js"></script>
+<script src="ridge/art.js"></script>
+<script src="ridge/story.js"></script>
+<script src="ridge/interface.js"></script>
+<script src="ridge/sound.js"></script>
+<script src="tide/audio.js"></script>
+<script src="tide/scene.js"></script>
+<script src="tide/room-fx.js"></script>
+<script src="tide/atmosphere.js"></script>
+<script src="living.js"></script>
+<script src="lighthouse.js"></script>
+<script src="combat/sound.js"></script>
+<script src="combat/icons.js"></script>
+<script src="combat/paint.js"></script>
+<script src="combat/menu-ink.js"></script>
+<script src="combat/field.js"></script>
+<script src="combat/growth.js"></script>
+<script src="combat/wardrobe.js"></script>
+<script src="combat/party.js"></script>
+<script src="combat/battle.js"></script>
+<script src="combat/effects.js"></script>
+<script src="combat/creature-fx.js"></script>
+<script src="combat/cels.js"></script>
+<script src="combat/actors.js"></script>
+<script src="combat/puppet.js"></script>
+<script src="combat/guardians.js"></script>
+<script src="combat/keeper.js"></script>
+<script src="combat/mine-poses.js"></script>
+<script src="combat/road-poses.js"></script>
+<script src="combat/scene.js"></script>
+<script src="combat/guide.js"></script>
+<script src="combat/hud.js"></script>
+<script src="encounter.js"></script>
+<script src="towns.js"></script>
+<script src="trail.js"></script>
+<script src="approach.js"></script>
+<script src="roaming.js"></script><script src="journey.js"></script>
+<script src="writing.js"></script>
+<script src="scenes.js"></script>
+<script src="cinema/voices.js"></script>
+<script src="theater/stems.js"></script>
+<script src="theater/projector.js"></script>
+<script src="theater/traveler/layers.js"></script>
+<script src="theater/face/layers.js"></script>
+<script src="theater/friends/layers.js"></script>
+<script src="theater/road.js"></script>
+<script src="theater/performance.js"></script>
+<script src="theater/reels.js"></script>
+<script src="theater/play.js"></script>
+<script src="grove/inside.js"></script>
+<script src="grove/coast.js"></script>
+<script src="grove/script.js"></script>
+<script src="grove/locks.js"></script>
+<script src="grove/places.js"></script>
+<script src="grove/scene.js"></script>
+<script src="grove/walk.js"></script>
+<script src="grove/chapter.js"></script>
+<script src="voyage/places.js"></script>
+<script src="voyage/line.js"></script>
+<script src="voyage/games.js"></script>
+<script src="voyage/views.js"></script>
+<script src="voyage/abbey.js"></script>
+<script src="voyage/organ.js"></script>
+<script src="voyage/rest.js"></script>
+<script src="crossing/rooms.js"></script>
+<script src="crossing/quay.js"></script>
+<script src="crossing/city.js"></script>
+<script src="crossing/spire.js"></script>
+<script src="crossing/games.js"></script>
+<script src="crossing/view.js"></script>
+<script src="campaign.js"></script>
+<script src="returns/contents.js"></script>
+<script src="returns/door.js"></script>
+<script src="sequel/dawn.js"></script>
+<script src="quests/films.js"></script>
+<script src="returns/pets.js"></script>
+<script src="returns/round.js"></script>
+<script src="returns/games.js"></script>
+<script src="returns/view.js"></script>
+<script src="sequel/view.js"></script>
+<script src="sequel/early.js"></script>
+<script src="sequel/late.js"></script>
+<script src="sequel/finale.js"></script>
+<script src="sequel/morning.js"></script>
+<script src="voyage/chapter.js"></script>
+<script src="pause/lettering.js"></script>
+<script src="pause/sound.js"></script>
+<script src="pause.js"></script>
+<script src="quests/stories.js"></script>
+<script src="quests/trials.js"></script>
+<script src="quests/places.js"></script>
+<script src="quests/quests.js"></script>
+<script src="copper/story.js"></script>
+<script src="copper/devices.js"></script>
+<script src="copper/maps.js"></script>
+<script src="copper/view.js"></script>
+<script src="copper/works.js"></script>
+<script src="dungeons/fields.js"></script>
+<script src="dungeons/fields3.js"></script>
+<script src="dungeons/fields8.js"></script>
+<script src="dungeons/fields13.js"></script>
+<script src="dungeons/ends.js"></script>
+<script src="dungeons/story.js"></script>
+<script src="dungeons/mechanisms.js"></script>
+<script src="dungeons/walk.js"></script>
+<script src="dungeons/ferry.js"></script>
+<script src="dungeons/chart.js"></script>
+<script src="dungeons/view.js"></script>
+<script src="dungeons/route.js"></script>
+<script>
+/* STILLWORLD · The Seventh Minute
+   A single input, save and animation loop for the entire chapter. */
+(async function(){
+'use strict';
+const fieldStarts={"1":{"version":1,"stage":"copper","grove":null,"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":273.0500000000278,"pos":null,"growth":{"xp":90,"steps":1,"bag":[0,1,2,6],"gear":[-1,-1,-1],"skills":[0,0,0],"clears":{"bridge":"bridge"},"coins":40},"copper":{"room":"cwWind","seen":{"cwHall":true,"cwPump":true,"cwSort":true,"cwSpan":true,"cwWind":true},"devices":{"pump":{"cursor":1,"levels":[4,4,4]},"rail":{"cursor":2,"levels":[-1,1,-1]}},"valves":0,"stoker":false,"cooled":false,"x":756.0954544295047,"y":275,"dir":"E","cwStart":true,"cwPump":true,"pump":true,"cwReady":true,"cwPoints":true,"route":"trestle","cwBrake":true,"pin":true,"down":true,"cwBreak":true,"cage":true,"cwCage":true,"field":{"home":{"room":"cwWind","x":756.0954544295047,"y":275,"dir":"E"},"gate":{"room":"cwCast","x":143,"y":316,"dir":"E"},"entered":true,"seen":{"start":1},"x":746,"y":842,"dir":"N","under":false,"active":true}}},"2":{"version":1,"stage":"bough","grove":{"room":"hall","channels":[3,5,6,6,9,6,5,12,5],"recruited":true,"arrived":true,"ledger":true,"pantry":true,"host":true,"boots":false,"picnic":true,"parcel":true,"shell":true,"groveIntro":true,"pool":true,"hallIntro":true,"tree":true,"star":true,"flower":true,"x":1524.107774641882,"y":337.25243558256403,"dir":"E","field":{"home":{"room":"hall","x":1524.107774641882,"y":337.25243558256403,"dir":"E"},"gate":{"room":"vault"},"entered":true,"machine":{},"seen":{"start":1},"x":716,"y":972,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":436.2000000000649,"pos":null,"growth":{"xp":325,"steps":3,"bag":[0,1,2,6,28,7],"gear":[-1,-1,-1,-1],"skills":[0,0,0,2],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine"},"coins":290,"stock":1,"trades":[1,7],"lineup":[3,1,2],"pack":[0],"weapon":[-1,-1,-1,0],"armor":[-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35}}},"3":{"version":1,"stage":"sound","grove":{"room":"salt","seen_rill":true,"fish":true,"rinsed":true,"pieces":[],"list":true,"case":true,"seen_harbor":true,"joined":true,"oil":true,"seen_salt":true,"sea":true,"river":true,"x":836.1077746419007,"y":200.10777464188993,"dir":"N","field":{"home":{"room":"salt","x":836.1077746419007,"y":200.10777464188993,"dir":"N"},"gate":{"room":"works3","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":753,"y":983,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":1,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":628.0499999999765,"pos":null,"growth":{"xp":555,"steps":5,"bag":[0,1,2,6,28,7,9],"gear":[-1,-1,-1,-1,-1],"skills":[0,0,0,2,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden"},"coins":440,"stock":1,"trades":[1,7],"lineup":[3,1,2],"pack":[0],"weapon":[-1,-1,-1,0,-1],"armor":[-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35},"voyage":3}},"4":{"version":1,"stage":"cantor","grove":{"room":"cloister","seen_abbey":true,"joined":true,"bag":true,"linnet":true,"reeds":true,"seen_cloister":true,"rug":true,"peal":["sun","moon","sun"],"unlatched":true,"x":831.8514613495398,"y":293.1855806016541,"dir":"N","field":{"home":{"room":"cloister","x":831.8514613495398,"y":293.1855806016541,"dir":"N"},"gate":{"room":"choir","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":180,"y":915,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":2,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":785.7499999998331,"pos":null,"growth":{"xp":835,"steps":7,"bag":[0,1,2,6,28,7,9,11],"gear":[-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell"},"coins":670,"stock":1,"trades":[1,7],"lineup":[3,1,2],"pack":[0],"weapon":[-1,-1,-1,0,-1,-1],"armor":[-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65},"voyage":4}},"5":{"version":1,"stage":"quay","grove":{"room":"dock","seen_quay":true,"joined":true,"kit":true,"hose":true,"seen_dock":true,"work":{"ballast":[0,0,0,0]},"weighed":true,"chain":true,"x":837.1407832308856,"y":400.64078323087864,"dir":"N","field":{"home":{"room":"dock","x":837.1407832308856,"y":400.64078323087864,"dir":"N"},"gate":{"room":"wreck","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":765,"y":960,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":3,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":984.7499999996521,"pos":null,"growth":{"xp":1175,"steps":9,"bag":[0,1,2,6,28,7,9,11,13],"gear":[-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus"},"coins":805,"stock":1,"trades":[1,7,12],"lineup":[3,1,2],"pack":[0,11],"weapon":[1,-1,-1,0,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50},"voyage":5}},"6":{"version":1,"stage":"city","grove":{"room":"walk","seen_city":true,"joined":true,"ivo":true,"parcel":true,"seen_walk":true,"west":true,"east":true,"work":{"twins":[-2,1]},"rang":true,"x":834.4796179957194,"y":221.7563132923471,"dir":"N","field":{"home":{"room":"walk","x":834.4796179957194,"y":221.7563132923471,"dir":"N"},"gate":{"room":"hall","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":127,"y":976,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":4,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1131.3999999995187,"pos":null,"growth":{"xp":1515,"steps":11,"bag":[0,1,2,6,28,7,9,11,13,15],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch"},"coins":1080,"stock":1,"trades":[1,7,12],"lineup":[3,1,2],"pack":[0,11],"weapon":[1,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90},"voyage":6}},"7":{"version":1,"stage":"spire","grove":{"room":"bridge","seen_pier":true,"kit":true,"supper":true,"warn":true,"horn":true,"seen_bridge":true,"ivory":true,"jade":true,"work":{"gears":[2,1,1]},"gears":true,"x":841.1572875253818,"y":280.0126265847017,"dir":"N","field":{"home":{"room":"bridge","x":841.1572875253818,"y":280.0126265847017,"dir":"N"},"gate":{"room":"engine","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":1484,"y":435,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":5,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1298.7499999993665,"pos":null,"growth":{"xp":1905,"steps":13,"bag":[0,1,2,6,28,7,9,11,13,15,17],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk"},"coins":1220,"stock":1,"trades":[1,7,12,16],"lineup":[3,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70},"voyage":7}},"8":{"version":1,"stage":"round","grove":{"room":"lane","seen_red":true,"seen_cutting":true,"cabin":true,"lamp":true,"mechanisms":{"signal":[0,1],"stamp":[353]},"lever":true,"safe":true,"seen_lane":true,"door":true,"clock":true,"delivered":true,"seen_home":true,"bench":true,"supper":true,"scarf":false,"message":true,"x":298.5786437626817,"y":390.5431354951513,"dir":"N","field":{"home":{"room":"lane","x":298.5786437626817,"y":390.5431354951513,"dir":"N"},"gate":{"room":"platform","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":766,"y":944,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":6,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1525.3999999991604,"pos":null,"growth":{"xp":2310,"steps":15,"bag":[0,1,2,6,28,7,9,11,13,15,17,19],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor"},"coins":1465,"stock":1,"trades":[1,7,12,16],"lineup":[3,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120},"voyage":8,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder"}},"9":{"version":1,"stage":"soundings","grove":{"room":"pilgrim","seen_pilgrim":true,"office":true,"coil":true,"mechanisms":{"winch":[2,3,1]},"joined1":true,"x":1493.4708691207843,"y":412.0798936019576,"dir":"N","field":{"home":{"room":"pilgrim","x":1493.4708691207843,"y":412.0798936019576,"dir":"N"},"gate":{"room":"saltmead","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":741,"y":954,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":7,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1635.4999999990603,"pos":null,"growth":{"xp":2735,"steps":17,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster"},"coins":1680,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120},"voyage":9,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1]}},"10":{"version":1,"stage":"branches","grove":{"room":"lanterns","seen_boughAfter":true,"tansy":true,"seen_lanterns":true,"mechanisms":{"marks":[1,2,0]},"joined3":true,"x":829.2728175868494,"y":190.77281758684433,"dir":"N","field":{"home":{"room":"lanterns","x":829.2728175868494,"y":190.77281758684433,"dir":"N"},"gate":{"room":"crossing","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":753,"y":949,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":8,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1761.199999998946,"pos":null,"growth":{"xp":3185,"steps":19,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan"},"coins":1900,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120},"voyage":10,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3]}},"11":{"version":1,"stage":"depths","grove":{"room":"beacon","seen_beacon":true,"bells":true,"seen_loft":true,"mechanisms":{"wheel":[2,0,3]},"joined4":true,"toy":true,"x":1190.1941738241665,"y":565.8058261758426,"dir":"N","field":{"home":{"room":"beacon","x":1190.1941738241665,"y":565.8058261758426,"dir":"N"},"gate":{"room":"pressure","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":661,"y":967,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":9,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":1895.349999998824,"pos":null,"growth":{"xp":3485,"steps":20,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar"},"coins":2130,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120},"voyage":11,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4]}},"12":{"version":1,"stage":"station","grove":{"room":"coach","seen_coach":true,"joined6":true,"bess":true,"case":true,"cup":true,"x":833.1485386504604,"y":503.99612229020573,"dir":"N","field":{"home":{"room":"coach","x":833.1485386504604,"y":503.99612229020573,"dir":"N"},"gate":{"room":"siding","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":172,"y":946,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":10,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true,"saw_diver":true,"diver":true,"met_diver":true,"carFirst":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":2023.1499999987077,"pos":null,"growth":{"xp":4200,"steps":23,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22,23],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar","diver":"diver"},"coins":2470,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120,"cache12":100},"voyage":12,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4,5,6]}},"13":{"version":1,"stage":"sender","grove":{"room":"canal","seen_docket":true,"joined7":true,"pencil":true,"handRoute":true,"chosen":true,"mechanisms":{"press":[1,2,0]},"press":true,"seen_canal":true,"ivo":true,"leftHand":true,"pay":true,"delivered":true,"x":1415.0660171779793,"y":471.9339828220168,"dir":"N","field":{"home":{"room":"canal","x":1415.0660171779793,"y":471.9339828220168,"dir":"N"},"gate":{"room":"scales","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":791,"y":963,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":11,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true,"saw_diver":true,"diver":true,"met_diver":true,"carFirst":true,"saw_conductor":true,"conductor":true,"met_conductor":true,"witnessFirst":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":2224.449999999327,"pos":null,"growth":{"xp":4765,"steps":25,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22,23,24],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar","diver":"diver","conductor":"conductor"},"coins":2825,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120,"cache12":100,"cache13":105},"voyage":13,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4,5,6,7]}},"14":{"version":1,"stage":"doorway","grove":{"room":"lock","seen_survey":true,"register":true,"routes":true,"mechanisms":{"path":[1,2,2,0,1,0]},"atlas":true,"seen_lock":true,"board":true,"bell":true,"sacks":true,"stairsFirst":true,"decided":true,"x":1008.632034355969,"y":387.190296114366,"dir":"N","field":{"home":{"room":"lock","x":1008.632034355969,"y":387.190296114366,"dir":"N"},"gate":{"room":"threshold","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":137,"y":966,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":12,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true,"saw_diver":true,"diver":true,"met_diver":true,"carFirst":true,"saw_conductor":true,"conductor":true,"met_conductor":true,"witnessFirst":true,"saw_bailiff":true,"bailiff":true,"met_bailiff":true,"handRoute":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":2371.6999999998625,"pos":null,"growth":{"xp":5355,"steps":27,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22,23,24,25],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar","diver":"diver","conductor":"conductor","bailiff":"bailiff"},"coins":3195,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120,"cache12":100,"cache13":105,"cache14":110},"voyage":14,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4,5,6,7]}},"15":{"version":1,"stage":"minutes","grove":{"room":"bellwalk","firstHigh":true,"seen_bellwalk":true,"stairs":true,"ferry":true,"bell":true,"x":1199.7524355825683,"y":430.2524355825598,"dir":"N","field":{"home":{"room":"bellwalk","x":1199.7524355825683,"y":430.2524355825598,"dir":"N"},"gate":{"room":"measure","dir":"N"},"entered":true,"machine":{},"seen":{"start":1},"x":772,"y":967,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":13,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true,"saw_diver":true,"diver":true,"met_diver":true,"carFirst":true,"saw_conductor":true,"conductor":true,"met_conductor":true,"witnessFirst":true,"saw_bailiff":true,"bailiff":true,"met_bailiff":true,"handRoute":true,"saw_sentinel":true,"sentinel":true,"met_sentinel":true,"stairsFirst":true},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":2501.850000000336,"pos":null,"growth":{"xp":5930,"steps":29,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22,23,24,25,26],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar","diver":"diver","conductor":"conductor","bailiff":"bailiff","sentinel":"sentinel"},"coins":3465,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120,"cache12":100,"cache13":105,"cache14":110},"voyage":15,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4,5,6,7]}},"16":{"version":1,"stage":"morning","grove":{"room":"laneDawn","seen_laneDawn":true,"garden":true,"sat":true,"baker":true,"survey":true,"x":284.8883476483114,"y":390.26893987705495,"dir":"N","field":{"home":{"room":"laneDawn","x":284.8883476483114,"y":390.26893987705495,"dir":"N"},"gate":{"room":"hill","dir":"N"},"entered":true,"seen":{"start":1},"x":752,"y":957,"dir":"N","under":false,"active":true}},"flags":{"coastStop":true,"bayArrival":true,"pip":true,"ferry":true,"boats":true,"briefed":true,"joined":true,"taken":false,"saw_coffin":true,"saw_parasol":true,"eastStop":true,"saw_ray":true,"bridgeIntro":true,"bridgeWon":true,"pouch":true,"northStop":true,"worksArrival":true,"supper":true,"cart":true,"forge":true,"wheel":true,"mill":true,"brake":true,"saw_stoker":true,"stoker":true,"met_stoker":true,"mineIntro":true,"mineWon":true,"saw_lacewing":true,"saw_warden":true,"warden":true,"fights":14,"met_warden":true,"ferryNorth":true,"boots":false,"picnic":true,"tidebell":true,"met_tidebell":true,"bowFirst":true,"findTicket":false,"saw_whistle":true,"saw_choir":true,"chorus":true,"met_chorus":true,"voice":true,"saw_breaker":true,"winch":true,"met_winch":true,"owner":true,"saw_inspector":true,"clerk":true,"met_clerk":true,"name":true,"saw_regent":true,"governor":true,"met_governor":true,"broken":true,"warnPilots":true,"saw_postmaster":true,"postmaster":true,"met_postmaster":true,"scarf":false,"returnedPost":false,"saw_leviathan":true,"leviathan":true,"met_leviathan":true,"chartPublic":true,"saw_briar":true,"briar":true,"met_briar":true,"childrenFirst":true,"saw_diver":true,"diver":true,"met_diver":true,"carFirst":true,"saw_conductor":true,"conductor":true,"met_conductor":true,"witnessFirst":true,"saw_bailiff":true,"bailiff":true,"met_bailiff":true,"handRoute":true,"saw_sentinel":true,"sentinel":true,"met_sentinel":true,"stairsFirst":true,"saw_archive":true,"archive":true,"met_archive":true,"waited":true,"preparedArchive":false},"seed":342912941,"tide":{"read":true,"solved":true,"heard":true},"elapsed":2687.5500000010115,"pos":null,"growth":{"xp":6305,"steps":30,"bag":[0,1,2,6,28,7,9,11,13,15,17,19,20,21,22,23,24,25,26,27],"gear":[-1,-1,-1,-1,-1,-1,-1,-1],"skills":[0,0,0,2,0,0,0,0],"clears":{"bridge":"bridge","stoker":"stoker","mine":"mine","warden":"warden","tidebell":"tidebell","chorus":"chorus","winch":"winch","clerk":"clerk","governor":"governor","postmaster":"postmaster","leviathan":"leviathan","briar":"briar","diver":"diver","conductor":"conductor","bailiff":"bailiff","sentinel":"sentinel","archive":"archive"},"coins":3655,"stock":1,"trades":[1,7,12,16],"lineup":[0,1,2],"pack":[0,11,15],"weapon":[2,-1,-1,0,-1,-1,-1,-1],"armor":[-1,-1,-1,-1,-1,-1,-1,-1],"chapter2":true,"grants":{"pantry":35,"ferry":25,"lostPost":45,"names":35,"gauge":65,"choir":80,"postbag":50,"salvage":90,"register":100,"provisions":70,"regulator":120,"cache12":100,"cache13":105,"cache14":110},"voyage":16,"reunited":true,"pets":{"cinder":{"games":0,"found":false,"evolved":false}},"companion":"cinder","recovered":[2,0,1,3,4,5,6,7]}}};
+function selectedField(){
+ const id=location.hash.slice(1);
+ return /^(?:[1-9]|1[0-6])$/.test(id)&&fieldStarts[id]?Number(id):2
+}
+const fieldNumber=selectedField(),fieldName=FieldAtlas[fieldNumber].name;
+document.title='STILLWORLD · '+fieldName+' · Field preview';
+document.querySelector('main').setAttribute('aria-label','STILLWORLD, '+fieldName+' preview');
+window.addEventListener('hashchange',()=>{if(selectedField()!==fieldNumber)location.reload()});
+const el=id=>document.getElementById(id),canvas=el('view'),im={},c=canvas.getContext('2d',{alpha:false});
+const keys=new Set(),storageKey='magnusoft.stillworld.preview.field.1.'+fieldNumber,prefsKey=storageKey+'.settings';
+const media=matchMedia('(prefers-reduced-motion: reduce)');
+const {panel,words,gem,box,bead}=TideUI,gold='#ffd58a',cream='#fff1d6',sea='#92eadf',rose='#ffa890';
+const {min,max,floor,round}=Math;
+const route=['title','ridge','coast','bay','tide','post','east','bridge','register','north','works','copper','mine','wire','end',...Object.values(StillCampaign.shortcuts)];
+const places=['The Seventh Minute','The Road Home','The west road','Lantern Bay','The Tide Room','The sorting shed','The post road','Bell Bridge','The east arch','The mill road','Cinderwick','Copperworks','The Copper Lift','The copper line','The Seventh Minute',...StillCampaign.chapters.slice(1,StillCampaign.built).map(ch=>ch.title)];
+const voyage=()=>StillCampaign.voyages[stage]||0;
+const isRoad=stage=>['coast','east','north'].includes(stage);
+const isTown=stage=>['bay','post','works'].includes(stage);
+const ok=code=>['KeyE','Space','Enter','NumpadEnter','KeyZ'].includes(code);
+const direction=k=>Number(['KeyD','KeyS'].includes(k))-Number(['KeyA','KeyW'].includes(k));
+async function load(){
+ // Limit simultaneous decode work on systems with a small image cache.
+ // Browsers can evict a decoded surface while its source remains valid.
+ const queue=Object.entries(ArtFiles);
+ async function worker(){
+   while(queue.length){
+     const [id,src]=queue.shift(),pic=new Image();
+     await new Promise((ready,fail)=>{
+       pic.onload=()=>{pic.onload=pic.onerror=null;ready()};
+       pic.onerror=()=>fail(new Error('Could not load '+id));pic.src=src
+     });
+     im[id]=pic
+   }
+ }
+ await Promise.all(Array.from({length:5},worker))
+}
+try{await Promise.all([load(),PauseLettering.loaded.catch(()=>{})])}catch(e){el('loading').textContent='An illustration could not load. Open the complete offline file.';throw e}
+const road=OpeningView(c,im),music=StillSound(),sound=BattleSound(),fx=TideAudio;
+let storeWorks=true;
+function get(k){try{return JSON.parse(localStorage.getItem(k))}catch{storeWorks=false;return null}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{storeWorks=false;return false}}
+function valid(s){return s?.version===1&&route.slice(1).includes(s.stage)&&s.flags&&Number.isFinite(s.elapsed)}
+let memory=get(storageKey);if(!valid(memory))memory=null;
+// Each starting chapter gets its own continuous journey, including later chapters.
+const launches=StillCampaign.shortcuts;
+const quickKeys={2:storageKey+'.grove',3:storageKey+'.sound',4:storageKey+'.cantor',5:storageKey+'.quay',6:storageKey+'.city',7:storageKey+'.spire',8:storageKey+'.round'};
+for(const [n,id] of Object.entries(launches))if(n>8)quickKeys[n]=storageKey+'.'+id;
+const slots={};
+let inQuick=0;
+for(const [n,key] of Object.entries(quickKeys)){
+ const save=get(key);
+ if(valid(save)&&route.indexOf(save.stage)>=route.indexOf(launches[n]))slots[n]=save
+}
+let settings=get(prefsKey)||{},zoom=[0,1,2].includes(settings.zoom)?settings.zoom:1,mute=!!settings.mute,timing=settings.timing==='active'?'active':'wait';
+const preferences=()=>put(prefsKey,{zoom,mute,timing});
+let stage='title',scene=null,wild=null,combat=null,foe=null,dialogue=null,overlay=null,paused=false,tab=0;
+let flags={},seed=0,tide={},elapsed=0,clock=0,stageTime=0,last=null,transition=null,notice='',until=0,titleCursor=0,started=false;
+let film=null;
+// Older saves predate the last-played marker. Prefer the main story when
+// that marker is missing, then the furthest numbered occupied slot.
+const lastKey=storageKey+'.last';
+const recorded=get(lastKey);
+const hasSave=n=>n===1?!!memory:!!slots[n];
+let lastJourney=Number.isInteger(recorded)&&hasSave(recorded)?recorded:
+  memory?1:Number(Object.keys(slots).at(-1))||0;
+const titleOptions=['Start','Continue','Options'];
+titleCursor=lastJourney?1:0;
+let titleSettings=false;
+let growth=TrailGrowth.restore();
+const teamBook=PartyPage(c,im,()=>{save();current()?.refresh?.()});
+let outing=null,copperRun=null;
+const current=()=>combat||outing||scene;
+function playFilm(id,resume){
+ if(media.matches||film)return false;
+ moveFocus();
+ film={...ChapterCinema(api,id),resume,time:0,ac:null,gain:null};
+ live(film.title+'. X to skip.');
+ mix();
+ if(!transition)rollSound();
+ return true
+}
+function rollSound(){
+ const Context=window.AudioContext||window.webkitAudioContext;
+ if(!Context||!film||film.ac)return;
+ try{
+   const a=film.ac=new Context(),bus=film.gain=a.createGain();
+   bus.gain.value=mute?0:1;bus.connect(a.destination);
+   const shot=film;
+   ChapterMix(a,bus,film.id,()=>shot.time).then(track=>{
+      if(film===shot)shot.audio=track;
+      else if(track&&a.state!=='closed')track.stop()
+    }).catch(error=>{
+     if(film===shot){console.warn('Film audio unavailable',error);live('Film audio unavailable. Subtitles are on.')}
+   });
+   if(!paused)a.resume().catch(()=>{})
+ }catch{if(film.ac)film.ac.close().catch(()=>{});film.ac=null}
+}
+function endFilm(skip=false,drop=false){
+ const shot=film;if(!shot)return;
+ film=null;shot.release();
+ if(shot.ac){
+   shot.audio?.stop();
+   setTimeout(()=>shot.ac.close().catch(()=>{}),100)
+ }
+ moveFocus();
+ if(!drop){mix();shot.resume(skip)}
+}
+const live=text=>{el('live').textContent=text};
+const fieldGuide=FieldGuide(c,im,live);
+function sightings(){
+ const known=['parasol','coffin','ray'].filter(id=>flag('saw_'+id)||flag('met_'+id));
+ if(flag('bridgeIntro')||flag('bridgeWon')||stage==='bridge')known.push('keeper');
+ if(flag('saw_stoker')||growth.clears.stoker)known.push('stoker');
+ if(flag('mineIntro')||flag('mineWon')||stage==='mine')known.push('slag','whistle');
+ for(const id of ['warden','lacewing','choir','breaker','inspector','regent','postmaster','leviathan','briar','diver','conductor','bailiff','sentinel','archive'])if(flag('saw_'+id))known.push(id);
+ for(const id of Object.keys(BellBattle.rules.quests))if(flag('saw_'+id)||growth.clears[id])known.push(id);
+ if(flag('saw_slag')&&!known.includes('slag'))known.push('slag');
+ if(flag('saw_whistle')&&!known.includes('whistle'))known.push('whistle');
+ return known
+}
+const tip=(text,seconds=3)=>{notice=text;until=clock+seconds;live(text)};
+const flag=k=>flags[k];
+const musicFor=()=>combat||stage==='mine'||stage==='bridge'?'atb':stage==='tide'?'room':'road';
+// Sync against location and battle state, never against a timer or input guess.
+let localPaused=null,worldMap=false;
+const localMap=()=>!combat&&!!(current()?.atlas||current()?.chart);
+function score(){
+ if(!started)return;
+ const mode=musicFor(),atb=mode==='atb';
+ const atlas=paused&&tab===1&&(!localMap()||worldMap)&&(!flags.broken||voyage()>8)&&!atb;
+ const id=atlas?'road':atb?sound.score:outing?.music||GameScore.place(stage,scene?.room,scene?.interior?.(),music.current);
+ const shop=id==='store'&&tab===3;
+ const stop=document.hidden||!!film||paused&&!shop&&!atlas;
+ GameScore.mix(id,stop,mute,dialogue ? .63 : shop||atlas ? .78 : 1,atb?sound.revision:0);
+ const silent=stop||mode!=='road'||!!(id&&GameScore.available);
+ if(localPaused!==silent){localPaused=silent;music.pause(silent)}
+}
+function surface(){
+ const room=outing?.story.art||scene?.room;
+ if(!outing&&scene?.field)return ['','stone','grass','water','stone','water','stone','stone','dirt','water','grass','water','wood','stone','water','wood','grass'][scene.field];
+ if(['salt','wreck','works3','cwPump','cwValve'].includes(room))return 'water';
+ if(['square','grove','lane'].includes(room)||stage==='ridge')return 'grass';
+ if(isRoad(stage)||room==='cutting')return 'dirt';
+ if(scene?.interior?.()||['quay','rill','pier','harbor','red','home'].includes(room)||['bay','post'].includes(stage))return 'wood';
+ return 'stone'
+}
+function mix(){
+  const mode=musicFor(),stop=paused||document.hidden||!started||!!film;
+ if(film?.ac){
+   const a=film.ac;
+   film.gain.gain.setTargetAtTime(mute?0:1,a.currentTime,.015);
+   (paused||document.hidden?a.suspend():a.resume()).catch(()=>{})
+ }
+  for(const a of [music,fx,sound])a.mute(mute);
+  GameEffects.mute(mute);GameEffects.quiet(document.hidden);
+  if(mute||document.hidden)PauseChimes.play('',true);
+  score();fx.pause(stop||mode==='atb');sound.pause(stop||mode!=='atb')
+}
+function unlock(){
+ if(started)return;
+ started=true;
+ GameScore.unlock();GameEffects.unlock(PauseChimes.unlock());
+ music.start();fx.start();sound.unlock();mix()
+}
+// Rewards are committed with the exact field action, before saving. Only the
+// short feedback message uses a display timer. It cannot grant another reward.
+let earned=null,lastXP=0;
+function fieldGain(){
+ if(!earned||paused||dialogue||film||overlay||combat||stage==='end'||stage==='title'||transition)return;
+ const {xp,lv,training,remaining}=earned;
+ const ui=MenuInk(c,im),label='+'+xp+' XP     ·     Level '+lv;
+ c.save();
+ if(!media.matches)c.globalAlpha=min(1,remaining*5);
+ ui.gradient(0,463,313,60,[[0,'#0a0719ed'],[.7,'#0a0719dc'],[1,'#0a071900']],true);
+ ui.type(label,21,474,ui.gold,0,242);
+ ui.type(training?'K   New training point':TrailGrowth.thresholds[lv]?TrailGrowth.thresholds[lv]-growth.xp+' XP to next level':'Maximum level',21,498,ui.mint,0,241);
+ c.restore()
+}
+function save(){
+ if(stage==='title')return;
+ const journal=scene?.snapshot?.(),G=TrailGrowth;
+ G.progress(growth,G.chapterOf(growth)===1?flags:journal,stage==='end');
+ if(!transition&&!combat&&stage!=='bridge'&&stage!=='mine'&&!journal?.completed&&growth.xp>lastXP){
+   const lv=G.level(growth.xp),xp=growth.xp-lastXP;
+   const training=G.points(growth)>G.points({...growth,xp:lastXP});
+   earned={xp,lv,training,remaining:3.3};
+   live('Party earned '+xp+' XP. Level '+lv+'.'+(training?' New training point.':''))
+ }
+ lastXP=growth.xp;
+ if(journal?.completed||combat)earned=null;
+ const state=scene?.state?.(),pos=isTown(stage)&&state?{x:state.x,y:state.y,dir:state.dir,inside:state.inside}:null;
+ const next={version:1,stage,grove:journal,flags:{...flags},seed,tide:{...tide},elapsed,pos,growth:structuredClone(growth)};
+ if(stage==='copper'||(copperRun&&(stage==='works'||stage==='mine')))next.copper=stage==='copper'?journal:copperRun;
+ if(stage==='copper')next.grove=null;
+ if(inQuick){slots[inQuick]=next;put(quickKeys[inQuick],next)}
+ else {memory=next;put(storageKey,memory)}
+ const n=inQuick||1;
+ if(lastJourney!==n){lastJourney=n;put(lastKey,n)}
+}
+function mark(k,data={}){flags[k]=true;Object.assign(flags,data);if(k==='joined'&&growth.harbor)TrailGrowth.joinPip(growth);save()}
+function reward(id){
+ const slot=foe?.slot||id,receipt=TrailGrowth.award(growth,id,slot);
+ if(!receipt)return null;
+ GameEffects.play('pickup');
+ if(flags.rested)delete flags.rested;
+ if(foe&&stage==='copper')mark(slot,{['met_'+id]:true});
+ else if(foe)mark(slot,{fights:(flags.fights||0)+1,['met_'+id]:true});
+ else mark(id+'Won');
+ live('Victory. '+receipt.xp+' XP. '+receipt.coins+' coins.'+
+      (receipt.name?' Received '+receipt.name+'.':'')+(receipt.ability?' Learned '+receipt.ability+'.':'')+
+      (receipt.up?' Level '+receipt.level+'.':'')+' Press E to continue.');
+ return receipt
+}
+function checkpoint(data){
+ if(stage==='tide')Object.assign(tide,data);
+ else if(data.cleared)flags[stage+'Won']=true;
+ save()
+}
+function done(out){
+ if(stage==='bridge'||stage==='mine')flags[stage+'Won']=!!out?.won;
+ go(route[route.indexOf(stage)+1])
+}
+function moveFocus(){keys.clear();notice=''}
+function go(to,resume=null){
+ if(transition||!to)return;
+ moveFocus();transition={to,resume,t:0,swap:false}
+}
+function shortcut(n,restart=false){
+ inQuick=n;
+ const saved=!restart&&slots[n];
+ if(saved){go(saved.stage,saved);return}
+ const G=TrailGrowth;
+ flags={joined:true,taken:false,quick:true};growth=G.restore();
+ if(n>=3){
+   G.beginChapter(growth);G.recruit(growth);
+   flags.ferryNorth=false;
+   for(let i=3;i<n;i++){G.beginVoyage(growth,i);G.join(growth,i+1)}
+   if(n>=4)flags.bowFirst=true;
+   if(n>=5)flags.voice=true;
+   if(n>=6)flags.owner=true;
+   if(n>=7)flags.name=true;
+   if(n>=8)flags.warnPilots=true;
+   if(n>=9)Object.assign(flags,{scarf:false,chartPublic:true,childrenFirst:true,carFirst:true,stairsFirst:true});
+ }
+ seed=crypto.getRandomValues(new Uint32Array(1))[0];tide={};elapsed=0;go(launches[n])
+}
+function fresh(){
+ inQuick=0;
+ const entry=structuredClone(fieldStarts[fieldNumber]);
+ go(entry.stage,entry)
+}
+function resumeTraining(snapshot){
+ if(snapshot.growth)return TrailGrowth.restore(snapshot.growth);
+ // Earlier journals counted victories separately from encounters passed
+ // after a loss. Never give XP just because a road marker is gone.
+ const party=TrailGrowth.restore(),f=snapshot.flags;
+ for(const id of ['bridge','mine'])if(f[id+'Won'])TrailGrowth.award(party,id);
+ const known=['east','north'].flatMap(id=>RoadRoster(id,snapshot.seed)).filter(q=>f[q.slot]&&f['met_'+q.kind]);
+ const kinds=new Set();
+ let left=f.fights||0;
+ for(const repeated of [false,true])for(const q of known){
+   if(left<=0||kinds.has(q.kind)!==repeated||party.clears[q.slot])continue;
+   TrailGrowth.award(party,q.kind,q.slot);kinds.add(q.kind);left--
+ }
+ return party
+}
+function start(to,resume){
+ const from=stage;
+ if(resume)copperRun=resume.copper??null;
+ else if(from==='copper')copperRun=scene.snapshot();
+ else if(to!=='copper')copperRun=null;
+ earned=null;
+ endFilm(true,true);
+ scene?.destroy?.();combat?.destroy?.();combat=wild=dialogue=scene=overlay=foe=outing=null;
+ stage=to;stageTime=0;titleCursor=lastJourney?1:0;moveFocus();tab=0;
+ if(resume){flags={...resume.flags};seed=resume.seed;tide={...resume.tide};elapsed=resume.elapsed;growth=resumeTraining(resume);if(growth.harbor&&flags.joined)TrailGrowth.joinPip(growth)}
+ if(stage==='title'){inQuick=0;music.cue('reset')}
+ else if(stage==='bough'){
+    TrailGrowth.beginChapter(growth);
+    scene=FieldRoute(api,growth,2,resume?.grove,(a,b)=>LanternGrove(a,growth,seed,b));
+    scene.begin()
+ }
+ else if(voyage()){
+    if(stage==='cantor')ChoirArmor(im,'Field');
+    if(voyage()>=5)SpindleArmor(im,'Field');
+    if(voyage()>=8)flags.broken=true;
+    TrailGrowth.beginVoyage(growth,voyage());
+    scene=FieldRoute(api,growth,voyage(),resume?.grove,(a,b)=>Voyage(a,growth,seed,b,voyage()));
+    scene.begin();
+    if(growth.trip)openOuting(growth.trip.i,true)
+ }
+ else if(stage==='end'){music.cue('end')}
+ else if(stage==='ridge'){music.cue('reset');scene=SliceRidge(api);playFilm('ridge',()=>scene.afterFilm())}
+ else if(isRoad(to)){
+   scene=Journey(api,to);if(stage!=='coast'){wild=Roadlife(api,to,seed);wild.tick(0,scene.state())}
+   music.cue('return')
+ }else if(isTown(to)){
+   scene=SliceSettlement(api,to,resume?.pos||(from==='copper'&&to==='works'?{x:1157,y:463,dir:'S'}:null));
+   const intro=to==='works'?'worksArrival':to==='bay'?'bayArrival':null;
+   if(intro&&!flags[intro])say(intro,()=>{mark(intro);tip(scene.goal())})
+ }else if(to==='copper'){
+   scene=FieldRoute(api,growth,1,copperRun,(a,b)=>Copperworks(a,growth,b,from));
+   scene.begin()
+ }else if(to==='tide')scene=SliceTide(api,tide);
+ else if(to==='register'||to==='wire'){scene=SliceStory(api,to);scene.begin()}
+ else {
+   scene=SliceEncounter(api,to,flags[to+'Won']);
+   if(!flag(to+'Intro')&&!flag(to+'Won'))say(to+'Intro',()=>mark(to+'Intro'))
+ }
+ mix();save();
+ if(!dialogue)live(places[route.indexOf(stage)])
+}
+function engage(q){
+ moveFocus();foe=q;
+ const encounter=Object.create(api);
+ encounter.entry=wild.approach(scene);
+ encounter.done=({won})=>{
+   combat.destroy();combat=null;moveFocus();
+   if(!won)mark(q.slot);
+   foe=null;wild.tick(0,scene.state());mix();tip((won?'Defeated ':'Passed ')+q.label+'. '+scene.goal(),3.6)
+ };
+ combat=SliceEncounter(encounter,q.kind);encounter.entry=null;mix()
+}
+function groveBattle(q,finish){
+ moveFocus();foe=q;
+ const encounter=Object.create(api);encounter.grove=true;encounter.copper=stage==='copper';encounter.voyage=voyage();encounter.chamber=(outing||scene).state().room;
+ encounter.done=({won})=>{
+   combat.destroy();combat=null;foe=null;moveFocus();mix();finish(won)
+ };
+ combat=SliceEncounter(encounter,q.kind,false);mix()
+}
+function storyPages(key){
+ const block=ChapterLines[key];if(!block)throw Error('Missing chapter text '+key);
+ return block.split('\n').flatMap(row=>{
+   const speaker=({'9':'Bess',V:'Venn',S:'Sable',P:'Pip',M:'Morrow',T:'Tansy',O:'Olin',B:'Bryn',N:'Nell',R:'Rue',I:'Moss',C:'Orrik',A:'Vesper',L:'Linnet',D:'Teo',F:'Linn',U:'The Archive',H:'Hal',W:'Fishmonger',Q:'Nessa',G:'Noll',J:'Hush',K:'Kit',E:'Ivo',Y:'Dad',Z:'Mrs. Fenn',X:'The ledger'})[row[0]],face=Number(row[1]);
+   const lines=[''];
+   for(const word of row.slice(3).trim().split(/\s+/)){
+     const proposed=(lines.at(-1)+' '+word).trim();
+     if(RidgeType.width(proposed)>544)lines.push(word);else lines[lines.length-1]=proposed
+   }
+   const pages=[];while(lines.length)pages.push({key,speaker,face,line:lines.splice(0,2).join('\n')});
+   return pages
+ })
+}
+function announce(){live(dialogue.pages[dialogue.page].speaker+'. '+dialogue.pages[dialogue.page].line)}
+function say(k,after){
+ moveFocus();const names=[k].flat().map(s=>s==='eastStop'&&flags.taken?'eastTaken':s);
+ if(voyage()===16&&!outing){
+   for(const key of names.slice())names.push(...QuestLog.morning(growth,key))
+ }
+ dialogue={pages:names.flatMap(storyPages),page:0,reveal:0,pageTime:clock,after};
+ fx.cue('open');announce()
+}
+function advance(back){
+ const a=dialogue,q=a.pages[a.page];
+ if(back&&a.page===0)return;
+ if(!back&&a.reveal<q.line.length){a.reveal=q.line.length;return}
+ if(back||a.page+1<a.pages.length){
+   a.page+=back?-1:1;a.reveal=0;a.pageTime=clock;fx.cue('page');announce()
+ }else{
+   moveFocus();dialogue=null;fx.cue('close');a.after?.()
+ }
+}
+function choose(title,choices,after){
+ moveFocus();overlay={kind:'choice',title,choices,after,sel:0};live(title)
+}
+function challenge(kind,after){
+ const mail=kind==='sort';moveFocus();
+ overlay={kind,after,sel:0,steps:[],answer:[2,1,0],attempts:0,error:'',
+  title:mail?'The last round':'The mill brake',choices:mail?['Bell Bridge','Clock tower','Blue door']:['One ring','Two rings','Three rings']};
+ live(overlay.title);
+}
+function answer(k){
+ const o=overlay;
+ if(direction(k)){
+   o.sel=(o.sel+direction(k)+o.choices.length)%o.choices.length;
+   fx.cue('detent');o.error='';live(o.choices[o.sel]);return
+ }
+ if(k==='KeyX'&&o.steps){GameEffects.play('back');o.steps.pop();o.error='';return}
+ if(!ok(k))return;
+ if(o.kind==='choice'){GameEffects.play('accept');overlay=null;o.after(o.sel);return}
+ if(o.sel!==o.answer[o.steps.length]){
+   o.attempts++;fx.cue('empty');o.error=o.kind==='sort'?'That stop is out of order.':'The brake stays down.';
+   if(o.attempts>=2)o.error+='   Try '+o.choices[o.answer[o.steps.length]]+'.';
+   return
+ }
+ o.steps.push(o.sel);o.error='';fx.cue('brass');
+ if(o.steps.length===3){overlay=null;fx.cue('turn');o.after()}
+}
+const api={c,im,keys,chart:FieldChart(c,im),playFilm,music,sound,road,tip,live,save:checkpoint,done,flag,mark,ok,direction,say,choose,challenge,
+  fight:groveBattle,backToWorks:()=>go('works'),hasDrawing:()=>!!copperRun?.cwLetter,book:mode=>{teamBook.open(false,mode);pause(true,3)},
+  home:()=>go('title'),checkpoint:save,
+  sail(data){Object.assign(flags,data);go(route[route.indexOf(stage)+1])},
+  harbor:()=>{const paid=TrailGrowth.openHarbor(growth);if(flags.joined)TrailGrowth.joinPip(growth);save();return paid},
+  get lineKey(){return dialogue?.pages[dialogue.page]?.key},
+  reward,bonuses:()=>{
+    const party=TrailGrowth.bonuses(growth);
+    if(foe?.prepared)party.prepared=true;
+    if(flags.rested)for(const b of party)b.haste+=12;
+    return party
+  },
+  fx:k=>['door','coin','chest','pickup'].includes(k)?GameEffects.play(k):fx.cue(k),step:()=>fx.step(keys.has('ShiftLeft')||keys.has('ShiftRight'),surface()),
+  get reduced(){return media.matches},get zoom(){return zoom},get mute(){return mute},get mode(){return timing},
+  finalMap:()=>dialogue?.pages[dialogue.page]?.key==='last'};
+const center=(s,y,color=cream,gap=1,x=480)=>words(c,x,y,s,color,gap,.5);
+function choices(o){
+ const {paper,gold,mint,gradient,sweep,type,headline,banner,keys}=MenuInk(c,im);
+ if(o.kind==='choice'){
+   // A lower third keeps the speaker and the room visible above the decision.
+   gradient(0,0,960,540,[[0,'#07051a32'],[.42,'#07051a4c'],[.63,'#09061af5'],[1,'#070417']]);
+   sweep(1,128,363,706,64,-.024);
+   banner(o.title,480,363,29,paper,560,.5);
+   o.choices.forEach((s,i)=>{
+     const x=265+430*i,on=o.sel===i;
+     if(on)sweep(0,x-209,433,442,74,-.035);
+     headline(s,x,425,328,on?40:34,-.032,on,.5)
+   });
+   keys([['A D','Choose'],['E','Confirm']]);
+   return
+ }
+ const mail=o.kind==='sort',art=mail?im.road_survey:im.works;
+ const pics=mail?[[.323,.64],[.613,.45],[.846,.75]]:[[.365,.22],[.715,.59],[.86,.53]];
+ // The three locations remain the clues. Cut each view from its original painting.
+ gradient(0,0,960,540,[[0,'#08061cc4'],[.5,'#130b22ef'],[1,'#060414']]);
+ sweep(1,-74,78,685,99,-.059);
+ headline(o.title,45,72,478,59,-.052);
+ type(mail?'Trace the mailbag’s path, starting with the first pickup.':'Call the forge, then the cart, then the mill.',47,117,paper,0,861,2);
+ const w=mail?277:338,h=mail?146:178;
+ for(let i=0;i<3;i++){
+   const on=i===o.sel,x=45+i*294,y=on?159:168;
+   const [u,v]=pics[i];
+   c.save();c.imageSmoothingEnabled=true;
+   c.beginPath();c.moveTo(x+14,y);c.lineTo(x+281,y-6);c.lineTo(x+265,y+137);c.lineTo(x,y+143);c.closePath();c.clip();
+   c.drawImage(art,art.width*u-w/2,art.height*v-h/2,w,h,x,y-6,282,149);
+   if(!on)box(c,x,y-6,282,149,'#0b072c60');
+   c.restore();
+   if(on)sweep(0,x-30,321,343,65,-.032);
+   headline(o.choices[i],x+139,317,226,on?36:31,-.032,on,.5)
+ }
+ type(mail?'ROUTE':'SIGNALS',54,374,mint,0,125,2);
+ for(let i=0;i<3;i++){
+   const filled=i<o.steps.length,x=289+i*245;
+   type(filled?o.choices[o.steps[i]]:'—',x,374,filled?gold:'#a49ab6',.5,214,2);
+   if(i)bead(c,x-123,381)
+ }
+ gradient(46,407,868,1,[[0,'#9b7a4933'],[.44,'#dbb99192'],[1,'#9b7a4933']],true);
+ type(o.error||(mail?'From the blue door to the tower, then down to the river.':'Sable’s notes     Mill  1      Cart  2      Forge  3'),480,433,o.error?'#ff9586':gold,.5,850);
+ keys([['A D','Select'],['E','Confirm'],['X','Undo']])
+}
+function titlePage(end=false){
+ const {paper,gold,mint,gradient,sweep,type,headline,banner,key,keys}=MenuInk(c,im);
+ const t=media.matches?0:stageTime;
+ if(contents.shown&&!end){contents.draw();return}
+ road.draw({id:'ridge'},t,t,!media.matches,true);
+ gradient(0,0,960,540,[[0,'#08051de0'],[.32,'#12072155'],[.51,'#09072406'],[.66,'#07061a35'],[.8,'#08061bea'],[1,'#080515fc']]);
+ gradient(0,0,566,540,[[0,'#09061ac4'],[.49,'#0a07197d'],[1,'#07061900']],true);
+ if(end){
+   type('MAGNUSOFT',480,20,gold,.5,330,5);
+   c.drawImage(im['plates/name.png'],215,43,530,95);
+   banner('The Seventh Minute',480,167,25,paper,558,.5)
+ }else c.drawImage(im['plates/name.png'],166,55,628,113);
+ if(end){
+   sweep(1,-107,260,629,91,-.063);
+   headline('End of Chapter I',40,250,397,53,-.054);
+   banner('The road from Larkwell',43,310,26,gold,397);
+   const rows=[['Bell Bridge',flags.bridgeWon?'Victory':'Earlier journal'],
+     ['Copper Lift',flags.mineWon?'Victory':'Earlier journal'],
+     ['Road victories',String(flags.fights||0)],['Time',timeText(elapsed)]];
+   rows.forEach(([name,result],i)=>{
+     type(name,44,337+i*32,paper);
+     type(result,425,337+i*32,i<2?mint:gold,1)
+   });
+   type(TrailGrowth.summary(growth),44,465,gold,0,494);
+   keys([['E','Chapter Two'],['X','Title']]);return
+ }
+ if(overlay)return;
+ titleOptions.forEach((s,i)=>{
+   const on=i===titleCursor,y=257+82*i;
+   c.save();
+   if(i===1&&!lastJourney)c.globalAlpha=.45;
+   if(on){
+     sweep(1,-94,y+17,530,75,-.053);
+     sweep(0,-84,y+6,506,83,-.046)
+   }
+   headline(s,57,y,310,on?53:42,-.046,on);
+   c.restore()
+ })
+}
+function startFromBook(n){
+ if(!hasSave(n))return launchJourney(n);
+ const chapter=StillCampaign.chapters[n-1].title;
+ choose(chapter,['Resume','New game'],i=>{
+   if(!i)return launchJourney(n);
+   choose('Replace this journey and its progress?',['Cancel','New game'],j=>{
+     if(!j)return contents.open(n);
+     if(paused)pause(false);
+     if(n===1)fresh();else shortcut(n,true)
+   })
+ })
+}
+function launchJourney(n){
+ if(paused)pause(false);
+ GameEffects.play('accept');
+ if(n>1)return shortcut(n);
+ if(!memory)return fresh();
+ go(memory.stage==='end'?'bough':memory.stage,memory)
+}
+const contents=ChapterBook(c,im,api,n=>{
+ const saved=n===1?memory:slots[n];
+ if(!saved)return 0;
+ if(saved.stage==='end')return 2;
+ return Number(Object.keys(launches).find(j=>launches[j]===saved.stage))||1
+},startFromBook);
+function timeText(t){return floor(t/60)+':'+String(floor(t%60)).padStart(2,'0')}
+function goal(){
+ if(film)return film.title+'    ·    X   Skip scene';
+ if(overlay&&(stage==='bough'||voyage()))return overlay.title;
+ if(overlay)return overlay.kind==='sort'?'Trace the mail route on the three wheels.':overlay.kind==='signal'?'Signal the forge, the cart and the mill.':'Decide who will carry the letter.';
+ return current()?.goal?.()||(stage==='end'?'Press E for The Lantern Grove.':'W S   Select     E   Confirm')
+}
+// Keep the four existing page numbers stable for the map, notes, party and guide.
+const pages=['home','map','notes','party','guide','settings','controls','title','pets','chapters','quests'];
+const questBook=QuestLog.book(api);
+function questAccess(){
+ return voyage()>=9&&!film&&!combat&&!dialogue&&!overlay&&!outing&&['walk','complete'].includes(scene?.state().state)
+}
+function openQuests(){
+ if(!questAccess())return;
+ pause(true,10,paused);
+ questBook.open(growth,scene.snapshot())
+}
+function openOuting(i,resume=false){
+ if(!resume){
+   if(QuestLog.locked(growth,i,scene.snapshot())||!TrailGrowth.embark(growth,i))return;
+   pause(false)
+ }
+ moveFocus();
+ outing=QuestLog.outing(api,growth,leaveOuting);
+ outing.begin();
+ save();mix()
+}
+function leaveOuting(finished){
+ if(!outing||!TrailGrowth.goBack(growth))return;
+ const name=outing.story.title;
+ outing=null;moveFocus();save();mix();
+ tip(name+(finished?' complete.    L   Afterword':' saved.    L   Continue quest'),4)
+}
+function replayQuest(i){
+ const story=PersonalStories[i],r=growth.quests?.[i];
+ if(r?.step!==3)return;
+ pause(false);
+ const again=()=>openQuests();
+ if(!playFilm(story.id,again))say([story.id+'response'+r.reply,story.id+'end'],again)
+}
+const kennel=PostPets.menu(api);
+function petAccess(){return !outing&&voyage()>=8&&!film&&!combat&&!dialogue&&!overlay&&scene?.state().state==='walk'}
+function openPets(){if(petAccess()){kennel.open(growth);pause(true,8,paused)}}
+const pauseView=PauseScreen(c,im);
+let selectedPage='resume',option=0,backToMenu=false,credits=false;
+function canTrain(){return stage!=='title'&&!film&&(!flags.broken||voyage()>=8)&&(flags.joined||growth.harbor)}
+function menuItems(){
+ const items=['resume'];
+ if(stage!=='title'&&!film){
+   if(canTrain())items.push('party');
+   if(petAccess())items.push('pets');
+   if(questAccess())items.push('quests');
+   items.push('notes','map');
+   if(sightings().length)items.push('guide')
+ }
+ items.push('settings','controls');
+ if(stage!=='title'){
+   if(!film&&!combat&&!overlay)items.push('chapters');
+   items.push('title')
+ }
+ return items
+}
+function pauseState(){
+ return {page:pages[tab],selected:selectedPage,items:menuItems(),option}
+}
+function fieldNotes(){
+ return (outing||scene)?.notes?.()||[
+   [stage==='ridge'?'':'Larkwell','A blue door on Mill Lane. The tower ran seven minutes fast.'],
+   [flags.boats?'Mail skiff':'','A broken claim ticket for the east arch.'],
+   [tide.heard?'Last ferry':'','5:53 by the harbor clock. Six strokes, then a small tap.'],
+   [flags.joined?'Night delivery':'',flags.taken?'Venn has the letter.':'Pip has the letter.'],
+   [flags.pouch?'Copper wire':'','Two knocks to call Dad home. One means another minute.'],
+   [flags.wheel?'Brake':'','Forge, cart, mill. A tag at each station gives its signal.'],
+   [flags.fights?'Road victories':'',String(flags.fights||0)+'    '+['Veilcap','Pallbear','Glass Ray'].filter((_,i)=>flags['met_'+['parasol','coffin','ray'][i]]).join('   ·   ')]
+ ].filter(r=>r[0])
+}
+function travelingParty(d){
+ const party=BellBattle.rules.party;
+ // Before their introductions, the save already contains Sable and Pip's stats.
+ const solo=stage==='ridge'&&['ridge','race','listen','gone','stranger','reply'].includes(d.id);
+ const ids=d.heroes?d.heroes.map(id=>party.findIndex(([name])=>name.toLowerCase()===id)):
+   flags.broken&&voyage()<8?[2]:solo?[0]:!flags.joined?[0,1]:TrailGrowth.active(growth);
+ return ids.map((i,slot)=>{
+   const [name,hp]=party[i],maxHP=d.maxHP?.[slot]??(hp+TrailGrowth.stats(growth,i).hp);
+   return {name,maxHP,hp:d.party?.[slot]??maxHP}
+ })
+}
+function journal(){
+ if(tab===1&&!worldMap&&localMap()){
+   const area=current();
+   if(area.atlas)area.atlas();
+   else api.chart(area.chart(),goal());
+   return
+ }
+ if(tab===10){questBook.draw();return}
+ if(tab===9){contents.draw();if(overlay)choices(overlay);return}
+ if(tab===8){kennel.draw();return}
+ if(tab===4){fieldGuide.draw();return}
+ if(tab===3){teamBook.draw(growth);return}
+ const d=current()?.state?.()||{},chapter=voyage()||(stage==='bough'?2:1);
+ const title=stage==='title',playing=!title&&!film;
+ const place=(outing||scene)?.place?.()||places[route.indexOf(stage)];
+ const battle=!!d.heroes?.length;
+ const lv=TrailGrowth.level(growth.xp);
+ pauseView.draw({...pauseState(),credits,title,titleSettings,film,chapter,chapterTitle:places[route.indexOf(chapter===1?'title':launches[chapter])],
+    copper:stage==='copper'&&!scene?.field,local:localMap(),location:battle?d.names.join(' & '):place,objective:goal(),party:playing?travelingParty(d):[],
+    battle,tonics:d.tonics,level:lv,coins:growth.coins,growth,xp:growth.xp,
+    points:TrailGrowth.points(growth),nextPoint:TrailGrowth.nextPoint(growth),
+    elapsed,storeWorks,broken:flags.broken,notes:tab===2?fieldNotes():null,
+    seen:sightings().length,timing,mute,zoom,fullscreen:!!document.fullscreenElement,reduced:media.matches})
+}
+
+function hudState(){
+ const d=current()?.state?.()||{},q=film?.state()||dialogue?.pages[dialogue.page];
+ return {stage,film:film?{id:film.id,time:film.time,duration:film.duration,voiced:!!film.audio?.voiced}:null,mode:paused?'paused':film?'cinema':overlay?.kind||(dialogue?'dialogue':d.state||d.mode||stage),transition:!!transition,
+    line:q?.line||d.line||'',speaker:q?.speaker||d.speaker||'',reveal:dialogue?.reveal??d.reveal,
+    questMenu:paused&&tab===10?questBook.state():null,quest:outing?.hero??null,
+    petMenu:paused&&tab===8?kennel.state():null,pause:paused?pauseState():null,goal:goal(),flags:{...flags},detail:d,elapsed,zoom,mute,timing,tab,mapView:paused&&tab===1?(worldMap||!localMap()?'world':'local'):null,checkpoint:(inQuick?slots[inQuick]:memory)?.stage||null,quick:!!inQuick,slot:inQuick||1,
+    growth:structuredClone(growth),book:tab===3?teamBook.state():null,guide:tab===4?fieldGuide.state():null,
+    titleMenu:stage==='title'?{options:titleOptions.slice(),selected:titleOptions[titleCursor],lastJourney}:null,chapterSelect:contents.shown?contents.selected:null,wildNear:wild?.active()?.kind||null,encounter:foe?.kind||null,monsters:wild?.all()||[],selection:overlay?.sel??titleCursor}
+}
+function draw(){
+ c.save();c.resetTransform();c.imageSmoothingEnabled=false;
+ // Opaque pause pages don't have to repaint the field. Hide the separate
+ // film surface while showing its exact exposure in the menu.
+ if(paused&&tab!==3&&tab!==4){
+   if(film)film.draw(film.time,false);
+   journal();c.restore();return
+ }
+ if(film)film.draw(film.time,!paused&&!transition&&!(notice&&clock<until));
+ else if(stage==='title'||stage==='end')titlePage(stage==='end');
+ else if(combat)combat.draw();
+ else if(stage==='mine'&&copperRun&&scene.state().state==='field'){
+   scene.draw();
+   if(!paused&&!dialogue)MenuInk(c,im).hint(26,494,'X','Copperworks')
+ }
+ else if(outing)outing.draw(!!dialogue||!!overlay);
+ else if(stage==='wire'||stage==='register')scene.draw(!!overlay);
+ else if(isRoad(stage))scene.draw(!!dialogue,wild?.draw);
+ else scene.draw(!!dialogue||!!overlay);
+ if(!paused&&!dialogue&&!overlay&&!combat&&wild?.active()){
+    wild.drawAlert();
+    const q=wild.active(),x=480;
+    panel(c,x-296,38,592,49,false);gem(c,x-269,62,rose);
+    center(q.label+'    ·    B   Study    ·    E   Fight    ·    Walk past to avoid',55,cream)
+ }
+ if(dialogue){
+   dialogue.reduced=media.matches;dialogue.time=clock;TideUI.speech(c,im,dialogue)
+ }
+ if(overlay)choices(overlay);
+ if(paused)journal();
+ if(notice&&clock<until&&!(outing||scene)?.busy?.()&&!paused&&!dialogue&&!overlay&&!combat&&!wild?.active()){
+   const w=RidgeType.width(notice)+46,y=voyage()?70:scene?.interior?.()?(stage==='bough'?476:205):stage==='bough'?74:isRoad(stage)?95:17;
+   panel(c,round(480-w/2),y,w,38,false);center(notice,y+11,cream)
+ }
+ fieldGain();
+ if(transition){
+    c.globalAlpha=min(1,transition.swap?1-transition.t/.32:transition.t/.24);
+    box(c,0,0,960,540,'#080819')
+ }
+ c.restore()
+}
+function pause(open,section=0,nested=false){
+ const wasPaused=paused;credits=false;worldMap=false;
+ if(!open)titleSettings=false;
+ if(!open||!wasPaused){
+   selectedPage='resume';option=0;pauseView.reset()
+ }
+ paused=open;tab=open?section:0;backToMenu=nested;
+ if(open&&section)selectedPage=pages[section];
+ if(open&&section===5)option=0;
+ moveFocus();
+ if(wasPaused!==open){current()?.pause?.(open);mix()}
+ if(open&&section===3&&['shop','harbor'].includes(teamBook.state().mode))GameEffects.play('shop');
+ else PauseChimes.play(!open?'resume':!wasPaused?'open':section?'enter':'back',mute);
+ if(!open){live('');return}
+ const context=stage==='title'?'Title screen.':film?'Film paused.':goal();
+ if(section===4)return; // The guide announces the focused creature and its move.
+ if(section){live(section===7?'Return to title? E confirms. X cancels.':pauseView.label(pages[section])+'. X goes back. H resumes.');return}
+ live('Paused. '+context+' '+pauseView.label(selectedPage)+'. W and S to select. E confirms. H resumes.')
+}
+function leavePage(){pause(backToMenu)}
+function returnToTitle(){pause(false);go('title')}
+function openParty(){
+ if(stage==='title'||film)return;
+ if(flags.broken&&voyage()<8){tip('Pip is on his own. The others still have their gear.');return}
+ if(!canTrain()){tip('Party training opens when Pip joins.');return}
+ teamBook.open(!!current()?.locked?.(),growth.harbor&&!flags.joined?'gear':'training',voyage()>=8?TrailGrowth.active(growth)[0]:undefined);
+ pause(true,3,paused)
+}
+function openGuide(){
+ if(stage==='title'||film||(!paused&&(dialogue||overlay)))return;
+ const known=sightings();
+ if(!known.length){if(!paused)tip('Look for a creature on the post road.');return}
+ const focus=current()?.study?.()||{id:wild?.active()?.kind};
+ if(fieldGuide.open(known,focus,growth.clears,media.matches,paused)!==false)pause(true,4,paused)
+}
+function menuKey(k){
+ const back=k==='KeyX'||k==='Escape';
+ if(tab===5&&(credits||k==='KeyC')){
+   if(k==='KeyC'||back||ok(k)){
+     credits=!credits;PauseChimes.play(credits?'enter':'back',mute);
+     live(credits?'Music by Jonathan Shaw. Sound effects by Kenney and Peludo. X to return.':'Settings')
+   }
+   return
+ }
+ if(tab===7){
+   if(back)pause(true);
+   else if(ok(k)||k==='KeyR')returnToTitle();
+   return
+ }
+ if(k==='KeyR'&&stage!=='title'){returnToTitle();return}
+ if(back){pause(!titleSettings&&tab!==0);return}
+ const dy=Number(k==='KeyS')-Number(k==='KeyW');
+ if(tab===5){
+   if(dy){option=(option+4+dy)%4;PauseChimes.play('step',mute);live(pauseView.setting(option));return}
+   const delta=Number(k==='KeyD'||ok(k))-Number(k==='KeyA');
+   if(!delta)return;
+   if(option===2){
+     zoom=(zoom+3+delta)%3;preferences();live('Walking view. '+['Wide','Near','Close'][zoom])
+   }else press(['KeyM','KeyT',null,'KeyF'][option]);
+   if(option===2)PauseChimes.play('enter',mute);
+   return
+ }
+ if(tab){if(ok(k))pause(true);return}
+ const items=menuItems();
+ if(dy){
+   selectedPage=items[(items.indexOf(selectedPage)+dy+items.length)%items.length];
+   PauseChimes.play('step',mute);live(pauseView.label(selectedPage));return
+ }
+ if(!ok(k))return;
+ if(selectedPage==='resume')pause(false);
+ else if(selectedPage==='party')openParty();
+ else if(selectedPage==='pets')openPets();
+ else if(selectedPage==='quests')openQuests();
+ else if(selectedPage==='guide')openGuide();
+ else if(selectedPage==='chapters'){pause(true,9,true);contents.open(voyage()||(stage==='bough'?2:1))}
+ else pause(true,pages.indexOf(selectedPage),true)
+}
+
+function press(k){
+ if(paused&&['KeyM','KeyT','KeyF','Equal','Minus','NumpadAdd','NumpadSubtract'].includes(k))PauseChimes.play('enter',k==='KeyM'?!mute:mute);
+ if(k==='KeyF'){
+    try{const req=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+      req?.catch(()=>tip('Full screen unavailable.'))}catch{tip('Full screen unavailable.')}return
+ }
+ if(k==='KeyM'){mute=!mute;mix();preferences();tip(mute?'Sound off':'Sound on',1.2);return}
+ if(k==='KeyT'){timing=timing==='wait'?'active':'wait';preferences();tip('Battle timing   '+timing,1.5);return}
+ if(['Equal','Minus','NumpadAdd','NumpadSubtract'].includes(k)){
+    zoom=max(0,min(2,zoom+(['Equal','NumpadAdd'].includes(k)?1:-1)));
+    preferences();tip('Walking view   '+['Wide','Near','Close'][zoom],1.2);return
+ }
+ if(transition)return;
+ if(paused&&tab===9){
+   if(overlay){
+     if(k==='KeyX'||k==='Escape'){overlay=null;contents.open(contents.selected)}
+     else answer(k)
+   }else if(k==='KeyH'||k==='KeyP'){contents.close();pause(false)}
+   else if(k==='KeyX'||k==='KeyC'||k==='Escape'){contents.close();pause(true)}
+   else contents.key(k);
+   return
+ }
+ if(k==='KeyH'||k==='KeyP'){if(contents.shown)contents.close();pause(!paused);return}
+ if(paused&&tab===1&&k==='Tab'&&localMap()){
+   worldMap=!worldMap;PauseChimes.play('step',mute);
+   live(worldMap?'World atlas':'Local map');score();return
+ }
+ if(paused&&tab===10){questBook.key(k,leavePage,openOuting,replayQuest);return}
+ if(k==='KeyL'&&(!paused||!tab)&&questAccess()){openQuests();return}
+ if(paused&&tab===8){if(!kennel.key(k))leavePage();return}
+ if(k==='KeyC'&&(!paused||!tab)&&petAccess()){openPets();return}
+ if(paused&&tab===4){
+   if(!fieldGuide.key(k))leavePage();
+   else if(direction(k)||ok(k))PauseChimes.play(ok(k)?'enter':'step',mute);
+   return
+ }
+ if(paused&&tab===3&&!['KeyJ','KeyY'].includes(k)){
+   if(k==='KeyK'||!teamBook.key(k,growth))leavePage();
+   return
+ }
+ if(paused&&tab===7){menuKey(k);return}
+ if(k==='KeyB'){openGuide();return}
+ if(k==='KeyK'){openParty();return}
+ if((k==='KeyY'||k==='KeyJ')&&!film&&stage!=='title'){
+   const page=k==='KeyY'?1:2;
+   pause(true,tab===page?0:page);return
+ }
+ if(paused){menuKey(k);return}
+ if(k==='Escape'&&!(stage==='title'&&(overlay||contents.shown))){pause(true);return}
+ if(film){if(k==='KeyX')endFilm(true);return}
+ if(overlay){
+   if(stage==='title'&&(k==='KeyX'||k==='Escape')){
+     const fromBook=!overlay.start;overlay=null;
+     if(fromBook)contents.open(contents.selected);else titleCursor=1;
+     return
+   }
+   answer(k);return
+ }
+ if(dialogue){if(ok(k)||k==='KeyX')advance(k==='KeyX');return}
+ if(stage==='title'){
+   if(/^Digit[1-9]$/.test(k)){if(contents.shown)contents.close();launchJourney(Number(k.at(-1)));return}
+   if(contents.shown){contents.key(k==='Escape'?'KeyX':k);return}
+   if(k==='KeyC'){contents.open();return}
+   if(k==='KeyO'&&!media.matches){playFilm('opening',()=>{live('Title menu. E to confirm.');stageTime=0});return}
+   const step=direction(k);
+   if(step){
+     titleCursor=(titleCursor+titleOptions.length+step)%titleOptions.length;
+     if(!lastJourney&&titleCursor===1)titleCursor+=step;
+     GameEffects.play('cursor');live(titleOptions[titleCursor]);return
+   }
+   if(ok(k)){
+     if(titleCursor===0){
+       if(!memory)launchJourney(1);
+       else{
+         choose('Restart this preview and replace its save?',['Cancel','Start over'],j=>{
+           if(j)fresh();else titleCursor=1
+         });
+         overlay.start=true
+       }
+     }
+     else if(titleCursor===1&&lastJourney)launchJourney(lastJourney);
+     else if(titleCursor===2){titleSettings=true;pause(true,5)}
+   }
+ }else if(stage==='end'){if(ok(k))go('bough');else if(k==='KeyX')go('title')}
+ else if(stage==='mine'&&k==='KeyX'&&copperRun&&scene.state().state==='field')go('copper');
+ else if(!combat&&ok(k)&&wild?.active())engage(wild.active());
+ else current()?.key(k)
+}
+function tick(dt){
+ if(document.hidden)return;
+ if(paused){if(tab===10)questBook.tick(dt);else if(tab===8)kennel.tick(dt);else if(tab===4)fieldGuide.tick(dt,media.matches);else if(tab===3)teamBook.tick(dt,media.matches);else if(!tab&&!media.matches)pauseView.tick(dt);return}
+ clock+=dt;
+ if(transition){
+    transition.t+=dt;
+    if(!transition.swap&&transition.t>=.24){
+       const {to,resume}=transition;transition.swap=true;transition.t=0;start(to,resume)
+    }else if(transition.swap&&transition.t>=.32){transition=null;if(film)rollSound()}
+    return
+ }
+ stageTime+=dt;
+ if(earned&&!film&&!dialogue&&!overlay&&!combat&&(earned.remaining-=dt)<=0)earned=null;
+ if(!film&&(stage==='title'||stage==='end'))return;
+ if(stage!=='title')elapsed+=dt;
+ if(film){
+    film.time+=dt;
+    if(film.audio)film.time=max(film.time,film.ac.currentTime-film.audio.anchor);
+    if(film.time+1e-7>=film.duration)endFilm();
+    return
+ }
+ if(dialogue){
+   dialogue.reveal=min(dialogue.pages[dialogue.page].line.length,max(dialogue.reveal,1+floor((clock-dialogue.pageTime)*49)));
+   if(stage==='bough'||stage==='copper'||voyage())(outing||scene).ambient(dt);
+   else if(isTown(stage)||stage==='register'||stage==='wire'||isRoad(stage))scene.tick(dt)
+ }else if(!overlay)current().tick(dt);
+ if(wild&&!combat){
+    wild.tick(dt,scene.state());
+    const q=wild.active();
+    if(q&&!flag('saw_'+q.kind))mark('saw_'+q.kind)
+ }
+}
+const validKeys=new Set(['KeyW','KeyA','KeyS','KeyD','KeyE','KeyF','KeyZ','KeyX','KeyM','KeyT','KeyR','KeyQ','KeyY','KeyP','KeyJ','KeyH','KeyK','Escape','Space','Enter','NumpadEnter','ShiftLeft','ShiftRight','Tab','Digit1','Digit2','Digit3','Digit4','Digit5','Digit6','Digit7','Digit8','Digit9','Equal','Minus','NumpadAdd','NumpadSubtract']);
+validKeys.add('KeyL');validKeys.add('KeyC');validKeys.add('KeyB');validKeys.add('KeyO');
+addEventListener('keydown',e=>{
+ const k=e.code;
+ if(!validKeys.has(k)||e.metaKey||e.ctrlKey||e.altKey)return;
+ e.preventDefault();if(e.repeat)return;
+ unlock();
+ if(!film&&!paused&&!dialogue&&!transition&&!overlay)keys.add(k);
+ press(k);score();draw()
+});
+addEventListener('keyup',e=>keys.delete(e.code));
+addEventListener('blur',()=>{keys.clear();last=null});
+document.addEventListener('visibilitychange',()=>{
+ keys.clear();last=null;
+ if(document.hidden&&!paused&&(film||!['title','end'].includes(stage))&&!transition)pause(true);
+ mix()
+});
+function frame(ts){
+ const dt=last==null?0:min(.075,max(0,(ts-last)/1000));last=ts;
+ if(!document.hidden){tick(dt);score();draw()}
+ requestAnimationFrame(frame)
+}
+mix();window.sliceState=hudState;el('loading').remove();draw();window.sliceReady=true;
+requestAnimationFrame(frame);
+})();
+
+</script>
+</body></html>

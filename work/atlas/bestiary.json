@@ -1,0 +1,11 @@
+{
+ "keeper":["Bell Keeper","Stone Fist","Keeps watch on the crossing. Its one eye follows Venn before either fist moves.","A raised fist singles out one hero. The bell swings free before Last Toll hits the party."],
+ "slag":["Slagback","Hot Coals","A badger warms its den on the mine’s waste heap. Its amber spines brighten when it sniffs the air.","It crouches, then charges the closest hero. Guard to leave its soft flanks exposed."],
+ "whistle":["Tinwhistle","Shift Change","The mine once used these brass bats to signal the end of a shift. This one still reports for work.","A rising whistle speeds up Slagback. Silencing the bat buys time to act."],
+ "parasol":["Veilcap","Curtain Call","At rest it resembles a lamp beside the path. When the cap tilts, two hooked forelegs unfold.","A puff of spores slows one hero’s gauge. The lifted cap gives away its target."],
+ "coffin":["Pallbear","Procession","This gentle bear carries a memorial on its back. It follows mourners until someone steps on a root.","It shields Veilcap beneath the shrine. Strike after the bear bows to set its burden down."],
+ "conductor":["Last Conductor","Tickets, Please","The conductor’s lamp searches the platform while its brass cuff checks the tickets of missing riders.","It stamps one hero’s ticket. Pip can redirect the next inspection to the conductor."],
+ "ray":["Glass Ray","Refraction","It swims in the boundary between air and water. Its red eye is visible even when its fins disappear.","It banks toward the stamped traveler, then sweeps across the line of the party."],
+ "warden":["Hour Warden","Borrowed Time","The tortoise winds the mechanism with each step. When its rings line up, the room falls quiet.","It stores the next hit in the shell and returns it a turn later. Guard when the outer ring stops."],
+ "lacewing":["Latchwing","Turnkey","The keys in its wings open the preservation cells. Each lock has its own pitch.","It winds the Warden ahead by one beat. The bright fan of keys warns that the return hit is coming early."]
+}

@@ -1,0 +1,43 @@
+{
+  "background": "room-heart.png",
+  "w": 1672,
+  "h": 941,
+  "actors": [
+    {
+      "id": "warden",
+      "src": "../beasts/export/warden/field/idle.png",
+      "left": 773,
+      "top": 295,
+      "w": 206,
+      "h": 198,
+      "foot": [
+        876,
+        493
+      ]
+    },
+    {
+      "id": "lacewing",
+      "src": "../beasts/export/lacewing/field/patrol.png",
+      "left": 1219,
+      "top": 393,
+      "w": 129,
+      "h": 106,
+      "foot": [
+        1284,
+        543
+      ]
+    },
+    {
+      "id": "venn",
+      "src": "cast/venn.png",
+      "left": 804,
+      "top": 648,
+      "w": 65,
+      "h": 134,
+      "foot": [
+        836,
+        782
+      ]
+    }
+  ]
+}

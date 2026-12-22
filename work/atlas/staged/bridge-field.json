@@ -1,0 +1,31 @@
+{
+  "background": "room-bridge.png",
+  "w": 1672,
+  "h": 941,
+  "actors": [
+    {
+      "id": "keeper",
+      "src": "../beasts/export/keeper/field/idle.png",
+      "left": 779,
+      "top": 168,
+      "w": 250,
+      "h": 253,
+      "foot": [
+        904,
+        421
+      ]
+    },
+    {
+      "id": "venn",
+      "src": "cast/venn.png",
+      "left": 795,
+      "top": 669,
+      "w": 65,
+      "h": 134,
+      "foot": [
+        827,
+        803
+      ]
+    }
+  ]
+}

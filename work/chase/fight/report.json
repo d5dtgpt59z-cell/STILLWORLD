@@ -1,0 +1,14 @@
+{
+  "sha256": "d5cbcd5bc31b43b747d0e8da5c59f59862ed2d2dc1e0bf2bffb525c59bf8be99",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "start": 65.81230748867883,
+      "mid": 17.204307488678438,
+      "contact": "ray",
+      "victories": 1
+    }
+  ]
+}

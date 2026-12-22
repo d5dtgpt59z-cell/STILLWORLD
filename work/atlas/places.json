@@ -1,0 +1,23 @@
+[
+ ["Larkwell",[476,296],[476,299],"Venn’s home. A blue door on Mill Lane faces the clock. The bell calls the last ferry.","The clock comes back without the houses. Pip knows the order of the doors by heart.","lost"],
+ ["Bell Bridge",[668,418],[668,418],"The short stone crossing east of town. Venn and his friends used to race the sixth chime here.","The bridge still stands. Its east bank drops into the missing sea. A stair in the footing leads down.","lost"],
+ ["Cinderwick",[297,136],[297,136],"A windmill runs the mine lift. The first warning is a dog beside a warm dinner, perfectly still.","The mill has stopped. Miners turn the lift by hand to reach the buried battlefield.","open"],
+ ["Lantern Bay",[143,300],[143,300],"Pilots set their watches by the lighthouse. Orrik repairs the mechanism every winter.","The beacon is the only reliable bearing. Its keepers run a relief ferry to Rillport.","open"],
+ ["Underbough",[182,827],[182,796],"Morrow’s people float a lamp for every funeral. The grove keeps a living record of the names.","Lamps drift upstream toward a flooded root tunnel. Its far end opens above the mine tracks.","open"],
+ ["Rillport",[469,890],[469,890],"Garden courtyards, a packet boat and a fish market. The last road south ends at the piers.","The harbor is an island. The post boat is now the only way to the broken Spindle.","open"],
+ ["Redpost",[464,564],[464,564],"Pip sorts letters at the west gate. The night pouch changes hands at the first bridge arch.","The gate is intact. Pip wakes beside a bag of undelivered mail and starts the west round alone.","open"],
+ ["Crownspan",[793,456],[790,457],"A stone viaduct carries the mail straight to Orison. Couriers chalk the wind on the parapet.","Only the approaches survive. Where the middle arches stood, a train runs beneath the tide.","lost"],
+ ["Orison",[1138,295],[1114,305],"A city built on other cities. Every noon, twelve unrelated clockmakers ring the same note.","The east wards vanish. In the surviving half, a cut wall reveals an older city still keeping time.","lost"],
+ ["Cantor Abbey",[1051,204],[1051,204],"Vesper tunes the organ to the falls. The novices learn to tell a flood by ear.","A curtain of water hangs still. Vesper finds a second voice inside the silent organ pipes.","open"],
+ ["Skyglass",[1420,173],[1420,173],"A mountain observatory measures the eclipse against the last reliable star charts.","An exposure taken during the loss shows whole streets suspended inside the Archive.","open"],
+ ["Pearl Quay",[1497,521],[1497,521],"Lagoon traders sell boat clocks and lost freight. Noll knows which crates fell overboard.","Water no longer turns with the tide. Noll brings up the missing teeth of a great brass wheel.","open"],
+ ["Saffra",[1231,836],[1231,836],"This oasis grows citrus in the shade of the mesas. A road crosses the salt flats to the Sunwheel.","The road ends in a sheer cut. Irrigation tunnels below the orchards still reach the wheel.","open"],
+ ["The Sunwheel",[1440,604],[1440,601],"A giant mechanism in the red hills. People have used its shadow as a sundial for generations.","Its rim starts moving. Light from the spokes points back across the water to the heart.","open"],
+ ["The Spindle",[801,951],[801,951],"A regulator tower on an island. The party breaks the governor here and sees the missing towns return.","The tower falls in on itself. Its foundation opens onto the Meridian Vault and the Archive’s heart.","lost"],
+ ["White Ribs",[687,135],null,"The snowy ridgeline curves like a cage. From Skyglass, the peaks look too evenly spaced.","The mountains part along the old seams, exposing the machinery beneath.","lost"],
+ ["Pilgrim Sound",[791,303],null,"Packets cross above a railway that sank in the War of Severance. Divers still find sealed carriages.","An entire volume of sea falls out of the chart. The water stands in walls above a dry station.","lost"],
+ ["Severance Field",null,[677,239],"Hidden beneath the White Ribs.","The exposed battlefield holds the names of the settlements the Archive was first built to save.","new"],
+ ["The Drowned Line",null,[795,618],"Buried beneath Pilgrim Sound.","Pip follows the old mail train across the gap. The conductor still honors prewar tickets.","new"],
+ ["Lower Orison",null,[1268,489],"Entombed beneath the eastern capital.","The vaulted city survives beneath the streets. Its sorting office still has a shelf for every vanished town.","new"],
+ ["Meridian Vault",null,[805,696],"Sealed beneath the Spindle.","Beyond the broken regulator lies the mechanical heart. It still thinks it is keeping everyone safe.","new"]
+]

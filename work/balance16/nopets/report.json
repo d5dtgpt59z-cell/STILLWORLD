@@ -1,0 +1,49 @@
+{
+  "sha256": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "alternate": true,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "slot": 8,
+      "pets": {},
+      "coins": 765,
+      "fights": {
+        "postmaster": {
+          "hp": [
+            53,
+            290
+          ],
+          "commands": 13,
+          "pet": null
+        }
+      },
+      "reloads": 2,
+      "visits": [
+        "gate",
+        "cabin",
+        "lamp",
+        "lever",
+        "lever",
+        "tunnel",
+        "door",
+        "clock",
+        "door",
+        "bench",
+        "supper",
+        "street",
+        "clock",
+        "bell",
+        "parcel",
+        "box",
+        "station",
+        "train"
+      ],
+      "grants": {
+        "manifest": 125
+      },
+      "ending": true
+    }
+  ]
+}

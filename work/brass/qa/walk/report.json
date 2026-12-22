@@ -1,0 +1,18 @@
+{
+  "sha256": "923259af9cf4e92da4202212abc5f7e733332acfbcf2fec4f01fca1c6c686c0b",
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "closest": {
+        "post": 230.39879323760252,
+        "arch": 2170.237145386656,
+        "ruins": 12687.759999998649,
+        "bridge": 0,
+        "wire": 151.48369508178655,
+        "mill": 478.2268406869939
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "visits": [
+    "9-bay",
+    "9-city",
+    "9-pilgrim",
+    "16-bay",
+    "16-city",
+    "16-pilgrim"
+  ],
+  "doors": [
+    "9-bay-street-east",
+    "9-bay-street-west",
+    "9-bay-room-east",
+    "9-bay-room-west",
+    "9-city-street-east",
+    "9-city-street-west",
+    "9-city-room-east",
+    "9-city-room-west",
+    "9-pilgrim-street-east",
+    "9-pilgrim-street-west",
+    "9-pilgrim-room-east",
+    "9-pilgrim-room-west",
+    "16-bay-street-east",
+    "16-bay-street-west",
+    "16-bay-room-east",
+    "16-bay-room-west",
+    "16-city-street-east",
+    "16-city-street-west",
+    "16-city-room-east",
+    "16-city-room-west",
+    "16-pilgrim-street-east",
+    "16-pilgrim-street-west",
+    "16-pilgrim-room-east",
+    "16-pilgrim-room-west"
+  ],
+  "gates": [],
+  "paid": [],
+  "errors": [],
+  "sha256": "ae7ac0482022b2ba0a32b1ac17fb92013c84e033775d5d1225db7c2e0535c338"
+}

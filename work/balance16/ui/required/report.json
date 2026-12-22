@@ -1,0 +1,12 @@
+{
+  "bridge": {
+    "xp": 90,
+    "required": true,
+    "restore": true
+  },
+  "mine": {
+    "xp": 145,
+    "required": true,
+    "restore": true
+  }
+}

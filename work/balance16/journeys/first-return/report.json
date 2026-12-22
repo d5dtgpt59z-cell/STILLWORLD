@@ -1,0 +1,52 @@
+{
+  "errors": [],
+  "passed": true,
+  "browser": "chromium",
+  "slot": 9,
+  "through": "branches",
+  "reloads": 1,
+  "visits": [
+    "office",
+    "coil",
+    "crane",
+    "steps",
+    "capstan",
+    "lowerBell",
+    "survey",
+    "platform",
+    "platform"
+  ],
+  "battles": {
+    "leviathan": "leviathan"
+  },
+  "choices": {
+    "joined": true,
+    "taken": false,
+    "quick": true,
+    "ferryNorth": false,
+    "bowFirst": true,
+    "voice": true,
+    "owner": true,
+    "name": true,
+    "warnPilots": true,
+    "scarf": false,
+    "chartPublic": false,
+    "childrenFirst": true,
+    "carFirst": true,
+    "stairsFirst": true,
+    "broken": true,
+    "saw_leviathan": true,
+    "saw_ray": true,
+    "leviathan": true,
+    "fights": 1,
+    "met_leviathan": true
+  },
+  "received": [
+    2,
+    0,
+    1
+  ],
+  "grants": {
+    "prep9": 45
+  }
+}

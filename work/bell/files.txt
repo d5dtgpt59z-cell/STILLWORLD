@@ -1,0 +1,15 @@
+outputs/STILLWORLD-First-Light/notes/checks/overland/Larkwell.mp4
+outputs/STILLWORLD-First-Light/notes/checks/overland/World.mp4
+work/films/renders/postArms.mp4
+work/films/renders/postLamps.mp4
+work/films/renders/postLetter.mp4
+work/films/renders/postLine.mp4
+work/films/renders/postNote.mp4
+work/films/renders/postSeven.mp4
+work/films/renders/postSleeve.mp4
+work/films/renders/postTwo.mp4
+work/vfx/current.mp4
+work/eight/film/08-On-the-Other-Side.mp4
+work/dungeons/footage/Grove-walk.mp4
+work/quests/films/cuts/Traveler-2-Sable-The-Shore-in-Pencil.mp4
+work/slice/cine/music-only/02-Six-Strokes.mp4

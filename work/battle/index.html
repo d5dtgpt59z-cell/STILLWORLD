@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080711">
+<title>STILLWORLD · The Bell Keeper — Magnusoft</title>
+<style>
+:root{background:#06060d;color-scheme:dark;--gold:#ffdc8b}
+body{margin:0;display:grid;place-items:center;height:100vh;overflow:hidden;overscroll-behavior:none}
+main{position:relative;isolation:isolate;user-select:none;-webkit-user-select:none}
+canvas{display:block;outline:0;image-rendering:pixelated;width:100%;height:100%}
+canvas:focus-visible{box-shadow:0 0 0 1px var(--gold)}
+#loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);background:#0b0a17;font:21px Georgia,serif;letter-spacing:2px}
+.quiet{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<main aria-label="Stillworld. The Bell Keeper.">
+ <canvas width="960" height="540" tabindex="0" role="application" aria-label="The Bell Keeper. Battle commands." aria-describedby="controls"></canvas>
+ <div id="loading" role="status">The Bell Keeper</div>
+ <div class="quiet" id="controls">Arrow keys select. Enter or Space confirms. 1 attacks. 2 uses a signature skill. 3 guards. 4 opens the tonic menu. Tab switches ready heroes. Escape cancels or opens the battle guide. T switches Wait and Active timing. F toggles full screen. M toggles sound.</div>
+ <div class="quiet" id="live" aria-live="polite" aria-atomic="true"></div>
+ <noscript>Enable JavaScript to battle the Bell Keeper.</noscript>
+</main>
+<script src="assets.js"></script>
+<script src="type.js"></script>
+<script src="sound.js"></script>
+<script src="icons.js"></script>
+<script src="paint.js"></script>
+<script src="battle.js"></script>
+<script src="scene.js"></script>
+<script src="hud.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

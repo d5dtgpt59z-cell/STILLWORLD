@@ -1,0 +1,7 @@
+<canvas width="960" height="540" id="view"></canvas>
+<script src="sound.js"></script><script>
+const score=BattleSound(), c=view.getContext('2d');
+window.onkeydown=e=>{ score.unlock(); if(e.code==='Digit2') score.cue('counter'); }
+function tick(t){c.fillStyle="#120522";c.fillRect(0,0,960,540);c.fillStyle="#fea002";c.fillRect(100+t/10,100,80,80);requestAnimationFrame(tick)}
+window.combatState=()=>({id:'bridge', state:'action',action:'counter'});requestAnimationFrame(tick);window.combatReady=true;
+</script>

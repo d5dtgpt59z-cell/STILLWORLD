@@ -1,0 +1,69 @@
+{
+  "sha256": "d8f2cf98199548c1a5df9c482d78e43af4fb9072da036d808d5294cc2f277aef",
+  "bytes": 49844747,
+  "tests": [
+    {
+      "migration": false,
+      "readyMs": 1333,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 925,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "chapterJump": 15,
+      "ending": true,
+      "archive": true,
+      "mainSaveSeparate": true,
+      "passed": true,
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": []
+    },
+    {
+      "migration": true,
+      "readyMs": 16417,
+      "openingVoiceReady": true,
+      "opening": true,
+      "maps": true,
+      "purchase": true,
+      "door": [
+        627.6000000000035,
+        770.8000000000004
+      ],
+      "reloadMs": 1593,
+      "continued": true,
+      "coins": 5,
+      "gear": [
+        -1,
+        0,
+        -1
+      ],
+      "sameDoor": true,
+      "position": [
+        831,
+        484.49999999999534
+      ],
+      "passed": true,
+      "browser": "chromium",
+      "version": "147.0.7727.15",
+      "errors": []
+    }
+  ],
+  "previous": "23e60821e1cee0a63bc7ac8de5913a55cf73a382142acd78cf346851c687905a"
+}

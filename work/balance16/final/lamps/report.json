@@ -1,0 +1,37 @@
+{
+  "sha256": "d5124837ecd0723ab2e5acdba8372a24d1a4e8c29c005e04d7cfc2baf512757f",
+  "prepared": true,
+  "pace": 0,
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "seconds": 206.3,
+      "words": 2531,
+      "fights": {
+        "warden": {
+          "commands": 22,
+          "hp": [
+            89,
+            0,
+            0
+          ],
+          "reward": {
+            "xp": 65,
+            "old": 175,
+            "total": 240,
+            "level": 5,
+            "up": true,
+            "next": 310,
+            "base": 215,
+            "item": 9,
+            "name": "Wickstone",
+            "coins": 60
+          }
+        }
+      },
+      "completed": true,
+      "coins": 170
+    }
+  ]
+}

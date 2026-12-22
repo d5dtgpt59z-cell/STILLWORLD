@@ -1,0 +1,43 @@
+{
+  "background": "room-mine.png",
+  "w": 1672,
+  "h": 941,
+  "actors": [
+    {
+      "id": "whistle",
+      "src": "../beasts/export/whistle/field/patrol.png",
+      "left": 1160,
+      "top": 277,
+      "w": 118,
+      "h": 112,
+      "foot": [
+        1219,
+        406
+      ]
+    },
+    {
+      "id": "slag",
+      "src": "../beasts/export/slag/field/idle.png",
+      "left": 1040,
+      "top": 457,
+      "w": 136,
+      "h": 121,
+      "foot": [
+        1108,
+        578
+      ]
+    },
+    {
+      "id": "venn",
+      "src": "cast/venn.png",
+      "left": 804,
+      "top": 669,
+      "w": 65,
+      "h": 134,
+      "foot": [
+        836,
+        803
+      ]
+    }
+  ]
+}

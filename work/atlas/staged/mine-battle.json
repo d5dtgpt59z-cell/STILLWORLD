@@ -1,0 +1,67 @@
+{
+  "background": "arena-mine.png",
+  "w": 1881,
+  "h": 836,
+  "actors": [
+    {
+      "id": "sable",
+      "src": "cast/sable-ready.png",
+      "left": 1338,
+      "top": 356,
+      "w": 251,
+      "h": 251,
+      "foot": [
+        1464,
+        607
+      ]
+    },
+    {
+      "id": "whistle",
+      "src": "../beasts/export/whistle/battle/idle.png",
+      "left": 98,
+      "top": 289,
+      "w": 306,
+      "h": 242,
+      "foot": [
+        251,
+        629
+      ]
+    },
+    {
+      "id": "venn",
+      "src": "cast/venn-ready.png",
+      "left": 1031,
+      "top": 416,
+      "w": 286,
+      "h": 278,
+      "foot": [
+        1174,
+        694
+      ]
+    },
+    {
+      "id": "slag",
+      "src": "../beasts/export/slag/battle/idle.png",
+      "left": 350,
+      "top": 387,
+      "w": 406,
+      "h": 340,
+      "foot": [
+        553,
+        727
+      ]
+    },
+    {
+      "id": "pip",
+      "src": "cast/pip-ready.png",
+      "left": 1600,
+      "top": 531,
+      "w": 147,
+      "h": 214,
+      "foot": [
+        1673,
+        745
+      ]
+    }
+  ]
+}

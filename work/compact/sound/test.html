@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>STILLWORLD audio checks</title>
+<script src="./bank.js"></script><script src="./stems.js"></script><script src="./voices.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/audio/score.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/audio/effects.js"></script>
+<script src="../../../outputs/STILLWORLD-First-Light/theater/projector.js"></script>
+<button id="unlock">Unlock</button>
+<script>
+const connect=AudioNode.prototype.connect;
+const analysers=[];
+AudioNode.prototype.connect=function(dst,...other){
+  if(dst===this.context.destination && !this.context.startRendering){
+    const node=this.context.createAnalyser(),zero=this.context.createGain(); zero.gain.value=0;
+    connect.call(this,node); connect.call(node,zero); connect.call(zero,dst); analysers.push(node);
+    return dst;
+  }
+  return connect.call(this,dst,...other)
+}
+function level(){
+ const data=new Float32Array(2048);
+ for(const n of analysers){
+   n.getFloatTimeDomainData(data);
+   if(data.some(x=>Math.abs(x)>.0001))return true;
+ }
+ return false;
+}
+document.getElementById('unlock').onclick=()=>{
+ GameScore.unlock(); GameScore.mix('title',false,false); GameEffects.unlock();
+}
+</script>

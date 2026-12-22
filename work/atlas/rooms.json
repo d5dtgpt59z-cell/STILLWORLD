@@ -1,0 +1,385 @@
+[
+  {
+    "key": "bridge",
+    "name": "Bell Bridge",
+    "location": "Larkwell",
+    "era": "Before",
+    "pair": [
+      "keeper"
+    ],
+    "lead": "venn",
+    "entrance": [
+      475,
+      461
+    ],
+    "exit": [
+      480,
+      24
+    ],
+    "field": [
+      [
+        519,
+        242,
+        145,
+        0
+      ]
+    ],
+    "arena": [
+      [
+        222,
+        375,
+        306,
+        0
+      ]
+    ],
+    "walk": [
+      [
+        475,
+        460
+      ],
+      [
+        415,
+        356
+      ],
+      [
+        407,
+        291
+      ],
+      [
+        408,
+        174
+      ],
+      [
+        414,
+        75
+      ],
+      [
+        480,
+        24
+      ]
+    ],
+    "bypass": "Hug the left parapet while the Keeper watches the river. Step into the strip of sunlight to challenge it.",
+    "beat": "Venn used to race the sixth chime to this bridge. Today its bell has walked out to meet him.",
+    "trigger": "The Keeper raises a fist. It stays on the stones and lets the party retreat to the landing."
+  },
+  {
+    "key": "mine",
+    "name": "The Copper Lift",
+    "location": "Cinderwick",
+    "era": "Before",
+    "pair": [
+      "slag",
+      "whistle"
+    ],
+    "lead": "venn",
+    "entrance": [
+      480,
+      461
+    ],
+    "exit": [
+      493,
+      127
+    ],
+    "field": [
+      [
+        636,
+        332,
+        78,
+        0
+      ],
+      [
+        700,
+        233,
+        68,
+        42
+      ]
+    ],
+    "arena": [
+      [
+        282,
+        371,
+        207,
+        0
+      ],
+      [
+        128,
+        321,
+        156,
+        112
+      ]
+    ],
+    "walk": [
+      [
+        480,
+        465
+      ],
+      [
+        329,
+        418
+      ],
+      [
+        270,
+        288
+      ],
+      [
+        291,
+        183
+      ],
+      [
+        490,
+        163
+      ],
+      [
+        493,
+        127
+      ]
+    ],
+    "bypass": "Take the left side of the crystal outcrop. Turn right at the timber braces to reach the lift.",
+    "beat": "The mill is turning in dead air. Someone down the shaft still rings twice to go up.",
+    "trigger": "The badger lifts its head when the bat whistles. Back away before it lowers its shoulders."
+  },
+  {
+    "key": "grove",
+    "name": "The Lantern Grove",
+    "location": "Underbough",
+    "era": "Before",
+    "pair": [
+      "parasol",
+      "coffin"
+    ],
+    "lead": "sable",
+    "entrance": [
+      478,
+      425
+    ],
+    "exit": [
+      480,
+      88
+    ],
+    "field": [
+      [
+        715,
+        274,
+        83,
+        0
+      ],
+      [
+        536,
+        223,
+        88,
+        0
+      ]
+    ],
+    "arena": [
+      [
+        124,
+        310,
+        192,
+        0
+      ],
+      [
+        320,
+        379,
+        228,
+        0
+      ]
+    ],
+    "walk": [
+      [
+        479,
+        433
+      ],
+      [
+        336,
+        388
+      ],
+      [
+        201,
+        387
+      ],
+      [
+        98,
+        310
+      ],
+      [
+        119,
+        178
+      ],
+      [
+        182,
+        140
+      ],
+      [
+        336,
+        139
+      ],
+      [
+        430,
+        122
+      ],
+      [
+        480,
+        88
+      ]
+    ],
+    "bypass": "Keep left of the floating lamps. Walk along the bank behind the pool to reach the hollow tree.",
+    "beat": "Morrow has set out a lamp for each missing neighbor. None of the flames will go out.",
+    "trigger": "Veilcap lifts its hooked forelegs before it springs. Pallbear turns toward the sound."
+  },
+  {
+    "key": "rail",
+    "name": "Platform Seven",
+    "location": "The Drowned Line",
+    "era": "After",
+    "pair": [
+      "conductor",
+      "ray"
+    ],
+    "lead": "pip",
+    "entrance": [
+      480,
+      440
+    ],
+    "exit": [
+      158,
+      189
+    ],
+    "field": [
+      [
+        442,
+        297,
+        84,
+        0
+      ],
+      [
+        745,
+        340,
+        100,
+        40
+      ]
+    ],
+    "arena": [
+      [
+        309,
+        368,
+        222,
+        0
+      ],
+      [
+        123,
+        312,
+        191,
+        140
+      ]
+    ],
+    "walk": [
+      [
+        480,
+        457
+      ],
+      [
+        401,
+        400
+      ],
+      [
+        277,
+        382
+      ],
+      [
+        139,
+        341
+      ],
+      [
+        122,
+        249
+      ],
+      [
+        158,
+        189
+      ]
+    ],
+    "bypass": "Stay on the near side of the platform. Follow the railing left, then cross to the open carriage door.",
+    "beat": "Pip finds a first-class ticket dated tomorrow. The name on it belongs to a vanished street.",
+    "trigger": "The conductor raises a brass cuff to inspect a ticket. The ray banks over the luggage cart."
+  },
+  {
+    "key": "heart",
+    "name": "Meridian Vault",
+    "location": "The Spindle",
+    "era": "After",
+    "pair": [
+      "warden",
+      "lacewing"
+    ],
+    "lead": "venn",
+    "entrance": [
+      480,
+      449
+    ],
+    "exit": [
+      482,
+      160
+    ],
+    "field": [
+      [
+        503,
+        283,
+        118,
+        0
+      ],
+      [
+        737,
+        312,
+        74,
+        56
+      ]
+    ],
+    "arena": [
+      [
+        278,
+        383,
+        284,
+        0
+      ],
+      [
+        96,
+        310,
+        134,
+        134
+      ]
+    ],
+    "walk": [
+      [
+        480,
+        458
+      ],
+      [
+        375,
+        400
+      ],
+      [
+        238,
+        351
+      ],
+      [
+        208,
+        235
+      ],
+      [
+        286,
+        209
+      ],
+      [
+        375,
+        207
+      ],
+      [
+        482,
+        160
+      ]
+    ],
+    "bypass": "Follow the outer gold ring to the left. Pass behind the Warden while its head is turned toward the bridge.",
+    "beat": "Seven names are engraved around the heart. The eighth place is a recess in the shape of a glove.",
+    "trigger": "The Warden raises its shell and Latchwing opens its fan of keys. Move back to the outer ring."
+  }
+]

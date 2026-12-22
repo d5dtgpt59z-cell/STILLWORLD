@@ -1,0 +1,76 @@
+{
+  "route": "combat",
+  "slot": 1,
+  "chapters": [
+    {
+      "chapter": 1,
+      "stage": "end",
+      "xp": 115,
+      "earnedXp": 115,
+      "level": 3,
+      "skillPoints": 3,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0
+      },
+      "coins": 100,
+      "netCoins": 100,
+      "trades": [],
+      "battleCount": 2,
+      "battles": [
+        {
+          "slot": "bridge",
+          "kind": "bridge",
+          "encounter": "bridge",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            230,
+            125,
+            130
+          ],
+          "maxHp": [
+            230,
+            175,
+            152
+          ],
+          "commands": 16,
+          "summon": false
+        },
+        {
+          "slot": "mine",
+          "kind": "mine",
+          "encounter": "mine",
+          "heroes": [
+            "venn",
+            "sable",
+            "pip"
+          ],
+          "hp": [
+            163,
+            180,
+            157
+          ],
+          "maxHp": [
+            235,
+            180,
+            157
+          ],
+          "commands": 9,
+          "summon": false
+        }
+      ],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [],
+      "companion": null
+    }
+  ]
+}

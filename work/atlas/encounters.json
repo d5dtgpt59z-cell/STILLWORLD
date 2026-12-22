@@ -1,0 +1,24 @@
+{
+  "randomEncounters": false,
+  "visibleBeforeContact": true,
+  "onNotice": "Show the alert pose. Leave control with the player.",
+  "onRetreat": "Return the patrol to its post when it loses sight of the party.",
+  "onContact": "Start a side-view ATB encounter with exactly the visible group in the room's pair list.",
+  "onBypass": "Allow passage to the exit without opening a battle.",
+  "storyboard": [
+    {
+      "room": "mine",
+      "key": "alert",
+      "leadPosition": [598, 407],
+      "field": [[620, 331, 78, 0], [679, 244, 68, 42]],
+      "poses": ["alert", "alert"]
+    },
+    {
+      "room": "mine",
+      "key": "bypass",
+      "leadPosition": [270, 288],
+      "field": [[654, 324, 78, 0], [713, 239, 68, 42]],
+      "poses": ["patrol", "idle"]
+    }
+  ]
+}

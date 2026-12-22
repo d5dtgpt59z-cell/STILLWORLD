@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>STILLWORLD · Roads and landmarks</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1350px;padding:24px 4vw;color:#fff1d6;background:#101020;font:15px system-ui}small{font:bold 12px monospace;color:#83ddd2;letter-spacing:.18em}h1{font:clamp(26px,4vw,54px) Georgia;margin:8px 0 18px}a,select,button{background:#23223b;border:1px solid #4f4866;border-radius:4px;padding:9px 12px;color:inherit;text-decoration:none;font:inherit;max-width:100%;cursor:pointer}button:hover,a:hover{background:#f0c478;color:#241832}nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}figure{position:relative;margin:0;overflow:hidden;border:1px solid #675375;border-radius:5px}figure img{display:block;width:100%;pointer-events:none}#before{position:absolute;inset:0;clip-path:inset(0 59% 0 0)}input{width:100%;accent-color:#ffcf76;cursor:ew-resize}span{position:absolute;top:10px;padding:5px 9px;background:#0e0c22df;letter-spacing:.1em;font-size:12px}#bar{position:absolute;top:0;bottom:0;width:2px;background:#ffe8ac;left:41%}p{margin:10px 0;color:#c9bed4}
+</style>
+<small>STILLWORLD &nbsp; ✦ &nbsp; FIELD ATLAS</small>
+<h1>Roads and landmarks</h1>
+<nav><button id="prev" aria-label="Previous map">←</button><select id="place" aria-label="Location"></select><button id="next" aria-label="Next map">→</button><a href="objects.png">96 sprites</a><a href="index.html">Full atlas</a></nav>
+<figure><img id="after" alt="Revised map"><img id="before" alt="Previous map"><div id="bar"></div><span style="left:10px">BEFORE</span><span style="right:10px">AFTER</span></figure>
+<input id="split" type="range" value="41" min="0" max="100" aria-label="Compare previous and revised map">
+<p>Drag the slider to compare. Use the arrows to browse changed locations.</p>
+<a id="full" target="_blank" style="display:inline-block">Open full-size map</a>
+<script>
+const maps=COMPARE_DATA,$=s=>document.querySelector(s),select=$('#place'),split=$('#split');
+maps.forEach((m,i)=>select.add(new Option(m.title,i)));
+function show(delta=0){select.selectedIndex=(select.selectedIndex+delta+maps.length)%maps.length;const m=maps[select.selectedIndex];$('#before').src='original/'+m.file;$('#after').src=$('#full').href=m.file}
+select.onchange=()=>show();$('#prev').onclick=()=>show(-1);$('#next').onclick=()=>show(1);split.oninput=()=>{$('#bar').style.left=split.value+'%';$('#before').style.clipPath='inset(0 '+(100-split.value)+'% 0 0)'};show()
+</script></html>

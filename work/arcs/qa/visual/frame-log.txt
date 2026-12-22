@@ -1,0 +1,449 @@
+coast-coast-Sable Watch the woman at the bend. Red apples. One rolls into the ditch.
+coast-coast-Venn She drops the basket twice. There’s only one apple in the ditch.
+bay-bay-Sable Who left this under the rope?
+bay-bay-Venn There was a coat on the far landing. I thought somebody was in it.
+bay-bay-Pip Were you on the last ferry? I’ve been calling across the water for an hour.
+tide-tide-Sable The lighthouse keeper collected recordings from every bell tower on the ferry route.
+tide-tide-Venn Any from Larkwell?
+post-post-Pip Well?
+post-post-Venn Five fifty-three. Then six strokes. Then Dad’s ring.
+post-post-Sable Can we take the ticket up to the arch?
+east-east-Pip West gate of Redpost. See that low window in the left tower?
+east-east-Sable I had it down as a coal chute.
+east-east-Venn Pip. Where did you collect my letter?
+bridge-bridge-Venn That’s our bell. I’d know that crack in the rim anywhere.
+bridge-bridge-Sable The stones under it are moving.
+bridge-bridge-Pip A Bell Keeper. It used to stand outside the tower and let children hang off its thumbs.
+register-register-Venn It’s gone quiet.
+register-register-Sable The arch is still standing. There’s a little brass door on this side.
+register-register-Pip Give me the ticket. Carefully. It’s got a burr on the edge.
+north-north-Sable I can see the wire. It runs right along the fence.
+north-north-Venn We used to tie a spoon to it. He’d pluck his end in the tower and the spoon would dance across the kitchen table.
+north-north-Pip What did you do at your end?
+works-works-Sable The forge is going. I can smell bread. Where is everybody?
+works-works-Pip Shift change. Usually you can hear them singing all the way from the road.
+works-works-Venn The mill’s stopped. We’ll have to release the brake to reach the lift.
+copper-cwHall-Pip Look at the clock over the tunnel. The night shift should have gone home an hour ago.
+copper-cwHall-Sable Their boots are here. Where are their lamps?
+copper-cwHall-Venn They take them down the pit. One lamp comes back for every person who comes up.
+copper-cwPump-Sable Twelve marks of pressure. The three pipes need the same share.
+copper-cwPump-Pip What happens if I turn both taps at once?
+copper-cwPump-Venn I’ll take the brake. Keep your hands inside the cart.
+copper-cwSort-Sable The brass handles move the points. Trace the lit rail from the left.
+copper-cwSort-Venn The upper line goes to the trestle. That’s our way down.
+copper-cwSort-Pip The lower one used to go to a green lake. Mind the two stops in the middle.
+copper-cwSpan-Venn The bridge is hanging on the brake cable. I can see daylight between the strands.
+copper-cwSpan-Sable Catch the chain on that lever above the ladder. We’ll cross one at a time.
+copper-cwSpan-Pip Does that include my bag?
+copper-cwWind-Sable That cage comes out behind the pumps. It’ll take us back up whenever we like.
+copper-cwWind-Venn The casting floor is through the east door.
+copper-cwWind-Pip Mind the grates. That’s where I lost the soles of my shoes.
+copper-path1-Sable Why polish just the backs of those hooks?
+copper-path1-Venn Whoever brings the post turns yours round if you’ve got a letter.
+copper-path1-Pip You can see it flash all the way from the lift.
+copper-cwCast-Sable See the gold coming up through the grates? Follow the dark half of the walk.
+copper-cwCast-Venn Cross over in the spaces between the vents.
+copper-cwCast-Pip I’m quite happy to go last.
+copper-cwFoundry-Pip The Stoker’s still feeding that furnace. It thinks there’s a shift down here.
+copper-cwFoundry-Sable Brace when it swings the shovel. If the shovel catches, the next blast goes back up the chute.
+copper-cwFoundry-Venn We need to get past it to reach the lift.
+mine-mine-Pip A Tinwhistle. I take back what I said about missing it.
+mine-mine-Sable If it calls, that Slagback will charge.
+mine-mine-Venn It’s blocking the lift. I’ll take the big one.
+wire-wire-Pip My ears are still ringing.
+wire-wire-Sable I can hear something underneath it. Down by the floor of the lift.
+wire-wire-Venn Here. See where the copper’s gone green? That’s his knot.
+bough-square-Pip Are we going to sit in this lift until it starts going up again?
+bough-square-Venn I want to try the wire once more.
+bough-square-Sable Venn. If you pull any harder, you’ll break it.
+bough-square-Morrow Forty. Forty-one. Forty-two.
+bough-office-Morrow Rue, may we see the book?
+bough-office-Sable They’re dry. But the ink’s still wet.
+bough-office-Pip The last boat never made it to the landing?
+bough-office-Venn What was an orchard keeper doing on a ferry crew?
+bough-inn-Morrow Leave him be, Moss. He’s working.
+bough-inn-Pip I think I like this one best.
+bough-inn-Venn How’s he getting on?
+bough-counter-Pip This parcel’s addressed to “the second window under the falls.” There’s no second window.
+bough-counter-Morrow You’ve been waiting all morning to use that pencil.
+bough-counter-Sable I’m afraid I’ve come to ask you about the boat.
+bough-counter-Venn A shell?
+bough-grove-Sable The light goes right out of the sky here.
+bough-grove-Morrow Give your eyes a moment. The pale spots in the grass are the tops of the old steps.
+bough-grove-Pip Is that a whole chapel on that animal’s back?
+bough-grove-Venn The paper’s warm.
+bough-grove-Bryn ...thirty-eight... thirty-nine...
+bough-hall-Morrow This is where I put the names when the lamps go out.
+bough-hall-Venn There’s room here for thousands.
+bough-hall-Pip May I ask a question that might be rude?
+bough-hall-Sable Three seals, like the pictures in the ferry book. Each one has a little wheel with names on it.
+bough-path2-Pip That arrow on the root points back the way we came.
+bough-path2-Morrow It pointed to the gate when I cut it.
+bough-path2-Venn How long ago was that?
+bough-vault-Pip That’s a very big bell rope.
+bough-vault-Sable This whole room is a sluice. Open those brass leaves and the water goes down to the sea.
+bough-vault-Venn What do you make of the writing above the wheel?
+bough-vault-Morrow “In case of flood, gather all who are in danger. Hold until the water falls.”
+bough-vault-Bryn ...forty. Linn? Get the children up on the seats, will you? It’s coming in under the door.
+sound-rill-Pip I booked us four seats on the packet to Lantern Bay.
+sound-rill-Morrow I do hope one of them is for me. I’ve been sharing a bench with a sack of onions since midnight.
+sound-rill-Sable Pip. Did you put anything wet in the chart case?
+sound-rill-Venn Any you know?
+sound-harbor-Orrik Two turns! I said two turns!
+sound-harbor-Pip There. He’s home.
+sound-harbor-Sable You can tell from here?
+sound-harbor-Venn The light’s on up there. Come on.
+sound-loft-Orrik Shut the door. You’re letting the warm out.
+sound-loft-Pip Hello, Orrik.
+sound-loft-Sable I’m Sable. We’ve come about a gauge at Underbough. The river’s down and it’s still showing flood.
+sound-loft-Morrow Yours.
+sound-loft-Venn There were forty-three people on a boat. They’ve been standing in rising water for three days. We need that needle to come down.
+sound-supplies-Venn I’ve got the bottle. What’s this in the bottom?
+sound-supplies-Orrik A little iron fish. Tip it over.
+sound-supplies-Pip It’s swimming!
+sound-salt-Sable There’s sunlight under the stones.
+sound-salt-Orrik Thin in places. Do try to stay on top of them.
+sound-salt-Pip Something’s turning the lock in that arch.
+sound-salt-Venn Two measuring posts down here.
+sound-salt-Morrow Four knots on the river side. There’s a bit of red wool tied to the fifth.
+sound-path3-Sable I’ve put four knots on the chart for the sea. Four for the river.
+sound-path3-Orrik In pencil, I hope.
+sound-path3-Venn Both posts said the crossing’s safe. What if the dial agrees?
+sound-path3-Morrow And if it doesn’t?
+sound-works3-Orrik Look at it. Full flood. All this time it’s been sending my gauge a reading of eight.
+sound-works3-Sable Both posts said four.
+sound-works3-Pip Something’s got there first.
+sound-works3-Venn That gives us time to get between them.
+sound-works3-Bryn We’d like to get off now please. Which end will you be at?
+sound-works3-Morrow She’s quite right. Someone has to be there to take her hand.
+sound-landing-Morrow There’s my man at the bridge. He’s brought all forty-three lamps down to the landing.
+sound-landing-Pip I only see forty-two.
+sound-landing-Sable There’s a shawl on the step outside Tansy’s shop.
+sound-landing-Orrik One pin to put back in.
+sound-landing-Venn One end at a time. If they all come over together she’ll tip.
+sound-landing-Bryn I’m here. I’m just trying to get my scissors out of the seat.
+cantor-abbey-Sable I’ve drawn this stretch of road three times since breakfast.
+cantor-abbey-Venn It’s a long road.
+cantor-abbey-Orrik That would be the room above the milliner’s. I slept there once. I’m not surprised.
+cantor-abbey-Pip We still have the mail route. Redpost to Crownspan. Change horses at the east arch, then uphill to Cantor Abbey.
+cantor-abbey-Morrow And after that?
+cantor-abbey-Vesper Take your shoes off, please.
+cantor-music-Vesper I’ve brought help.
+cantor-music-Pip As a matter of professional interest, is it heavier than a clockmaker?
+cantor-music-Orrik You sell mail here?
+cantor-music-Morrow Is that so bad?
+cantor-music-Venn Can you still use it?
+cantor-music-Sable Across the court, then. East bridge.
+cantor-cloister-Vesper The caretaker locked the choir stair before he went for help. We can ring it open.
+cantor-cloister-Pip My turn! What do I ring?
+cantor-cloister-Sable And those two by the door?
+cantor-cloister-Orrik Tinwhistle’s got itself a tuning fork. If you’d rather keep your hearing, walk around them.
+cantor-cloister-Venn Sun, moon, sun. What do the little stars stand for?
+cantor-path4-Vesper When we pass under the big pipes, open your mouth a little.
+cantor-path4-Pip Will it help with the pressure?
+cantor-choir-Morrow There’s something enormous sitting on the music.
+cantor-choir-Vesper I brought that in here myself. It was the size of my hand. It kept such good time.
+cantor-choir-Orrik Look at the keys on its back. It’s winding up for another chorus.
+cantor-choir-Venn And when it starts up again?
+cantor-choir-Sable I’ll mark the notes so we can follow you.
+cantor-choir-Pip Who’s down there?
+cantor-sky-Pip Last stop. Skyglass. Do watch your step. The brass gets slippery.
+cantor-sky-Orrik How can the sun be out and the snow still be this deep?
+cantor-sky-Vesper If you want to ask it, the astronomers keep its appointments on the big clock out there.
+cantor-sky-Sable We’ll need the time of the eclipse to find the right plate. Come and help me read the shadow.
+cantor-sky-Venn For lunch?
+cantor-sky-Morrow The seventh minute before six.
+cantor-lens-Sable It still smells the same. Hot dust and vinegar.
+cantor-lens-Venn The sun’s gone dark up here too.
+cantor-lens-Pip There’s a box of plates under that red lamp.
+cantor-lens-Orrik Silver’s still good on both pieces. Put them in the camera. We’ll move one until the sun sits on itself.
+cantor-lens-Vesper There’s a street coming through.
+cantor-lens-Morrow How far back does it go?
+quay-quay-Pip Six fares to Pearl Quay. Two facing forward, if you can.
+quay-quay-Vesper I thought you liked going backwards.
+quay-quay-Venn I’m fine.
+quay-quay-Sable Give him the window.
+quay-quay-Morrow And I’d like the window open, please.
+quay-quay-Orrik Ask at the ropewalk. If I’m wrong you may put me back in the rack.
+quay-quay-Noll Be very careful where you put your feet.
+quay-store-Kit Careful, Noll. There’s sawdust on the floor.
+quay-store-Noll I know. I seem to have acquired a little wooden foot.
+quay-store-Sable Was that when the bottom fell out?
+quay-store-Orrik New rubber. Two couplings. A little salt in the threads.
+quay-dock-Orrik Two coils of chain, a bell and a counterweight. Which end were you thinking of tying the hose to?
+quay-dock-Noll The end that comes back up.
+quay-dock-Vesper What’s that noise under the boards?
+quay-dock-Venn All four?
+quay-dock-Pip Something’s written on it. If you see daylight below you, ring twice.
+quay-dock-Sable Did you see a name?
+quay-path5-Noll The bell has to go through the sorting floor to get to Station Nine.
+quay-path5-Orrik And somebody’s stacked a load of scrap on the hatch.
+quay-wreck-Pip Going down.
+quay-wreck-Vesper All the birds have gone quiet.
+quay-wreck-Sable We’re under the surface.
+quay-wreck-Morrow The street’s coming up on our left.
+quay-wreck-Venn Hold the lamp down. Let me see.
+quay-wreck-Noll That’s a ship. Look between the masts.
+quay-wreck-Orrik And there’s the yard dog on the drum. Open the blue vent and then the red one. He’ll turn his soft side to us for a second.
+city-city-Pip One hundred and forty-six blue posts from Pearl Quay to Orison. Somebody has painted a different flower on each one.
+city-city-Vesper You were very quiet for the last ten miles.
+city-city-Sable Why?
+city-city-Noll The box was empty by the third street. I even found a lady who was happy to see one earring.
+city-city-Orrik There go the twelve clocks. Eleven of them are a little sharp.
+city-city-Venn Didn’t we pass that hat on the road?
+city-city-Morrow I don’t suppose anybody’s ever been so pleased to have a button sewn on.
+city-city-Hush Hush.
+city-paper-Sable Those are applications for shelter.
+city-paper-Morrow When was the last time you had to add a name?
+city-paper-Pip From where?
+city-paper-Hush Closed for the night.
+city-paper-Noll The clerk?
+city-walk-Vesper Hush, slow down. Your hat’s going to go.
+city-walk-Hush Mind the gap.
+city-walk-Venn I thought you said you could read the signs.
+city-walk-Pip I can. That one means the clock on the west side has lost time.
+city-walk-Orrik And the east one’s running fast. Read both faces. There’s a setting plate on the big star in the middle.
+city-walk-Noll Something’s made a nest on it.
+city-walk-Sable How many petitions have they filed?
+city-walk-Morrow Yes. It should.
+city-path6-Hush Staff only.
+city-path6-Pip Would you mind putting us to work?
+city-path6-Noll What a stroke of luck.
+city-hall-Pip How do you work in here? Half the drawers are too high to reach.
+city-hall-Hush Pull for service.
+city-hall-Venn Hush. Can we get it to put the stamp down for a moment?
+city-hall-Vesper Blue first, I think. See the wax on the latch?
+city-hall-Noll Hush, you don’t have to go near it.
+city-hall-Sable Look at the tails on the letters. One hand wrote every page.
+city-hall-Morrow There’s another tray underneath.
+city-hall-Orrik If three get through we can put the rest on a continuous feed.
+spire-pier-Sable The road out of Orison was still there when the sun came up. I walked back half a mile to make sure.
+spire-pier-Venn Did you see Ivo?
+spire-pier-Noll Oh, that’s a nice one. How did you get all the little bits inside to line up?
+spire-pier-Pip They grow like that.
+spire-pier-Hush Hush.
+spire-pier-Vesper I think it’s finished, Pip.
+spire-pier-Kit Last stop. Watch the gap.
+spire-kitBoat-Noll You brought the whole shop.
+spire-kitBoat-Kit It’s a boat, Noll. All I had to do was untie it.
+spire-kitBoat-Orrik Did you see the name of the works?
+spire-kitBoat-Morrow Is there anyone downstairs?
+spire-kitBoat-Pip A tin for each of us, and an envelope.
+spire-kitBoat-Vesper More money than we’ve had in the hat all winter.
+spire-pier-Orrik It’ll take a boiler full of steam to sound either of them.
+spire-bridge-Orrik Walk between the teeth. If we get separated, keep your hands in till the next gap.
+spire-bridge-Sable What did they ask you to repair?
+spire-bridge-Morrow Somebody forgot to come back in the morning.
+spire-bridge-Venn Like the sails at Cinderwick.
+spire-bridge-Pip What’s holding it up?
+spire-bridge-Vesper It remembers.
+spire-bridge-Hush Mind the gap.
+spire-bridge-Noll Getting rather fond of that one.
+spire-path7-Sable I can see Redpost from here. There’s the school roof.
+spire-path7-Venn Has anybody seen that loose tile?
+spire-path7-Pip Somebody’s coming round the corner with a ladder.
+spire-engine-Sable On the plan that governor fits in your fist.
+spire-engine-Orrik That’s the one I sold them. They’ve been breeding it.
+spire-engine-Vesper Speak up. It’s going sharp.
+spire-engine-Pip And go home?
+spire-engine-Venn Want to take it?
+spire-engine-Morrow Where was it?
+spire-engine-Hush Stand clear of returning households.
+spire-engine-Noll Why’s the floor lighting up under my feet?
+spire-lane-Pip Mill Lane. Number four on the left. A little further up is the empty shop. And there’s...
+spire-lane-Venn I know.
+spire-lane-Sable What day is it?
+spire-lane-Morrow They left the pies out.
+spire-lane-Vesper Are we really here?
+spire-lane-Mrs. Fenn Venn! You great lump. How long have you been back?
+spire-home-Dad Leave them by the mat. I’ll have the heels done Tuesday.
+spire-home-Venn They’re all right, Dad.
+spire-home-Pip A letter for the gentleman at number eight. I’m afraid the corner’s rather soft.
+spire-home-Sable Venn. Your clock’s seven minutes fast, isn’t it?
+spire-lane-Orrik The governor’s gone. The heart’s still pulling against it.
+spire-lane-Dad I’ve got you.
+spire-lane-Hush Return to sender.
+spire-red-Pip West gate. Third window down.
+round-red-Pip Seven envelopes. Venn’s on top.
+round-cutting-Pip That tunnel used to come out at a dairy.
+round-lane-Pip That lantern fell when the ground split.
+round-home-Venn I was standing on the step.
+round-home-Pip What did I say to you?
+round-path8-Pip Venn, would you walk ahead of me for a bit?
+round-path8-Venn Of course.
+round-platform-Venn I thought you stopped the trains.
+round-platform-Pip I did. This one’s waiting on the platform line.
+round-platform-Sable You’re both there?
+soundings-pilgrim-Pip Pilgrim Sound. Mind the step.
+soundings-pilgrim-Venn There’s a boat on top of the outfitter.
+soundings-pilgrim-Sable Booking office! Over here!
+soundings-path9-Venn How’d they get those arches to bend like that?
+soundings-path9-Sable They’re ribs. See the way they join at the top?
+soundings-path9-Pip I’d quite like to know where the head is.
+soundings-saltmead-Sable All the doors open inwards. Look how far the sand’s pushed them open.
+soundings-saltmead-Venn Something’s moving.
+soundings-saltmead-Pip Take the strain off the line and we can reach its iron ring.
+branches-boughAfter-Pip There should be somebody at the landing. Tansy meets every boat.
+branches-boughAfter-Venn There’s her apron. Someone’s tied it to a stick.
+branches-boughAfter-Sable The pilots brought us all the way up to the jetty. Why would they turn back without taking a fare?
+branches-counter-Venn How many are missing?
+branches-counter-Sable Who’s over there with them?
+branches-counter-Pip Does this old lamp ticket mean anything to you?
+branches-lanterns-Sable How many lamps do you see?
+branches-lanterns-Pip Three on the water, and one very large mushroom under a tree.
+branches-lanterns-Morrow If somebody could lend me a hand I might be able to put this one down.
+branches-lanterns-Venn Give me that end.
+branches-path10-Venn Your arrow’s pointing straight at the bridge now.
+branches-path10-Morrow I had a word with that tree.
+branches-path10-Sable And it listened?
+branches-path10-Pip On a school outing?
+branches-crossing-Morrow Keep to the edge. The Briar King’s between the children and their parents.
+branches-crossing-Sable All those lamps in his antlers. Where’s he carrying them?
+branches-crossing-Venn Here. How do we get people across?
+branches-crossing-Bryn Tansy! Can you hear me? They want to go home.
+branches-crossing-Pip I think the little one in the yellow coat’s volunteered.
+depths-beacon-Pip Lantern Bay. The fish market’s shut and there’s nobody at the bells.
+depths-beacon-Sable There’s pressure in that pipe. Look at the little flag.
+depths-beacon-Venn Anybody hear what it’s saying?
+depths-beacon-Morrow The girl in the yellow coat left us her whistle. If I put it up against the pipe like this…
+depths-beacon-Orrik Two and three! If it comes through this blasted thing once more I’m moving house!
+depths-loft-Orrik Turn that wheel!
+depths-loft-Venn Which way?
+depths-loft-Sable His claw’s caught between the wheel and the wall.
+depths-loft-Pip All present and correct. Here, let’s see if you can hold a pencil.
+depths-loft-Vesper Whoever’s up there. Play the first three notes for me, will you?
+depths-loft-Morrow Vesper!
+depths-path11-Venn That pipe’s humming. Put your hand on it.
+depths-path11-Orrik I can feel her starting the tune again.
+depths-path11-Pip How do we tell Vesper we’re coming?
+depths-pressure-Sable The pipe at the door’s rattling. Where’s that music coming from?
+depths-pressure-Vesper Down here. Leave your shoes on this time. There’s a lot of glass.
+depths-pressure-Pip I’ve got a letter for you. Careful with the corner. Orrik had a go at picking the door with it.
+depths-pressure-Orrik Don’t go near that suit. Whoever was in it took the ladder up. Now there’s a whole ocean in there trying to get out.
+depths-pressure-Venn It’s still walking.
+depths-pressure-Morrow I remember the baker’s boy on the station steps afterwards. I never knew how he got there.
+station-coach-Vesper Hold the pipe to your ear. I’ve got somebody.
+station-coach-Noll Don’t turn the water off. I’m in it.
+station-coach-Venn Noll.
+station-coach-Pip You’re full of brass.
+station-coach-Bess Leave that seat, would you? I’m keeping it for my boy.
+station-coach-Sable Saltmead.
+station-coach-Morrow His tea’s still hot.
+station-path12-Noll Nobody step between the rails.
+station-path12-Orrik The wheels have stopped.
+station-path12-Venn Noll, we’re all across.
+station-path12-Pip How many are you short?
+station-siding-Orrik The spur into Saltmead’s gone. See the iron curl up out of the sea?
+station-siding-Sable The high line to Orison is still there. We can back onto it.
+station-siding-Pip We’ll have to get past the Conductor.
+station-siding-Noll Oh, I wondered who that ticket punch belonged to.
+station-siding-Venn We used to call it Larkwell.
+station-siding-Vesper All clear.
+station-cab-Orrik There’s just enough pressure in the line to get us up that grade.
+station-cab-Pip What if we don’t make it?
+station-cab-Morrow Someone’s drawn a door here in coal.
+station-cab-Bess My boy. He likes to give things a way out.
+station-cab-Vesper Three for a whistle?
+station-cab-Venn The lamp we saw from the arcade.
+station-cab-Noll One entry. Then the page turns.
+sender-docket-Pip Orison. Night office. Please put your bags against the wall.
+sender-docket-Noll I’ve poured myself into the umbrella stand. Somebody give me a hand when you’re ready.
+sender-docket-Sable The listening tube’s open, Bess.
+sender-docket-Bess My name’s Bess. I kept the oven on the low quay at Saltmead. I’m the one who asked them to wait.
+sender-docket-Vesper Here’s the cylinder. Hold the page open, Venn.
+sender-docket-Orrik That’s my signature on the survey. I took the readings at the station. I never went down to the quay.
+sender-docket-Venn That sleeve just moved. Look by the chute.
+sender-docket-Hush Return to sender.
+sender-docket-Morrow Leave a little space below the answer as well.
+sender-canal-Morrow There are oranges all over the square.
+sender-canal-Noll I can fetch them. I’ll have to go under that gate.
+sender-canal-Pip Go and see Ivo first. He’s got the red and white awning.
+sender-ivoShop-Hush She came to Saltmead with me.
+sender-ivoShop-Bess The attic. Of course. That’s the only bit that stayed dry.
+sender-ivoShop-Noll Can I try on a pocket?
+sender-ivoShop-Venn Would you mind if I took one for Dad?
+sender-ivoShop-Pip You know what I’m going to do with it?
+sender-canal-Hush Your application to come home.
+sender-canal-Sable She’s crossed out the date she wrote before.
+sender-canal-Bess He can borrow my apron.
+sender-path13-Hush How long does it take to get to tomorrow?
+sender-path13-Morrow That rather depends on where you are.
+sender-path13-Pip Here. Who’s it for?
+sender-scales-Pip The Bailiff’s got every reply under its wing.
+sender-scales-Sable It’s trying to balance a set of originals against their copies.
+sender-scales-Hush Three signatures. Four sheets.
+sender-scales-Orrik We can lift the bar by hand if we can get those talons off it.
+sender-scales-Vesper Is it hurt?
+sender-scales-Noll It’s sitting on the beam. I’ve got the bar.
+sender-scales-Venn How big?
+sender-scales-Bess He’ll want his first lesson from you.
+doorway-survey-Sable Look. There’s a hole in the middle of the valley.
+doorway-survey-Venn Somebody’s been at it with a knife.
+doorway-survey-Morrow On purpose?
+doorway-survey-Pip I can carry it.
+doorway-survey-Bess Turn back a page.
+doorway-survey-Hush She took them up there. She sent me down to knock.
+doorway-survey-Noll You couldn’t reach the bell above the quay.
+doorway-lock-Kit Took you long enough. Have a look at the tide board on the right before you ask me to put anybody on that boat.
+doorway-lock-Noll Kit, how long have you been standing there?
+doorway-lock-Orrik High water line’s two feet below the gate. Both landings dry.
+doorway-lock-Sable Any way to keep it there?
+doorway-lock-Vesper I’m going to hold the copper line against the bell. Ring once if you can hear the people on the steps.
+doorway-lock-Bess Tom? Are you up there?
+doorway-lock-Hush And the clerk?
+doorway-lock-Venn Where do you want these?
+doorway-lock-Morrow I’ll take a rope up and put some roots down.
+doorway-path14-Sable Careful. That bit of sky’s in the water.
+doorway-path14-Venn How can you tell?
+doorway-path14-Bess Keep an eye on him for me, will you?
+doorway-threshold-Sable How many below the station?
+doorway-threshold-Vesper I can hear a second sound. Let the bell die away.
+doorway-threshold-Bess A bread tin. I had to tip it. He had to turn his head.
+doorway-threshold-Pip The Sentinel’s taken every key off its hook.
+doorway-threshold-Orrik We can get them back if we break its grip.
+doorway-threshold-Hush Or give it a different job.
+doorway-threshold-Venn What job?
+doorway-threshold-Noll I can put a key through each letter slot.
+doorway-threshold-Morrow Can you see the writing?
+minutes-bellwalk-Sable Look across the water. See the lights coming on, one floor at a time?
+minutes-bellwalk-Venn Is that the school?
+minutes-bellwalk-Morrow They’ve taken the loose tile off the roof. I can see it in the yard.
+minutes-bellwalk-Kit If I put everybody in the bow we’ll be taking water over the side.
+minutes-bellwalk-Noll Have you told them?
+minutes-bellwalk-Pip The pilots you warned have put their lights out in a row. You can walk the quay without getting your feet wet.
+minutes-bellwalk-Vesper Seven minutes between the last ferry and the tower clock. Come here. Listen.
+minutes-bellwalk-Hush All or none.
+minutes-bellwalk-Orrik Lift that belt off the drive and we’ve seven minutes to pass each reply by hand.
+minutes-path15-Pip It feels funny carrying an empty bag.
+minutes-path15-Venn All seven delivered.
+minutes-measure-Pip Let me speak to them.
+minutes-measure-Sable We can put someone on the landing this time.
+minutes-measure-Hush Two desks. A way out and a way back.
+minutes-measure-Orrik Venn. See the shaft between the wings? Turns every lock in every street. When the wings fold, break it.
+minutes-measure-Venn The green wire’s right up against it.
+minutes-measure-Vesper Those asking to go home will tell us which way. Listen before you send them.
+minutes-lastStep-Venn There’s his coat on the stool.
+minutes-lastStep-Pip Go ahead. I’ll hold the door.
+minutes-lastStep-Dad I told you not to lean on that glass.
+minutes-blue-Dad I see you’ve brought the postman.
+minutes-blue-Pip I’ll be off as soon as I’ve got your signature.
+minutes-blue-Venn I wasn’t sure you’d turn it over.
+minutes-blue-Sable There’ll be somebody to answer it in the morning.
+morning-laneDawn-Pip Someone’s left a note for the morning shift.
+morning-laneDawn-Venn What does it say?
+morning-laneDawn-Noll We put the back of the train at the front. Now the people who got your first message will get off first, too.
+morning-laneDawn-Mrs. Fenn There you are. Put it here, nice and easy.
+morning-laneDawn-Sable That’s from Saltmead.
+morning-laneDawn-Morrow Is there more?
+morning-path16-Venn Pip, will you stand here a moment? Look up towards the tower.
+morning-path16-Pip There’s a little flash of light.
+morning-hill-Pip There’s a piece of slate in the arch with a list of names on it.
+morning-hill-Venn The missing.
+morning-hill-Sable I’ll send somebody with a chisel.
+morning-laneDawn-Orrik Give me the note you heard on the line, Vesper.
+morning-laneDawn-Vesper I thought I’d be glad never to hear it again.
+morning-laneDawn-Hush My shift is over.
+morning-inside-Venn Your kettle’s doing that thing again.
+morning-inside-Vesper I think I know the rest of the tune.
+morning-inside-Dad Will you teach me?
+morning-inside-Pip Flour?

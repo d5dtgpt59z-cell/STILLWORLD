@@ -1,0 +1,80 @@
+{
+  "sha256": "64be9dc03e00a1fa570c8324feb57a7961ced32f6dd9fe5b12a8b280eb28ac1d",
+  "tests": [
+    {
+      "engine": "chromium",
+      "version": "147.0.7727.15",
+      "checks": [
+        "No mouse or arrow movement, alert and retreat",
+        "Bridge bypass, contact, pause, Wait and 243 relay",
+        "Guard, tonic, cancel and confirm",
+        "Defeat, retry, Active, ready selection and unattended defeat",
+        "Both phases, victory and clear field",
+        "Mine bypass, visible pair, targeting, Survey and early silence",
+        "Mine victory, return, area reset and mute"
+      ],
+      "keeper": [
+        230,
+        125,
+        130
+      ],
+      "mine": [
+        158,
+        175,
+        152
+      ],
+      "passed": true,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "26.4",
+      "checks": [
+        "No mouse or arrow movement, alert and retreat",
+        "Bridge bypass, contact, pause, Wait and 243 relay",
+        "Guard, tonic, cancel and confirm",
+        "Defeat, retry, Active, ready selection and unattended defeat",
+        "Both phases, victory and clear field",
+        "Mine bypass, visible pair, targeting, Survey and early silence",
+        "Mine victory, return, area reset and mute"
+      ],
+      "keeper": [
+        230,
+        125,
+        130
+      ],
+      "mine": [
+        158,
+        175,
+        152
+      ],
+      "passed": true,
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "148.0.2",
+      "checks": [
+        "No mouse or arrow movement, alert and retreat",
+        "Bridge bypass, contact, pause, Wait and 243 relay",
+        "Guard, tonic, cancel and confirm",
+        "Defeat, retry, Active, ready selection and unattended defeat",
+        "Both phases, victory and clear field",
+        "Mine bypass, visible pair, targeting, Survey and early silence",
+        "Mine victory, return, area reset and mute"
+      ],
+      "keeper": [
+        230,
+        125,
+        130
+      ],
+      "mine": [
+        158,
+        175,
+        152
+      ],
+      "passed": true,
+      "errors": []
+    }
+  ]
+}

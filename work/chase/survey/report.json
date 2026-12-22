@@ -1,0 +1,187 @@
+{
+  "browser": "chromium",
+  "sha256": "a9bb555f6acf83c5baf580c6f72a9602bd061b4646bc906431e188cc4edaf6f1",
+  "route": {
+    "foot": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "minimap-off": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": false
+    },
+    "fountain-market": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": false,
+      "local": "rill",
+      "cabin": false,
+      "compass": true
+    },
+    "atlas": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 227,
+      "y": 397,
+      "heading": 3.141592653589793,
+      "near": "rill",
+      "atlas": true,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "foot-moving": {
+      "chapter": 3,
+      "mode": "foot",
+      "x": 231.34999999999945,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "mount-moving": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 236.5999999999981,
+      "y": 397,
+      "heading": 1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "landship-cabin": {
+      "chapter": 3,
+      "mode": "mount",
+      "x": 227,
+      "y": 397,
+      "heading": -1.5707963267948966,
+      "near": "rill",
+      "atlas": false,
+      "local": null,
+      "cabin": true,
+      "compass": true
+    },
+    "boat": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 251,
+      "y": 451.00000000000546,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "battle": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 148.5951292713744,
+      "y": 446.47037793476375,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "reward": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 148.5951292713744,
+      "y": 446.47037793476375,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "boat-resumed": {
+      "chapter": 3,
+      "mode": "boat",
+      "x": 148.5951292713744,
+      "y": 446.47037793476375,
+      "heading": -1.526592653589791,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "air": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 110.09000000000833,
+      "heading": -2.7755575615628914e-17,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    },
+    "air-resumed": {
+      "chapter": 9,
+      "mode": "air",
+      "x": 401,
+      "y": 335.9900000000598,
+      "heading": -2.7755575615628914e-17,
+      "near": null,
+      "atlas": false,
+      "local": null,
+      "cabin": false,
+      "compass": true
+    }
+  },
+  "errors": [],
+  "version": "147.0.7727.15",
+  "battle": {
+    "encounter": "coffin",
+    "commands": 3,
+    "reward": {
+      "xp": 14,
+      "coins": 4,
+      "old": 215,
+      "total": 229,
+      "level": 5,
+      "up": false,
+      "next": 310,
+      "base": 215,
+      "item": 60,
+      "name": "Shrine bell II"
+    }
+  },
+  "flight": {
+    "cruise": 63.49999999999682,
+    "fast": 105.40999999999485,
+    "crossings": 2
+  },
+  "passed": true,
+  "ticks": 588
+}

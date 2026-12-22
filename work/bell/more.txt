@@ -1,0 +1,17 @@
+outputs/STILLWORLD-Theater/01-The-Road-Home.mp4
+outputs/STILLWORLD-Theater/02-Six-Strokes.mp4
+outputs/STILLWORLD-Theater/03-Another-Minute.mp4
+outputs/STILLWORLD-Theater/08-On-the-Other-Side.mp4
+outputs/STILLWORLD-Theater/15-The-Seven-Windows.mp4
+outputs/STILLWORLD-Theater/16-The-Morning-Shift.mp4
+outputs/STILLWORLD-Theater/STILLWORLD-Opening.mp4
+outputs/STILLWORLD-Theater/STILLWORLD-Theatrical-Trailer.mp4
+work/quests/films/cuts/Traveler-1-Venn-The-Short-Handle.mp4
+work/quests/films/cuts/Traveler-2-Sable-The-Shore-in-Pencil.mp4
+work/quests/films/cuts/Traveler-3-Pip-One-Stamp-Short.mp4
+work/quests/films/cuts/Traveler-4-Morrow-The-Blank-Lamp.mp4
+work/quests/films/cuts/Traveler-5-Orrik-A-Place-at-the-Bench.mp4
+work/quests/films/cuts/Traveler-6-Vesper-The-Missing-Rest.mp4
+work/quests/films/cuts/Traveler-7-Noll-Property-of-Nobody.mp4
+work/quests/films/cuts/Traveler-8-Hush-In-My-Own-Hand.mp4
+outputs/STILLWORLD-First-Light/notes/checks/towns/Lantern-Bay.mp4

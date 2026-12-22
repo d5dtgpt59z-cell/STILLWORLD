@@ -1,0 +1,278 @@
+{
+  "htmlHash": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "tests": [
+    {
+      "browser": "chromium",
+      "passed": true,
+      "errors": [],
+      "travelers": [
+        "venn",
+        "sable",
+        "pip",
+        "morrow",
+        "orrik",
+        "vesper",
+        "noll",
+        "hush"
+      ],
+      "reserveSwaps": 5,
+      "coinsAfterShop": 130,
+      "reloads": 1,
+      "activeBattle": [
+        "hush",
+        "vesper",
+        "pip"
+      ],
+      "portraits": {
+        "first-reserve": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "posterMorrow"
+        ],
+        "first-swap": [
+          "posterMorrow",
+          "posterSable",
+          "pausePip",
+          "pauseVenn"
+        ],
+        "outfitter-venn": [
+          "pauseVenn"
+        ],
+        "outfitter-sable": [
+          "pauseVenn",
+          "posterSable"
+        ],
+        "outfitter-pip": [
+          "pauseVenn",
+          "pausePip"
+        ],
+        "outfitter-morrow": [
+          "pauseVenn",
+          "posterMorrow"
+        ],
+        "outfitter-orrik": [
+          "pauseVenn",
+          "posterOrrik"
+        ],
+        "outfitter-vesper": [
+          "pauseVenn",
+          "posterVesper"
+        ],
+        "outfitter-noll": [
+          "pauseVenn",
+          "posterNoll"
+        ],
+        "outfitter-hush": [
+          "pauseVenn",
+          "posterHush"
+        ],
+        "empty-sale": [
+          "pauseVenn"
+        ],
+        "offer": [
+          "pauseVenn"
+        ],
+        "sale-blocked": [
+          "pauseVenn"
+        ],
+        "owner": [
+          "pauseVenn"
+        ],
+        "remove": [
+          "pauseVenn"
+        ],
+        "sale-confirm": [
+          "pauseVenn"
+        ],
+        "sold": [
+          "pauseVenn"
+        ],
+        "sun-lance": [
+          "pauseVenn"
+        ],
+        "flask": [
+          "pauseVenn"
+        ],
+        "compare-weapon": [
+          "pauseVenn",
+          "pausePip"
+        ],
+        "compare-armor": [
+          "pauseVenn"
+        ],
+        "swap-accessories": [
+          "posterSable",
+          "pauseVenn"
+        ],
+        "prerequisite": [
+          "pauseVenn"
+        ],
+        "spent": [
+          "pauseVenn"
+        ],
+        "training-bag": [
+          "pauseVenn"
+        ],
+        "training-venn": [
+          "pauseVenn"
+        ],
+        "equipment-venn": [
+          "pauseVenn"
+        ],
+        "weapons-venn": [
+          "pauseVenn"
+        ],
+        "training-sable": [
+          "posterSable"
+        ],
+        "equipment-sable": [
+          "posterSable"
+        ],
+        "weapons-sable": [
+          "posterSable"
+        ],
+        "training-pip": [
+          "pausePip"
+        ],
+        "equipment-pip": [
+          "pausePip"
+        ],
+        "weapons-pip": [
+          "pausePip"
+        ],
+        "training-morrow": [
+          "posterMorrow"
+        ],
+        "equipment-morrow": [
+          "posterMorrow"
+        ],
+        "weapons-morrow": [
+          "posterMorrow"
+        ],
+        "training-orrik": [
+          "posterOrrik"
+        ],
+        "equipment-orrik": [
+          "posterOrrik"
+        ],
+        "weapons-orrik": [
+          "posterOrrik"
+        ],
+        "training-vesper": [
+          "posterVesper"
+        ],
+        "equipment-vesper": [
+          "posterVesper"
+        ],
+        "weapons-vesper": [
+          "posterVesper"
+        ],
+        "training-noll": [
+          "posterNoll"
+        ],
+        "equipment-noll": [
+          "posterNoll"
+        ],
+        "weapons-noll": [
+          "posterNoll"
+        ],
+        "training-hush": [
+          "posterHush"
+        ],
+        "equipment-hush": [
+          "posterHush"
+        ],
+        "weapons-hush": [
+          "posterHush"
+        ],
+        "reserves": [
+          "pauseVenn",
+          "posterSable",
+          "pausePip",
+          "posterHush",
+          "posterNoll",
+          "posterVesper",
+          "posterOrrik",
+          "posterMorrow"
+        ],
+        "lead-hush": [
+          "posterHush",
+          "posterSable",
+          "pausePip",
+          "posterNoll",
+          "posterVesper",
+          "posterOrrik",
+          "posterMorrow",
+          "pauseVenn"
+        ],
+        "lead-noll": [
+          "posterNoll",
+          "posterSable",
+          "pausePip",
+          "posterHush",
+          "posterVesper",
+          "posterOrrik",
+          "posterMorrow",
+          "pauseVenn"
+        ],
+        "lead-vesper": [
+          "posterVesper",
+          "posterSable",
+          "pausePip",
+          "posterHush",
+          "posterNoll",
+          "posterOrrik",
+          "posterMorrow",
+          "pauseVenn"
+        ],
+        "lead-orrik": [
+          "posterOrrik",
+          "posterSable",
+          "pausePip",
+          "posterHush",
+          "posterNoll",
+          "posterVesper",
+          "posterMorrow",
+          "pauseVenn"
+        ],
+        "lead-morrow": [
+          "posterMorrow",
+          "posterSable",
+          "pausePip",
+          "posterHush",
+          "posterNoll",
+          "posterVesper",
+          "posterOrrik",
+          "pauseVenn"
+        ],
+        "lineup": [
+          "posterHush",
+          "posterVesper",
+          "pausePip",
+          "posterNoll",
+          "posterOrrik",
+          "posterMorrow",
+          "posterSable",
+          "pauseVenn"
+        ],
+        "locked-training": [
+          "pauseVenn"
+        ],
+        "locked-equipment": [
+          "pauseVenn"
+        ],
+        "locked-lineup": [
+          "posterHush",
+          "posterVesper",
+          "pausePip",
+          "posterNoll",
+          "posterOrrik",
+          "posterMorrow",
+          "posterSable",
+          "pauseVenn"
+        ]
+      }
+    }
+  ]
+}

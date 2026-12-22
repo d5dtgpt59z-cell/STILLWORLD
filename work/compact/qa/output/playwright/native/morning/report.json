@@ -1,0 +1,559 @@
+{
+  "sha256": "d8f2cf98199548c1a5df9c482d78e43af4fb9072da036d808d5294cc2f277aef",
+  "browser": "chromium",
+  "stops": [
+    {
+      "id": "garden",
+      "room": "laneDawn",
+      "xy": [
+        1208,
+        676
+      ],
+      "clock": 6.28,
+      "stats": {
+        "built": 1,
+        "blocks": 45,
+        "hits": 314,
+        "evictions": 0,
+        "shared": 1637,
+        "local": 9423,
+        "active": [
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "baker",
+      "room": "laneDawn",
+      "xy": [
+        1317,
+        483
+      ],
+      "clock": 7.88,
+      "stats": {
+        "built": 1,
+        "blocks": 45,
+        "hits": 424,
+        "evictions": 0,
+        "shared": 1637,
+        "local": 9423,
+        "active": [
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "survey",
+      "room": "laneDawn",
+      "xy": [
+        451,
+        523
+      ],
+      "clock": 12.18,
+      "stats": {
+        "built": 1,
+        "blocks": 45,
+        "hits": 707,
+        "evictions": 0,
+        "shared": 1637,
+        "local": 9423,
+        "active": [
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "arch",
+      "room": "laneDawn",
+      "xy": [
+        287,
+        396
+      ],
+      "clock": 13.84,
+      "stats": {
+        "built": 1,
+        "blocks": 45,
+        "hits": 827,
+        "evictions": 0,
+        "shared": 1637,
+        "local": 9423,
+        "active": [
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "exit",
+      "room": "path16",
+      "xy": [
+        926,
+        171
+      ],
+      "clock": 23.77,
+      "stats": {
+        "built": 2,
+        "blocks": 117,
+        "hits": 1491,
+        "evictions": 0,
+        "shared": 2826,
+        "local": 26666,
+        "active": [
+          "morningLane",
+          "path16"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "stone",
+      "room": "hill",
+      "xy": [
+        832,
+        476
+      ],
+      "clock": 25.45,
+      "stats": {
+        "built": 3,
+        "blocks": 152,
+        "hits": 1600,
+        "evictions": 0,
+        "shared": 8749,
+        "local": 29591,
+        "active": [
+          "morningLane",
+          "path16",
+          "lastStep"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "call",
+      "room": "hill",
+      "xy": [
+        1210,
+        493
+      ],
+      "clock": 27.31,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 1724,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "morningLane",
+          "path16",
+          "lastStep"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "back",
+      "room": "hill",
+      "xy": [
+        840,
+        856
+      ],
+      "clock": 30.18,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 1914,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "morningLane",
+          "path16",
+          "lastStep"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "start",
+      "room": "path16",
+      "xy": [
+        756,
+        955
+      ],
+      "clock": 39.86,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 2566,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "morningLane",
+          "lastStep",
+          "path16"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "reed",
+      "room": "laneDawn",
+      "xy": [
+        570,
+        689
+      ],
+      "clock": 41.62,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 2676,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "clerk",
+      "room": "laneDawn",
+      "xy": [
+        981,
+        673
+      ],
+      "clock": 43.91,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 2827,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "bill",
+      "room": "laneDawn",
+      "xy": [
+        901,
+        434
+      ],
+      "clock": 45.82,
+      "stats": {
+        "built": 3,
+        "blocks": 157,
+        "hits": 2970,
+        "evictions": 0,
+        "shared": 9474,
+        "local": 29814,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane"
+        ],
+        "scaled": [
+          "posterVesper",
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP"
+        ]
+      }
+    },
+    {
+      "id": "tea",
+      "room": "inside",
+      "xy": [
+        337,
+        510
+      ],
+      "clock": 48.39,
+      "stats": {
+        "built": 4,
+        "blocks": 196,
+        "hits": 3126,
+        "evictions": 0,
+        "shared": 13970,
+        "local": 35174,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane",
+          "morningHome"
+        ],
+        "scaled": [
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP",
+          "plates/sashes.png"
+        ]
+      }
+    },
+    {
+      "id": "billfold",
+      "room": "inside",
+      "xy": [
+        1112,
+        584
+      ],
+      "clock": 51.65,
+      "stats": {
+        "built": 4,
+        "blocks": 202,
+        "hits": 3334,
+        "evictions": 0,
+        "shared": 14468,
+        "local": 35880,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane",
+          "morningHome"
+        ],
+        "scaled": [
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP",
+          "plates/sashes.png"
+        ]
+      }
+    },
+    {
+      "id": "boots",
+      "room": "inside",
+      "xy": [
+        677,
+        474
+      ],
+      "clock": 54.11,
+      "stats": {
+        "built": 4,
+        "blocks": 202,
+        "hits": 3509,
+        "evictions": 0,
+        "shared": 14468,
+        "local": 35880,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane",
+          "morningHome"
+        ],
+        "scaled": [
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP",
+          "plates/sashes.png"
+        ]
+      }
+    },
+    {
+      "id": "meal",
+      "room": "inside",
+      "xy": [
+        1316,
+        474
+      ],
+      "clock": 56.8,
+      "stats": {
+        "built": 4,
+        "blocks": 202,
+        "hits": 3685,
+        "evictions": 0,
+        "shared": 14468,
+        "local": 35880,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane",
+          "morningHome"
+        ],
+        "scaled": [
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP",
+          "plates/sashes.png"
+        ]
+      }
+    },
+    {
+      "id": "window",
+      "room": "inside",
+      "xy": [
+        883,
+        474
+      ],
+      "clock": 58.77,
+      "stats": {
+        "built": 4,
+        "blocks": 202,
+        "hits": 3819,
+        "evictions": 0,
+        "shared": 14468,
+        "local": 35880,
+        "active": [
+          "lastStep",
+          "path16",
+          "morningLane",
+          "morningHome"
+        ],
+        "scaled": [
+          "posterNoll",
+          "posterHush",
+          "contents",
+          "pauseInk",
+          "tansyP",
+          "plates/sashes.png"
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "version": "147.0.7727.15",
+  "readyMs": 1264,
+  "initial": {
+    "built": 1,
+    "blocks": 45,
+    "hits": 115,
+    "evictions": 0,
+    "shared": 1637,
+    "local": 9423,
+    "active": [
+      "morningLane"
+    ],
+    "scaled": [
+      "posterVesper",
+      "posterNoll",
+      "posterHush",
+      "contents",
+      "pauseInk",
+      "tansyP"
+    ]
+  },
+  "ending": {
+    "built": 5,
+    "blocks": 247,
+    "hits": 3838,
+    "evictions": 1,
+    "shared": 20515,
+    "local": 40893,
+    "active": [
+      "path16",
+      "morningLane",
+      "morningHome",
+      "homeAfter"
+    ],
+    "scaled": [
+      "posterHush",
+      "contents",
+      "pauseInk",
+      "tansyP",
+      "plates/sashes.png",
+      "plates/homes.png"
+    ]
+  },
+  "completed": true,
+  "resumed": true,
+  "passed": true
+}

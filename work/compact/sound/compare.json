@@ -1,0 +1,389 @@
+[
+  {
+    "group": "music",
+    "id": "title",
+    "lengthDelta": 0,
+    "RMS_dB": 0.030284429618450955,
+    "correlation": 0.9667045167206225,
+    "snr": 11.749911841802835,
+    "peak": 0.7171722054481506
+  },
+  {
+    "group": "music",
+    "id": "road",
+    "lengthDelta": 0,
+    "RMS_dB": 0.05092923695497992,
+    "correlation": 0.9658079009355564,
+    "snr": 11.622794931472558,
+    "peak": 0.5693884491920471
+  },
+  {
+    "group": "music",
+    "id": "bay",
+    "lengthDelta": -1,
+    "RMS_dB": 0.02902369886595063,
+    "correlation": 0.964740770288854,
+    "snr": 11.50177240933096,
+    "peak": 0.6715294718742371
+  },
+  {
+    "group": "music",
+    "id": "post",
+    "lengthDelta": 1,
+    "RMS_dB": 0.023644724660696236,
+    "correlation": 0.9786348196850339,
+    "snr": 13.680058960541967,
+    "peak": 0.5732179284095764
+  },
+  {
+    "group": "music",
+    "id": "works",
+    "lengthDelta": 1,
+    "RMS_dB": 0.0369056391253783,
+    "correlation": 0.9715958971934038,
+    "snr": 12.436056520209522,
+    "peak": 0.7416328191757202
+  },
+  {
+    "group": "music",
+    "id": "homecoming",
+    "lengthDelta": -1,
+    "RMS_dB": 0.003026938691956917,
+    "correlation": 0.9867894432988481,
+    "snr": 15.778955417415158,
+    "peak": 0.6830517053604126
+  },
+  {
+    "group": "music",
+    "id": "store",
+    "lengthDelta": -1,
+    "RMS_dB": 0.01066350239384823,
+    "correlation": 0.9874613249033132,
+    "snr": 16.001590789642144,
+    "peak": 0.73302161693573
+  },
+  {
+    "group": "music",
+    "id": "letter",
+    "lengthDelta": 1,
+    "RMS_dB": 0.022380741975323703,
+    "correlation": 0.9822751210869752,
+    "snr": 14.491863602160105,
+    "peak": 0.7526970505714417
+  },
+  {
+    "group": "music",
+    "id": "bridge",
+    "lengthDelta": 1,
+    "RMS_dB": 0.028445087584214115,
+    "correlation": 0.9785233982141729,
+    "snr": 13.654737624782829,
+    "peak": 0.7126443386077881
+  },
+  {
+    "group": "music",
+    "id": "mine",
+    "lengthDelta": 1,
+    "RMS_dB": 0.03103752683942545,
+    "correlation": 0.9738683583716278,
+    "snr": 12.801453428832705,
+    "peak": 0.5900679230690002
+  },
+  {
+    "group": "music",
+    "id": "bough",
+    "lengthDelta": -1,
+    "RMS_dB": 0.01863982298722503,
+    "correlation": 0.9747108637900539,
+    "snr": 12.950644758726195,
+    "peak": 0.6605600714683533
+  },
+  {
+    "group": "music",
+    "id": "vault",
+    "lengthDelta": 1,
+    "RMS_dB": 0.018542645924040355,
+    "correlation": 0.9759528067683727,
+    "snr": 13.169373274986748,
+    "peak": 0.6568750739097595
+  },
+  {
+    "group": "music",
+    "id": "rill",
+    "lengthDelta": 1,
+    "RMS_dB": 0.034932908905234206,
+    "correlation": 0.969168609446603,
+    "snr": 12.081163404631488,
+    "peak": 0.6930112242698669
+  },
+  {
+    "group": "music",
+    "id": "salt",
+    "lengthDelta": 1,
+    "RMS_dB": 0.002094038451580084,
+    "correlation": 0.9709918913253305,
+    "snr": 12.363454535551547,
+    "peak": 0.5115479826927185
+  },
+  {
+    "group": "music",
+    "id": "abbey",
+    "lengthDelta": 1,
+    "RMS_dB": 0.015922097187046527,
+    "correlation": 0.983123573533065,
+    "snr": 14.708501741415677,
+    "peak": 0.7292736768722534
+  },
+  {
+    "group": "music",
+    "id": "sky",
+    "lengthDelta": -1,
+    "RMS_dB": 0.019466293388806462,
+    "correlation": 0.9753290459359663,
+    "snr": 13.05766538700043,
+    "peak": 0.6288869976997375
+  },
+  {
+    "group": "music",
+    "id": "hall",
+    "lengthDelta": 1,
+    "RMS_dB": -0.004504473688520816,
+    "correlation": 0.9842748195207748,
+    "snr": 15.025958756673411,
+    "peak": 0.7821307182312012
+  },
+  {
+    "group": "music",
+    "id": "spire",
+    "lengthDelta": 1,
+    "RMS_dB": 0.040075721977189054,
+    "correlation": 0.9670332238966354,
+    "snr": 11.787495414236544,
+    "peak": 0.9137279987335205
+  },
+  {
+    "group": "music",
+    "id": "engine",
+    "lengthDelta": 1,
+    "RMS_dB": -0.052739214249005954,
+    "correlation": 0.9779758777064654,
+    "snr": 13.583450144480967,
+    "peak": 0.712382435798645
+  },
+  {
+    "group": "music",
+    "id": "fight",
+    "lengthDelta": 1,
+    "RMS_dB": 0.04527550456251915,
+    "correlation": 0.9664842796426427,
+    "snr": 11.712816692972034,
+    "peak": 0.5080942511558533
+  },
+  {
+    "group": "music",
+    "id": "boss",
+    "lengthDelta": 1,
+    "RMS_dB": 0.04441033019808327,
+    "correlation": 0.9618064248994198,
+    "snr": 11.146105716813782,
+    "peak": 0.6354930996894836
+  },
+  {
+    "group": "music",
+    "id": "final",
+    "lengthDelta": 1,
+    "RMS_dB": 0.033874266990985356,
+    "correlation": 0.964593624889,
+    "snr": 11.481015556961317,
+    "peak": 0.611939013004303
+  },
+  {
+    "group": "music",
+    "id": "win",
+    "lengthDelta": -1,
+    "RMS_dB": 0.036100775769945845,
+    "correlation": 0.9648165819803334,
+    "snr": 11.507203346148296,
+    "peak": 0.5194138288497925
+  },
+  {
+    "group": "music",
+    "id": "loss",
+    "lengthDelta": -1,
+    "RMS_dB": 0.022251163740184397,
+    "correlation": 0.9763321656250792,
+    "snr": 13.236387182706766,
+    "peak": 0.6294664740562439
+  },
+  {
+    "group": "music",
+    "id": "end",
+    "lengthDelta": 0,
+    "RMS_dB": 0.017299317022664736,
+    "correlation": 0.9787580149087338,
+    "snr": 13.708693908961113,
+    "peak": 0.6507632732391357
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "morning",
+    "lengthDelta": 0,
+    "RMS_dB": 0.03132717817202784,
+    "correlation": 0.9926892759130516,
+    "snr": 18.33057049253232,
+    "peak": 0.5457097291946411
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "promo",
+    "lengthDelta": 0,
+    "RMS_dB": 0.028870651122515745,
+    "correlation": 0.9914253696779157,
+    "snr": 17.640313718604432,
+    "peak": 0.7900580167770386
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "score",
+    "lengthDelta": 0,
+    "RMS_dB": 0.005707149283421835,
+    "correlation": 0.9939129506874036,
+    "snr": 19.14262425773487,
+    "peak": 0.7279806733131409
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "sound",
+    "lengthDelta": 0,
+    "RMS_dB": 0.07182644529375173,
+    "correlation": 0.988218563385248,
+    "snr": 16.229218845870374,
+    "peak": 0.5493503212928772
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "threshold",
+    "lengthDelta": 0,
+    "RMS_dB": 0.016125262134315727,
+    "correlation": 0.9900458654660897,
+    "snr": 17.000850558293436,
+    "peak": 0.8168476819992065
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "tide",
+    "lengthDelta": 0,
+    "RMS_dB": 0.01793636299650071,
+    "correlation": 0.9958067675667093,
+    "snr": 20.753034823515005,
+    "peak": 0.5994805097579956
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow0",
+    "lengthDelta": 0,
+    "RMS_dB": 0.02993380965268224,
+    "correlation": 0.9940178239526742,
+    "snr": 19.201832253118006,
+    "peak": 0.621751606464386
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow1",
+    "lengthDelta": 0,
+    "RMS_dB": 0.05155027806067254,
+    "correlation": 0.9859852939516652,
+    "snr": 15.49263075843543,
+    "peak": 0.4422610104084015
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow2",
+    "lengthDelta": 0,
+    "RMS_dB": 0.008998450382937302,
+    "correlation": 0.9958418796474734,
+    "snr": 20.795669815433698,
+    "peak": 0.6059187054634094
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow3",
+    "lengthDelta": 0,
+    "RMS_dB": 0.03734120028038988,
+    "correlation": 0.9909974716957733,
+    "snr": 17.422928791823555,
+    "peak": 0.3717750012874603
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow4",
+    "lengthDelta": 0,
+    "RMS_dB": 0.04336975774997844,
+    "correlation": 0.9899259471315114,
+    "snr": 16.930602245715413,
+    "peak": 0.7225705981254578
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow5",
+    "lengthDelta": 0,
+    "RMS_dB": 0.026296465097913994,
+    "correlation": 0.994824774875386,
+    "snr": 19.83341520448671,
+    "peak": 0.3677208423614502
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow6",
+    "lengthDelta": 0,
+    "RMS_dB": 0.03480363758948402,
+    "correlation": 0.99256785350228,
+    "snr": 18.256467184895957,
+    "peak": 0.3652131259441376
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "vow7",
+    "lengthDelta": 0,
+    "RMS_dB": 0.022182333782107648,
+    "correlation": 0.9898911430600944,
+    "snr": 16.93018759701658,
+    "peak": 0.40953752398490906
+  },
+  {
+    "group": "TheaterAudio",
+    "id": "wire",
+    "lengthDelta": 0,
+    "RMS_dB": 0.04211582446042147,
+    "correlation": 0.9924364483215735,
+    "snr": 18.174639777705657,
+    "peak": 0.5093688368797302
+  },
+  {
+    "group": "FilmVoices",
+    "id": "ridge",
+    "lengthDelta": 0,
+    "RMS_dB": -0.3672096604828567,
+    "correlation": 0.9628403828430503,
+    "snr": 11.369369681191738,
+    "peak": 0.5077183246612549
+  },
+  {
+    "group": "FilmVoices",
+    "id": "tide",
+    "lengthDelta": 0,
+    "RMS_dB": -0.3080938612387209,
+    "correlation": 0.9696890378929701,
+    "snr": 12.238528385526052,
+    "peak": 0.5366834998130798
+  },
+  {
+    "group": "FilmVoices",
+    "id": "wire",
+    "lengthDelta": 0,
+    "RMS_dB": -0.2248131553324909,
+    "correlation": 0.9771602731611044,
+    "snr": 13.451965547654174,
+    "peak": 0.4947013258934021
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "sha256": "23e60821e1cee0a63bc7ac8de5913a55cf73a382142acd78cf346851c687905a",
+  "browser": "chromium",
+  "chapters": [
+    {
+      "n": 1,
+      "stage": "ridge",
+      "room": null,
+      "mode": "cinema",
+      "entryMs": 768
+    },
+    {
+      "n": 2,
+      "stage": "bough",
+      "room": "square",
+      "mode": "walk",
+      "entryMs": 570,
+      "brightness": 127,
+      "spread": 47
+    },
+    {
+      "n": 3,
+      "stage": "sound",
+      "room": "rill",
+      "mode": "walk",
+      "entryMs": 571,
+      "brightness": 139,
+      "spread": 68
+    },
+    {
+      "n": 4,
+      "stage": "cantor",
+      "room": "abbey",
+      "mode": "walk",
+      "entryMs": 571,
+      "brightness": 159,
+      "spread": 63
+    },
+    {
+      "n": 5,
+      "stage": "quay",
+      "room": "quay",
+      "mode": "walk",
+      "entryMs": 569,
+      "brightness": 157,
+      "spread": 59
+    },
+    {
+      "n": 6,
+      "stage": "city",
+      "room": "city",
+      "mode": "walk",
+      "entryMs": 580,
+      "brightness": 185,
+      "spread": 54
+    },
+    {
+      "n": 7,
+      "stage": "spire",
+      "room": "pier",
+      "mode": "walk",
+      "entryMs": 579,
+      "brightness": 111,
+      "spread": 36
+    },
+    {
+      "n": 8,
+      "stage": "round",
+      "room": "red",
+      "mode": "walk",
+      "entryMs": 575,
+      "brightness": 111,
+      "spread": 55
+    },
+    {
+      "n": 9,
+      "stage": "soundings",
+      "room": "pilgrim",
+      "mode": "walk",
+      "entryMs": 572,
+      "brightness": 107,
+      "spread": 42
+    },
+    {
+      "n": 10,
+      "stage": "branches",
+      "room": "boughAfter",
+      "mode": "walk",
+      "entryMs": 570,
+      "brightness": 94,
+      "spread": 47
+    },
+    {
+      "n": 11,
+      "stage": "depths",
+      "room": "beacon",
+      "mode": "walk",
+      "entryMs": 567,
+      "brightness": 95,
+      "spread": 65
+    },
+    {
+      "n": 12,
+      "stage": "station",
+      "room": "coach",
+      "mode": "walk",
+      "entryMs": 569,
+      "brightness": 57,
+      "spread": 22
+    },
+    {
+      "n": 13,
+      "stage": "sender",
+      "room": "docket",
+      "mode": "walk",
+      "entryMs": 581,
+      "brightness": 67,
+      "spread": 24
+    },
+    {
+      "n": 14,
+      "stage": "doorway",
+      "room": "survey",
+      "mode": "walk",
+      "entryMs": 578,
+      "brightness": 87,
+      "spread": 31
+    },
+    {
+      "n": 15,
+      "stage": "minutes",
+      "room": "bellwalk",
+      "mode": "walk",
+      "entryMs": 581,
+      "brightness": 95,
+      "spread": 44
+    },
+    {
+      "n": 16,
+      "stage": "morning",
+      "room": "laneDawn",
+      "mode": "walk",
+      "entryMs": 575,
+      "brightness": 128,
+      "spread": 43
+    }
+  ],
+  "errors": [],
+  "version": "147.0.7727.15",
+  "readyMs": 6812,
+  "resumed16": true,
+  "passed": true
+}

@@ -1,0 +1,105 @@
+{
+  "sha256": "1129927ab2484f61ba8c9904927b7dc811ed625fed742bd32ab01ceef272f3d9",
+  "chapter": 7,
+  "prepared": true,
+  "pace": 0,
+  "all": false,
+  "tests": [
+    {
+      "browser": "chromium",
+      "errors": [],
+      "passed": true,
+      "seconds": 224.05,
+      "words": 1812,
+      "chapters": [
+        {
+          "chapter": 7,
+          "seconds": 223.8,
+          "words": 1812,
+          "coins": 605,
+          "payments": {
+            "provisions": 70,
+            "regulator": 120
+          },
+          "fights": [
+            "governor"
+          ],
+          "visits": [
+            "kitBoat",
+            "kit",
+            "supper",
+            "out",
+            "horn",
+            "lock",
+            "ivory",
+            "jade",
+            "scarlet",
+            "north",
+            "brake",
+            "cut",
+            "wind",
+            "fenn",
+            "home",
+            "dad",
+            "soup",
+            "street",
+            "tower",
+            "letters",
+            "westGate"
+          ],
+          "decision": "warn",
+          "selected": false
+        }
+      ],
+      "fights": {
+        "governor": {
+          "commands": 28,
+          "hp": [
+            114,
+            81,
+            69
+          ],
+          "reward": {
+            "xp": 120,
+            "old": 1275,
+            "total": 1395,
+            "level": 15,
+            "up": true,
+            "next": 1535,
+            "base": 1390,
+            "item": 19,
+            "name": "Heart spring",
+            "coins": 125
+          },
+          "heroes": [
+            "hush",
+            "vesper",
+            "pip"
+          ],
+          "link": "Shadow Play",
+          "moves": [
+            "attack",
+            "mimic",
+            "redirect",
+            "tune"
+          ]
+        }
+      },
+      "coins": 605,
+      "completed": true,
+      "reload": true,
+      "reloads": 2,
+      "transfers": [],
+      "purchases": [
+        {
+          "chapter": 7,
+          "merchant": "kit",
+          "traveler": "hush",
+          "price": 225,
+          "coins": 290
+        }
+      ],
+      "slot": 7
+    }
+  ]
+}

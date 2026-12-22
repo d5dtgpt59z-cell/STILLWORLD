@@ -1,0 +1,179 @@
+Mouse clicks and arrows inert
+guide 1.68 paused [] []   -1  None 475 461
+bridge-alert 2.78 field [] []   -1  None 475 344
+bridge-contact 3.55 transition [] []   -1  None 475 308
+bridge-battle 4.28 command [230, 175, 152] [1340] fist  0 counter None 475 308
+guide-battle 5.02 paused [230, 175, 152] [1340] fist  0 counter None 475 308
+boss-hero0-fist-1 5.12 command [230, 175, 152] [1340] fist  0 counter None 475 308
+boss-counter0-wind 5.32 action [230, 175, 152] [1340] fist counter -1  None 475 308
+boss-counter0-hit 5.62 action [230, 175, 152] [1340] fist counter -1  None 475 308
+boss-counter0-post 5.82 action [230, 175, 152] [1340] fist counter -1  None 475 308
+boss-charge-fist 5.92 charging [230, 175, 152] [1340] fist  -1  None 475 308
+boss-hero1-fist-1 7.02 command [230, 175, 152] [1340] fist  1 map None 475 308
+boss-map1-wind 7.22 action [230, 175, 152] [1340] fist map -1  None 475 308
+boss-map1-hit 7.52 action [230, 175, 152] [1340] fist map -1  None 475 308
+boss-map1-post 7.82 action [230, 175, 152] [1317] fist map -1  None 475 308
+boss-hero2-fist-1 9.62 command [230, 175, 152] [1317] fist  2 redirect None 475 308
+boss-redirect2-wind 9.82 action [230, 175, 152] [1317] fist redirect -1  None 475 308
+boss-redirect2-hit 10.12 action [230, 175, 152] [1317] fist redirect -1  None 475 308
+boss-redirect2-post 10.32 action [230, 175, 152] [1317] fist redirect -1  None 475 308
+boss-fist-1-wind 11.72 action [230, 175, 152] [1317] fist fist -1  None 475 308
+boss-fist-1-hit 12.02 action [230, 175, 152] [1317] fist fist -1  None 475 308
+boss-fist-1-post 12.22 action [230, 175, 152] [1317] fist fist -1  None 475 308
+boss-fist-1-late 12.72 action [230, 175, 152] [1074] fist fist -1  None 475 308
+boss-charge-crush 13.52 charging [230, 175, 152] [1074] crush  -1  None 475 308
+boss-hero0-crush-1 15.62 command [230, 175, 152] [1074] crush  0 counter None 475 308
+boss-hero1-crush-1 18.02 command [230, 175, 152] [1074] crush  1 attack None 475 308
+boss-attack1-wind 18.22 action [230, 175, 152] [1074] crush attack -1  None 475 308
+boss-attack1-hit 18.62 action [230, 175, 152] [1009] crush attack -1  None 475 308
+boss-attack1-post 18.82 action [230, 175, 152] [1009] crush attack -1  None 475 308
+boss-hero2-crush-1 19.32 command [230, 175, 152] [1009] crush  2 redirect None 475 308
+boss-crush-1-wind 21.02 action [230, 175, 152] [1009] crush crush -1  None 475 308
+boss-crush-1-hit 21.32 action [230, 175, 152] [1009] crush crush -1  None 475 308
+boss-crush-1-post 21.62 action [230, 175, 152] [1009] crush crush -1  None 475 308
+boss-crush-1-late 22.02 action [230, 175, 152] [766] crush crush -1  None 475 308
+boss-charge-toll 22.92 charging [230, 175, 152] [766] toll  -1  None 475 308
+boss-hero0-toll-1 26.12 command [230, 175, 152] [766] toll  0 counter None 475 308
+boss-hero2-toll-1 28.02 command [230, 175, 152] [766] toll  2 attack None 475 308
+boss-guard2-wind 28.22 action [230, 175, 152] [766] toll guard -1  None 475 308
+boss-guard2-hit 28.52 action [230, 175, 152] [766] toll guard -1  None 475 308
+boss-toll-1-wind 28.92 action [230, 175, 152] [766] toll toll -1  None 475 308
+boss-toll-1-hit 29.22 action [230, 175, 152] [766] toll toll -1  None 475 308
+boss-toll-1-post 29.52 action [230, 137, 142] [766] toll toll -1  None 475 308
+boss-toll-1-late 29.92 action [230, 137, 142] [650] toll toll -1  None 475 308
+boss-phase-2-wind 30.92 action [230, 137, 142] [650] fist phase -1  None 475 308
+boss-phase-2-hit 31.22 action [230, 137, 142] [650] fist phase -1  None 475 308
+boss-phase-2-post 31.42 action [230, 137, 142] [650] fist phase -1  None 475 308
+boss-phase-2-late 31.82 action [230, 137, 142] [650] fist phase -1  None 475 308
+boss-hero1-fist-2 33.22 command [230, 137, 142] [650] fist  1 attack None 475 308
+boss-hero2-fist-2 36.62 command [230, 137, 142] [627] fist  2 attack None 475 308
+boss-hero0-crush-2 40.92 command [230, 137, 142] [510] crush  0 counter None 475 308
+boss-hero1-toll-2 46.12 command [230, 137, 142] [336] toll  1 attack None 475 308
+boss-guard1-wind 46.32 action [230, 137, 142] [336] toll guard -1  None 475 308
+boss-guard1-hit 46.62 action [230, 137, 142] [336] toll guard -1  None 475 308
+boss-hero2-toll-2 47.92 command [230, 137, 142] [336] toll  2 attack None 475 308
+boss-hero0-toll-2 50.82 command [230, 137, 142] [336] toll  0 counter None 475 308
+boss-hero1-crush-2 54.32 command [230, 125, 130] [162] crush  1 attack None 475 308
+boss-hero2-crush-2 55.72 command [230, 125, 130] [139] crush  2 attack None 475 308
+boss-resolved 61.92 win [230, 125, 130] [0] crush  -1  None 475 308
+boss-win 63.42 win [230, 125, 130] [0] crush  -1  None 475 308
+bridge-cleared 0 field [] []   -1  None 475 240
+bridge-next 2.08 exit [] []   -1  None 475 83
+mine-field 0 field [] []   -1  None 480 461
+mine-alert 1.9 field [] []   -1  None 630 410
+mine-menu 3.48 command [230, 175, 152] [490, 135] shift  0 attack None 630 399
+mine-guide 3.48 paused [230, 175, 152] [490, 135] shift  0 attack None 630 399
+mine-hero0-shift-1 3.58 command [230, 175, 152] [490, 135] shift  0 attack None 630 399
+mine-target-1 3.58 target [230, 175, 152] [490, 135] shift  0 attack 1 630 399
+mine-attack0-wind 3.78 action [230, 175, 152] [490, 135] shift attack -1  None 630 399
+mine-attack0-hit 4.18 action [230, 175, 152] [490, 77] shift attack -1  None 630 399
+mine-attack0-post 4.38 action [230, 175, 152] [490, 77] shift attack -1  None 630 399
+mine-charge-shift 4.58 charging [230, 175, 152] [490, 77] shift  -1  None 630 399
+mine-hero1-shift-1 5.68 command [230, 175, 152] [490, 77] shift  1 attack None 630 399
+mine-target-2 5.68 target [230, 175, 152] [490, 77] shift  1 map 1 630 399
+mine-map1-wind 5.88 action [230, 175, 152] [490, 77] shift map -1  None 630 399
+mine-map1-hit 6.18 action [230, 175, 152] [490, 77] shift map -1  None 630 399
+mine-map1-post 6.48 action [230, 175, 152] [490, 54] shift map -1  None 630 399
+mine-hero2-shift-1 8.28 command [230, 175, 152] [490, 54] shift  2 attack None 630 399
+mine-attack2-wind 8.48 action [230, 175, 152] [490, 54] shift attack -1  None 630 399
+mine-attack2-hit 8.88 action [230, 175, 152] [490, 0] shift attack -1  None 630 399
+mine-attack2-post 9.08 action [230, 175, 152] [490, 0] shift attack -1  None 630 399
+mine-charge-coals 9.28 charging [230, 175, 152] [490, 0] coals  -1  None 630 399
+mine-coals-1-wind 11.88 action [230, 175, 152] [490, 0] coals coals -1  None 630 399
+mine-coals-1-hit 12.28 action [230, 175, 152] [490, 0] coals coals -1  None 630 399
+mine-coals-1-post 12.48 action [158, 175, 152] [490, 0] coals coals -1  None 630 399
+mine-coals-1-late 12.88 action [158, 175, 152] [490, 0] coals coals -1  None 630 399
+mine-hero0-coals-1 13.68 command [158, 175, 152] [490, 0] coals  0 attack None 630 399
+mine-guard0-wind 13.88 action [158, 175, 152] [490, 0] coals guard -1  None 630 399
+mine-guard0-hit 14.18 action [158, 175, 152] [490, 0] coals guard -1  None 630 399
+mine-hero1-coals-1 15.98 command [158, 175, 152] [490, 0] coals  1 map None 630 399
+mine-hero2-coals-1 17.38 command [158, 175, 152] [467, 0] coals  2 attack None 630 399
+mine-attack1-wind 27.78 action [140, 175, 152] [272, 0] coals attack -1  None 630 399
+mine-attack1-hit 28.18 action [140, 175, 152] [207, 0] coals attack -1  None 630 399
+mine-attack1-post 28.38 action [140, 175, 152] [207, 0] coals attack -1  None 630 399
+mine-resolved 49.58 win [104, 175, 152] [0, 0] coals  -1  None 630 399
+mine-win 51.08 win [104, 175, 152] [0, 0] coals  -1  None 630 399
+mine-clear 0 field [] []   -1  None 612 303
+mistake-hero0-fist-1 0.12 command [230, 175, 152] [1340] fist  0 counter None 475 461
+mistake-attack0-wind 0.32 action [230, 175, 152] [1340] fist attack -1  None 475 461
+mistake-attack0-hit 0.72 action [230, 175, 152] [1282] fist attack -1  None 475 461
+mistake-attack0-post 0.92 action [230, 175, 152] [1282] fist attack -1  None 475 461
+mistake-charge-fist 1.12 charging [230, 175, 152] [1282] fist  -1  None 475 461
+mistake-hero1-fist-1 2.22 command [230, 175, 152] [1282] fist  1 map None 475 461
+mistake-attack1-wind 2.42 action [230, 175, 152] [1282] fist attack -1  None 475 461
+mistake-attack1-hit 2.82 action [230, 175, 152] [1239] fist attack -1  None 475 461
+mistake-attack1-post 3.02 action [230, 175, 152] [1239] fist attack -1  None 475 461
+mistake-hero2-fist-1 4.72 command [230, 175, 152] [1239] fist  2 redirect None 475 461
+mistake-attack2-wind 4.92 action [230, 175, 152] [1239] fist attack -1  None 475 461
+mistake-attack2-hit 5.32 action [230, 175, 152] [1203] fist attack -1  None 475 461
+mistake-attack2-post 5.52 action [230, 175, 152] [1203] fist attack -1  None 475 461
+mistake-fist-1-wind 6.82 action [230, 175, 152] [1203] fist fist -1  None 475 461
+mistake-fist-1-hit 7.12 action [230, 175, 152] [1203] fist fist -1  None 475 461
+mistake-fist-1-post 7.42 action [166, 175, 152] [1203] fist fist -1  None 475 461
+mistake-fist-1-late 7.82 action [166, 175, 152] [1203] fist fist -1  None 475 461
+mistake-charge-crush 8.02 charging [166, 175, 152] [1203] crush  -1  None 475 461
+mistake-hero0-crush-1 10.12 command [166, 175, 152] [1203] crush  0 attack None 475 461
+mistake-hero1-crush-1 12.72 command [166, 175, 152] [1145] crush  1 attack None 475 461
+mistake-hero2-crush-1 14.02 command [166, 175, 152] [1102] crush  2 attack None 475 461
+mistake-crush-1-wind 15.82 action [166, 175, 152] [1066] crush crush -1  None 475 461
+mistake-crush-1-hit 16.12 action [166, 175, 152] [1066] crush crush -1  None 475 461
+mistake-crush-1-post 16.32 action [166, 83, 152] [1066] crush crush -1  None 475 461
+mistake-crush-1-late 16.82 action [166, 83, 152] [1066] crush crush -1  None 475 461
+mistake-charge-toll 16.92 charging [166, 83, 152] [1066] toll  -1  None 475 461
+mistake-hero0-toll-1 20.22 command [166, 83, 152] [1066] toll  0 attack None 475 461
+mistake-hero2-toll-1 22.32 command [166, 83, 152] [1008] toll  2 attack None 475 461
+mistake-toll-1-wind 23.52 action [166, 83, 152] [972] toll toll -1  None 475 461
+mistake-toll-1-hit 23.82 action [166, 83, 152] [972] toll toll -1  None 475 461
+mistake-toll-1-post 24.12 action [128, 45, 114] [972] toll toll -1  None 475 461
+mistake-toll-1-late 24.52 action [128, 45, 114] [972] toll toll -1  None 475 461
+mistake-down 48.02 command [0, 7, 12] [698] crush  1 attack None 475 461
+mistake-phase-2-wind 49.22 action [0, 7, 12] [655] crush phase -1  None 475 461
+mistake-phase-2-hit 49.52 action [0, 7, 12] [655] crush phase -1  None 475 461
+mistake-phase-2-post 49.72 action [0, 7, 12] [655] crush phase -1  None 475 461
+mistake-phase-2-late 50.12 action [0, 7, 12] [655] crush phase -1  None 475 461
+mistake-hero2-crush-2 52.32 command [0, 7, 12] [655] crush  2 attack None 475 461
+mistake-hero1-fist-2 59.22 command [0, 7, 0] [619] fist  1 attack None 475 461
+mistake-resolved 62.12 loss [0, 0, 0] [576] fist  -1  None 475 461
+mistake-loss 63.62 loss [0, 0, 0] [576] fist  -1  None 475 461
+mistake2-hero0-shift-1 0.1 command [230, 175, 152] [490, 135] shift  0 attack None 480 461
+mistake2-target-1 0.1 target [230, 175, 152] [490, 135] shift  0 attack 0 480 461
+mistake2-attack0-wind 0.3 action [230, 175, 152] [490, 135] shift attack -1  None 480 461
+mistake2-attack0-hit 0.7 action [230, 175, 152] [432, 135] shift attack -1  None 480 461
+mistake2-attack0-post 0.9 action [230, 175, 152] [432, 135] shift attack -1  None 480 461
+mistake2-charge-shift 1.1 charging [230, 175, 152] [432, 135] shift  -1  None 480 461
+mistake2-hero1-shift-1 2.2 command [230, 175, 152] [432, 135] shift  1 attack None 480 461
+mistake2-attack1-wind 2.4 action [230, 175, 152] [432, 135] shift attack -1  None 480 461
+mistake2-attack1-hit 2.8 action [230, 175, 152] [389, 135] shift attack -1  None 480 461
+mistake2-attack1-post 3.0 action [230, 175, 152] [389, 135] shift attack -1  None 480 461
+mistake2-hero2-shift-1 4.7 command [230, 175, 152] [389, 135] shift  2 attack None 480 461
+mistake2-attack2-wind 4.9 action [230, 175, 152] [389, 135] shift attack -1  None 480 461
+mistake2-attack2-hit 5.3 action [230, 175, 152] [353, 135] shift attack -1  None 480 461
+mistake2-attack2-post 5.5 action [230, 175, 152] [353, 135] shift attack -1  None 480 461
+mistake2-shift-1-wind 6.3 action [230, 175, 152] [353, 135] shift shift -1  None 480 461
+mistake2-shift-1-hit 6.6 action [230, 175, 152] [353, 135] shift shift -1  None 480 461
+mistake2-shift-1-post 6.8 action [230, 175, 152] [353, 135] shift shift -1  None 480 461
+mistake2-shift-1-late 7.3 action [230, 175, 152] [353, 135] shift shift -1  None 480 461
+mistake2-charge-coals 7.4 charging [230, 175, 152] [353, 135] coals  -1  None 480 461
+mistake2-coals-1-wind 7.6 action [230, 175, 152] [353, 135] coals coals -1  None 480 461
+mistake2-coals-1-hit 8.0 action [230, 175, 152] [353, 135] coals coals -1  None 480 461
+mistake2-coals-1-post 8.2 action [158, 175, 152] [353, 135] coals coals -1  None 480 461
+mistake2-coals-1-late 8.7 action [158, 175, 152] [353, 135] coals coals -1  None 480 461
+mistake2-charge-shriek 8.8 charging [158, 175, 152] [353, 135] shriek  -1  None 480 461
+mistake2-hero0-shriek-1 11.4 command [158, 175, 152] [353, 135] shriek  0 attack None 480 461
+mistake2-hero1-shriek-1 14.0 command [158, 175, 152] [295, 135] shriek  1 attack None 480 461
+mistake2-hero2-shriek-1 15.3 command [158, 175, 152] [252, 135] shriek  2 attack None 480 461
+mistake2-shriek-1-wind 16.9 action [158, 175, 152] [216, 135] shriek shriek -1  None 480 461
+mistake2-shriek-1-hit 17.2 action [158, 175, 152] [216, 135] shriek shriek -1  None 480 461
+mistake2-shriek-1-post 17.4 action [158, 142, 152] [216, 135] shriek shriek -1  None 480 461
+mistake2-shriek-1-late 17.9 action [158, 142, 152] [216, 135] shriek shriek -1  None 480 461
+mistake2-hero2-coals-1 36.8 command [14, 142, 119] [21, 135] coals  2 attack None 480 461
+mistake2-resolved 47.5 win [14, 109, 119] [0, 0] shriek  -1  None 480 461
+mistake2-win 49.0 win [14, 109, 119] [0, 0] shriek  -1  None 480 461
+active 1.63 charging [230, 175, 152] [1282] fist  -1  None 475 461
+active-phase 7.13 command [166, 175, 152] [1282] crush  1 map None 475 461
+active-group 8.08 command [166, 175, 152] [1282] crush  1 map None 475 461
+active-tab 8.1 command [166, 175, 152] [1282] crush  2 redirect None 475 461
+active-loss 79.77 loss [0, 0, 0] [1282] fist  -1  None 475 461
+escape-bridge 4.83 exit [] []   -1  None 406 83
+rock 5.18 field [] []   -1  None 480 170
+escape-mine 5.93 exit [] []   -1  None 480 133

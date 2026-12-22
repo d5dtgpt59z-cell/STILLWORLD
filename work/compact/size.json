@@ -1,0 +1,684 @@
+{
+  "sha256": "c7dbcc4b8f8768e2bcba1cf003fafd3029319ee7ee0d0723ad0c79137a06b631",
+  "size": 53292785,
+  "lengths": {
+    "banks": 171437,
+    "pages": 15965178,
+    "cast": 14862171,
+    "audio": 20579054,
+    "engine": 1714945
+  },
+  "maps": 95,
+  "banks": 10,
+  "other": 264,
+  "cells": 1197443,
+  "terrain": 281808,
+  "multi": 281327,
+  "stats": {
+    "bridgeField": {
+      "region": "harbor",
+      "unique": 4300,
+      "shared": 3860,
+      "crossMap": 3860,
+      "bytes": 82275
+    },
+    "bay": {
+      "region": "harbor",
+      "unique": 20504,
+      "shared": 4158,
+      "crossMap": 4158,
+      "bytes": 334043
+    },
+    "bayAfter": {
+      "region": "harbor",
+      "unique": 19104,
+      "shared": 5558,
+      "crossMap": 5558,
+      "bytes": 288583
+    },
+    "district": {
+      "region": "harbor",
+      "unique": 20447,
+      "shared": 4215,
+      "crossMap": 4215,
+      "bytes": 333867
+    },
+    "quay": {
+      "region": "harbor",
+      "unique": 10082,
+      "shared": 978,
+      "crossMap": 978,
+      "bytes": 187995
+    },
+    "rill": {
+      "region": "harbor",
+      "unique": 9746,
+      "shared": 1314,
+      "crossMap": 1314,
+      "bytes": 189055
+    },
+    "spirePier": {
+      "region": "harbor",
+      "unique": 8346,
+      "shared": 2714,
+      "crossMap": 2714,
+      "bytes": 148727
+    },
+    "pilgrim": {
+      "region": "harbor",
+      "unique": 10449,
+      "shared": 611,
+      "crossMap": 611,
+      "bytes": 181919
+    },
+    "saltmead": {
+      "region": "harbor",
+      "unique": 10115,
+      "shared": 945,
+      "crossMap": 945,
+      "bytes": 184163
+    },
+    "path3": {
+      "region": "harbor",
+      "unique": 22171,
+      "shared": 2405,
+      "crossMap": 2405,
+      "bytes": 354059
+    },
+    "path5": {
+      "region": "harbor",
+      "unique": 21314,
+      "shared": 3262,
+      "crossMap": 3262,
+      "bytes": 363975
+    },
+    "path9": {
+      "region": "harbor",
+      "unique": 22438,
+      "shared": 2138,
+      "crossMap": 2137,
+      "bytes": 365675
+    },
+    "chandlery": {
+      "region": "domestic",
+      "unique": 5904,
+      "shared": 5156,
+      "crossMap": 5156,
+      "bytes": 114067
+    },
+    "blueHouse": {
+      "region": "domestic",
+      "unique": 5655,
+      "shared": 5405,
+      "crossMap": 5405,
+      "bytes": 109859
+    },
+    "inn": {
+      "region": "domestic",
+      "unique": 4960,
+      "shared": 6100,
+      "crossMap": 6100,
+      "bytes": 97735
+    },
+    "kitchen": {
+      "region": "domestic",
+      "unique": 4396,
+      "shared": 6664,
+      "crossMap": 6664,
+      "bytes": 97767
+    },
+    "homeAfter": {
+      "region": "domestic",
+      "unique": 5013,
+      "shared": 6047,
+      "crossMap": 6047,
+      "bytes": 105075
+    },
+    "morningHome": {
+      "region": "domestic",
+      "unique": 6066,
+      "shared": 4994,
+      "crossMap": 4994,
+      "bytes": 114163
+    },
+    "chartLoft": {
+      "region": "domestic",
+      "unique": 7661,
+      "shared": 3399,
+      "crossMap": 3399,
+      "bytes": 149831
+    },
+    "luthier": {
+      "region": "domestic",
+      "unique": 6688,
+      "shared": 4372,
+      "crossMap": 4372,
+      "bytes": 121215
+    },
+    "quillShop": {
+      "region": "domestic",
+      "unique": 7579,
+      "shared": 3481,
+      "crossMap": 3481,
+      "bytes": 134139
+    },
+    "salvageShop": {
+      "region": "domestic",
+      "unique": 7589,
+      "shared": 3471,
+      "crossMap": 3471,
+      "bytes": 135563
+    },
+    "tansyShop": {
+      "region": "domestic",
+      "unique": 7577,
+      "shared": 3483,
+      "crossMap": 3483,
+      "bytes": 140591
+    },
+    "darkroom": {
+      "region": "domestic",
+      "unique": 7416,
+      "shared": 3644,
+      "crossMap": 3644,
+      "bytes": 135399
+    },
+    "office": {
+      "region": "domestic",
+      "unique": 6231,
+      "shared": 4829,
+      "crossMap": 4829,
+      "bytes": 118863
+    },
+    "mineField": {
+      "region": "copper",
+      "unique": 4369,
+      "shared": 3791,
+      "crossMap": 3791,
+      "bytes": 87659
+    },
+    "works": {
+      "region": "copper",
+      "unique": 21482,
+      "shared": 3270,
+      "crossMap": 3269,
+      "bytes": 336219
+    },
+    "copperUpper": {
+      "region": "copper",
+      "unique": 6151,
+      "shared": 4909,
+      "crossMap": 4909,
+      "bytes": 113755
+    },
+    "copperLower": {
+      "region": "copper",
+      "unique": 7291,
+      "shared": 3769,
+      "crossMap": 3769,
+      "bytes": 131995
+    },
+    "copperDeep": {
+      "region": "copper",
+      "unique": 7099,
+      "shared": 3961,
+      "crossMap": 3961,
+      "bytes": 126815
+    },
+    "drydock": {
+      "region": "copper",
+      "unique": 7770,
+      "shared": 3290,
+      "crossMap": 3281,
+      "bytes": 141215
+    },
+    "engineRoom": {
+      "region": "copper",
+      "unique": 6768,
+      "shared": 4292,
+      "crossMap": 4292,
+      "bytes": 125279
+    },
+    "path1": {
+      "region": "copper",
+      "unique": 20163,
+      "shared": 4413,
+      "crossMap": 4409,
+      "bytes": 322203
+    },
+    "path7": {
+      "region": "copper",
+      "unique": 16216,
+      "shared": 8360,
+      "crossMap": 8360,
+      "bytes": 275871
+    },
+    "groveFloor": {
+      "region": "woodland",
+      "unique": 8895,
+      "shared": 2165,
+      "crossMap": 2165,
+      "bytes": 152771
+    },
+    "namesHall": {
+      "region": "woodland",
+      "unique": 6006,
+      "shared": 5054,
+      "crossMap": 5054,
+      "bytes": 114175
+    },
+    "rootVault": {
+      "region": "woodland",
+      "unique": 7958,
+      "shared": 3102,
+      "crossMap": 3102,
+      "bytes": 143731
+    },
+    "underbough": {
+      "region": "woodland",
+      "unique": 9295,
+      "shared": 1686,
+      "crossMap": 1686,
+      "bytes": 163243
+    },
+    "boughAfter": {
+      "region": "woodland",
+      "unique": 9371,
+      "shared": 1689,
+      "crossMap": 1689,
+      "bytes": 176187
+    },
+    "rootBridge": {
+      "region": "woodland",
+      "unique": 10635,
+      "shared": 425,
+      "crossMap": 425,
+      "bytes": 191147
+    },
+    "path2": {
+      "region": "woodland",
+      "unique": 17429,
+      "shared": 7147,
+      "crossMap": 7134,
+      "bytes": 259683
+    },
+    "path4": {
+      "region": "woodland",
+      "unique": 22415,
+      "shared": 2161,
+      "crossMap": 2160,
+      "bytes": 374047
+    },
+    "path10": {
+      "region": "woodland",
+      "unique": 21549,
+      "shared": 3027,
+      "crossMap": 3027,
+      "bytes": 343315
+    },
+    "path16": {
+      "region": "woodland",
+      "unique": 23081,
+      "shared": 1495,
+      "crossMap": 1495,
+      "bytes": 376635
+    },
+    "millLane": {
+      "region": "larkwell",
+      "unique": 8077,
+      "shared": 2983,
+      "crossMap": 2983,
+      "bytes": 138475
+    },
+    "laneAfter": {
+      "region": "larkwell",
+      "unique": 8169,
+      "shared": 2891,
+      "crossMap": 2890,
+      "bytes": 144571
+    },
+    "morningLane": {
+      "region": "larkwell",
+      "unique": 9423,
+      "shared": 1637,
+      "crossMap": 1637,
+      "bytes": 163635
+    },
+    "lastStep": {
+      "region": "larkwell",
+      "unique": 3426,
+      "shared": 7634,
+      "crossMap": 7634,
+      "bytes": 84571
+    },
+    "redAfter": {
+      "region": "larkwell",
+      "unique": 10153,
+      "shared": 907,
+      "crossMap": 907,
+      "bytes": 182963
+    },
+    "cutting": {
+      "region": "larkwell",
+      "unique": 9912,
+      "shared": 1148,
+      "crossMap": 1148,
+      "bytes": 177779
+    },
+    "platform": {
+      "region": "larkwell",
+      "unique": 8796,
+      "shared": 2264,
+      "crossMap": 2264,
+      "bytes": 150619
+    },
+    "path8": {
+      "region": "larkwell",
+      "unique": 22365,
+      "shared": 2211,
+      "crossMap": 2206,
+      "bytes": 362427
+    },
+    "abbey": {
+      "region": "orison",
+      "unique": 10581,
+      "shared": 479,
+      "crossMap": 479,
+      "bytes": 207091
+    },
+    "canalLate": {
+      "region": "orison",
+      "unique": 9961,
+      "shared": 1099,
+      "crossMap": 1099,
+      "bytes": 175471
+    },
+    "orison": {
+      "region": "orison",
+      "unique": 10297,
+      "shared": 763,
+      "crossMap": 763,
+      "bytes": 178511
+    },
+    "indexHall": {
+      "region": "orison",
+      "unique": 6381,
+      "shared": 4679,
+      "crossMap": 4678,
+      "bytes": 118327
+    },
+    "flyway": {
+      "region": "orison",
+      "unique": 9171,
+      "shared": 1889,
+      "crossMap": 1889,
+      "bytes": 134431
+    },
+    "viaduct": {
+      "region": "orison",
+      "unique": 8119,
+      "shared": 2941,
+      "crossMap": 2940,
+      "bytes": 160467
+    },
+    "summit": {
+      "region": "orison",
+      "unique": 10186,
+      "shared": 874,
+      "crossMap": 873,
+      "bytes": 207219
+    },
+    "scalesLate": {
+      "region": "orison",
+      "unique": 7126,
+      "shared": 3934,
+      "crossMap": 3934,
+      "bytes": 129283
+    },
+    "path6": {
+      "region": "orison",
+      "unique": 21680,
+      "shared": 2896,
+      "crossMap": 2891,
+      "bytes": 345155
+    },
+    "path13": {
+      "region": "orison",
+      "unique": 20716,
+      "shared": 3860,
+      "crossMap": 3858,
+      "bytes": 351863
+    },
+    "room": {
+      "region": "depths",
+      "unique": 6489,
+      "shared": 4571,
+      "crossMap": 4571,
+      "bytes": 122231
+    },
+    "tideWorks": {
+      "region": "depths",
+      "unique": 8615,
+      "shared": 2445,
+      "crossMap": 2445,
+      "bytes": 169607
+    },
+    "wreck": {
+      "region": "depths",
+      "unique": 6987,
+      "shared": 4073,
+      "crossMap": 4071,
+      "bytes": 140551
+    },
+    "organHall": {
+      "region": "depths",
+      "unique": 8497,
+      "shared": 2563,
+      "crossMap": 2555,
+      "bytes": 166755
+    },
+    "saltWalk": {
+      "region": "depths",
+      "unique": 8244,
+      "shared": 2816,
+      "crossMap": 2815,
+      "bytes": 152623
+    },
+    "soundingGallery": {
+      "region": "depths",
+      "unique": 9796,
+      "shared": 1264,
+      "crossMap": 1264,
+      "bytes": 183383
+    },
+    "path11": {
+      "region": "depths",
+      "unique": 20758,
+      "shared": 3818,
+      "crossMap": 3802,
+      "bytes": 364375
+    },
+    "coachLate": {
+      "region": "railway",
+      "unique": 6980,
+      "shared": 4080,
+      "crossMap": 4080,
+      "bytes": 119063
+    },
+    "sidingLate": {
+      "region": "railway",
+      "unique": 6078,
+      "shared": 4982,
+      "crossMap": 4981,
+      "bytes": 119039
+    },
+    "cabLate": {
+      "region": "railway",
+      "unique": 6480,
+      "shared": 4580,
+      "crossMap": 4580,
+      "bytes": 126599
+    },
+    "path12": {
+      "region": "railway",
+      "unique": 19118,
+      "shared": 5458,
+      "crossMap": 5098,
+      "bytes": 283531
+    },
+    "bellwalk": {
+      "region": "archive",
+      "unique": 8984,
+      "shared": 2076,
+      "crossMap": 2074,
+      "bytes": 151939
+    },
+    "bellRun": {
+      "region": "archive",
+      "unique": 8590,
+      "shared": 2470,
+      "crossMap": 2470,
+      "bytes": 155075
+    },
+    "measure": {
+      "region": "archive",
+      "unique": 9765,
+      "shared": 1295,
+      "crossMap": 1295,
+      "bytes": 163223
+    },
+    "lockLate": {
+      "region": "archive",
+      "unique": 7888,
+      "shared": 3172,
+      "crossMap": 3171,
+      "bytes": 127391
+    },
+    "surveyLate": {
+      "region": "archive",
+      "unique": 6354,
+      "shared": 4706,
+      "crossMap": 4706,
+      "bytes": 122067
+    },
+    "gateLate": {
+      "region": "archive",
+      "unique": 6503,
+      "shared": 4557,
+      "crossMap": 4557,
+      "bytes": 123087
+    },
+    "path14": {
+      "region": "archive",
+      "unique": 21378,
+      "shared": 3198,
+      "crossMap": 3198,
+      "bytes": 382491
+    },
+    "path15": {
+      "region": "archive",
+      "unique": 20898,
+      "shared": 3678,
+      "crossMap": 3661,
+      "bytes": 370059
+    },
+    "deep2": {
+      "region": "mechanisms",
+      "unique": 1866,
+      "shared": 756,
+      "crossMap": 756,
+      "bytes": 32071
+    },
+    "deep3": {
+      "region": "mechanisms",
+      "unique": 2208,
+      "shared": 414,
+      "crossMap": 413,
+      "bytes": 39647
+    },
+    "deep4": {
+      "region": "mechanisms",
+      "unique": 2016,
+      "shared": 606,
+      "crossMap": 606,
+      "bytes": 32879
+    },
+    "deep5": {
+      "region": "mechanisms",
+      "unique": 2151,
+      "shared": 471,
+      "crossMap": 471,
+      "bytes": 36723
+    },
+    "deep6": {
+      "region": "mechanisms",
+      "unique": 1667,
+      "shared": 955,
+      "crossMap": 949,
+      "bytes": 28287
+    },
+    "deep7": {
+      "region": "mechanisms",
+      "unique": 1799,
+      "shared": 823,
+      "crossMap": 804,
+      "bytes": 29599
+    },
+    "deep8": {
+      "region": "mechanisms",
+      "unique": 2044,
+      "shared": 578,
+      "crossMap": 577,
+      "bytes": 32179
+    },
+    "deep9": {
+      "region": "mechanisms",
+      "unique": 1970,
+      "shared": 652,
+      "crossMap": 652,
+      "bytes": 32547
+    },
+    "deep10": {
+      "region": "mechanisms",
+      "unique": 2085,
+      "shared": 537,
+      "crossMap": 537,
+      "bytes": 33719
+    },
+    "deep11": {
+      "region": "mechanisms",
+      "unique": 1619,
+      "shared": 1003,
+      "crossMap": 1003,
+      "bytes": 27819
+    },
+    "deep12": {
+      "region": "mechanisms",
+      "unique": 1517,
+      "shared": 1105,
+      "crossMap": 1104,
+      "bytes": 25107
+    },
+    "deep13": {
+      "region": "mechanisms",
+      "unique": 2096,
+      "shared": 526,
+      "crossMap": 526,
+      "bytes": 33415
+    },
+    "deep14": {
+      "region": "mechanisms",
+      "unique": 1929,
+      "shared": 693,
+      "crossMap": 693,
+      "bytes": 34415
+    },
+    "deep15": {
+      "region": "mechanisms",
+      "unique": 2033,
+      "shared": 589,
+      "crossMap": 589,
+      "bytes": 35235
+    }
+  }
+}

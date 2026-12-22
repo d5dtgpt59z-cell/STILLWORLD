@@ -1,0 +1,542 @@
+{
+  "route": "quiet",
+  "slot": 1,
+  "chapters": [
+    {
+      "chapter": 1,
+      "stage": "end",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0
+      },
+      "coins": 0,
+      "netCoins": 0,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [],
+      "companion": null
+    },
+    {
+      "chapter": 2,
+      "stage": "bough",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1
+      },
+      "coins": 155,
+      "netCoins": 155,
+      "trades": [
+        {
+          "type": "buy",
+          "name": "Thorn grip",
+          "coins": -40
+        },
+        {
+          "type": "buy",
+          "name": "Tonic flask",
+          "coins": -10
+        }
+      ],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 3,
+      "stage": "sound",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0
+      },
+      "coins": 310,
+      "netCoins": 155,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn",
+        "Orrik"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 4,
+      "stage": "cantor",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0
+      },
+      "coins": 530,
+      "netCoins": 220,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn",
+        "Orrik",
+        "Vesper"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 5,
+      "stage": "quay",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0
+      },
+      "coins": 710,
+      "netCoins": 180,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn",
+        "Orrik",
+        "Vesper",
+        "Noll"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 6,
+      "stage": "city",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 900,
+      "netCoins": 190,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 7,
+      "stage": "spire",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 1180,
+      "netCoins": 280,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Morrow",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Venn",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": null
+    },
+    {
+      "chapter": 8,
+      "stage": "round",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 1305,
+      "netCoins": 125,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Pip",
+        "Venn"
+      ],
+      "reserves": [],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 9,
+      "stage": "soundings",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 1525,
+      "netCoins": 220,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 10,
+      "stage": "branches",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 1755,
+      "netCoins": 230,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 11,
+      "stage": "depths",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 1995,
+      "netCoins": 240,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 12,
+      "stage": "station",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 2345,
+      "netCoins": 350,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper",
+        "Noll"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 13,
+      "stage": "sender",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 2710,
+      "netCoins": 365,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 14,
+      "stage": "doorway",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 3090,
+      "netCoins": 380,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 15,
+      "stage": "minutes",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 3370,
+      "netCoins": 280,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": "cinder"
+    },
+    {
+      "chapter": 16,
+      "stage": "morning",
+      "xp": 0,
+      "earnedXp": 0,
+      "level": 1,
+      "skillPoints": 1,
+      "spent": {
+        "Venn": 0,
+        "Sable": 0,
+        "Pip": 0,
+        "Morrow": 1,
+        "Orrik": 0,
+        "Vesper": 0,
+        "Noll": 0,
+        "Hush": 0
+      },
+      "coins": 3370,
+      "netCoins": 0,
+      "trades": [],
+      "battleCount": 0,
+      "battles": [],
+      "party": [
+        "Venn",
+        "Sable",
+        "Pip"
+      ],
+      "reserves": [
+        "Morrow",
+        "Orrik",
+        "Vesper",
+        "Noll",
+        "Hush"
+      ],
+      "companion": "cinder"
+    }
+  ]
+}

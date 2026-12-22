@@ -1,0 +1,59 @@
+{
+  "image": "field.png",
+  "width": 384,
+  "height": 128,
+  "cell": [
+    128,
+    128
+  ],
+  "columns": 3,
+  "rows": 1,
+  "pivot": [
+    64,
+    120
+  ],
+  "frames": [
+    {
+      "name": "idle",
+      "file": "field/idle.png",
+      "x": 0,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "art": {
+        "x": 19,
+        "y": 13,
+        "w": 91,
+        "h": 107
+      }
+    },
+    {
+      "name": "patrol",
+      "file": "field/patrol.png",
+      "x": 128,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "art": {
+        "x": 16,
+        "y": 15,
+        "w": 96,
+        "h": 105
+      }
+    },
+    {
+      "name": "alert",
+      "file": "field/alert.png",
+      "x": 256,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "art": {
+        "x": 14,
+        "y": 8,
+        "w": 101,
+        "h": 112
+      }
+    }
+  ]
+}

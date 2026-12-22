@@ -1,0 +1,43 @@
+{
+  "background": "room-grove.png",
+  "w": 1672,
+  "h": 941,
+  "actors": [
+    {
+      "id": "coffin",
+      "src": "../beasts/export/coffin/field/patrol.png",
+      "left": 860,
+      "top": 235,
+      "w": 148,
+      "h": 153,
+      "foot": [
+        934,
+        388
+      ]
+    },
+    {
+      "id": "parasol",
+      "src": "../beasts/export/parasol/field/idle.png",
+      "left": 1184,
+      "top": 332,
+      "w": 123,
+      "h": 145,
+      "foot": [
+        1245,
+        477
+      ]
+    },
+    {
+      "id": "sable",
+      "src": "cast/sable.png",
+      "left": 804,
+      "top": 606,
+      "w": 58,
+      "h": 134,
+      "foot": [
+        833,
+        740
+      ]
+    }
+  ]
+}

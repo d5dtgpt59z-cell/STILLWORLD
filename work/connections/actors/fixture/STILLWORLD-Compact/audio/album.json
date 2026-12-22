@@ -1,0 +1,202 @@
+{
+  "title": {
+    "title": "A Dream of First Flight",
+    "page": "https://opengameart.org/content/a-dream-of-first-flight-rpg-orchestral-essentials-title-music",
+    "use": "Title and chapter selection",
+    "start": 10.69659375,
+    "end": 136.161125,
+    "sourceSha256": "01ffb1d0704225d6f5935b8a3020496565f1b116c349ff0b73f6af7852339150"
+  },
+  "road": {
+    "title": "The World At Your Door",
+    "page": "https://opengameart.org/content/the-world-at-your-door-rpg-orchestral-essentials-overworld-music",
+    "use": "World map and western roads",
+    "start": 7.64228125,
+    "end": 82.322375,
+    "sourceSha256": "e9de1adfaf385d003ae3e281bd1d7158e0d8c127964177daf8eea75a072eaa64"
+  },
+  "bay": {
+    "title": "A Tale of Wind and Water",
+    "page": "https://opengameart.org/content/a-tale-of-wind-and-water-rpg-orchestral-essentials-peace-music",
+    "use": "Lantern Bay and the returning tide",
+    "start": 10.6203125,
+    "end": 115.87203125,
+    "sourceSha256": "938edea7d91e1903541cf08912240ada0d4b9d81cb9cc1c8b359fd6e8b8ae814"
+  },
+  "post": {
+    "title": "In Tranquil Spring",
+    "page": "https://opengameart.org/content/in-tranquil-spring-rpg-orchestral-essentials",
+    "use": "Lantern Bay after the tower",
+    "start": 17.73509375,
+    "end": 93.3271875,
+    "sourceSha256": "6833a5feed8d1e7e6a6f0ace49d60e451945ac4c0fff87950d371241b173ebb3"
+  },
+  "works": {
+    "title": "The Tread of War",
+    "page": "https://opengameart.org/content/the-tread-of-war-rpg-orchestral-essentials-military-music",
+    "use": "Cinderwick and the dry dock",
+    "start": 5.54975,
+    "end": 109.5513125,
+    "sourceSha256": "7230283eb7fd48f76981781b2ea47b2c44cdd52d470308ab98d57bfba7f7b06e"
+  },
+  "homecoming": {
+    "title": "Memories of a Lost Autumn",
+    "page": "https://opengameart.org/content/memories-of-a-lost-autumn-rpg-orchestral-essentials-conversation-music",
+    "use": "The kitchen and the Copper Cap inn",
+    "start": 4.566,
+    "end": 88.43403125,
+    "sourceSha256": "2a268d3dd0f6f6a8be7e85e4e38ad006eb91e9ed1892365fda89a0b3cdb06d55"
+  },
+  "store": {
+    "title": "Spinning Tavern",
+    "page": "https://opengameart.org/content/spinning-tavern-rpg-orchestral-essentials-funny-music",
+    "use": "All outfitter interiors and shop counters",
+    "start": 6.1290625,
+    "end": 114.22778125,
+    "sourceSha256": "8572529164fb0a58f259f5a79722def780366e66b88334eb9902b7a3bb210e54"
+  },
+  "letter": {
+    "title": "Thoughts",
+    "page": "https://opengameart.org/content/thoughts-rpg-orchestral-essentials-dialog-music",
+    "use": "East arch and wire room",
+    "start": 7.40821875,
+    "end": 96.73421875,
+    "sourceSha256": "8be696a58dccbfc3f40f496db99b54e597720fe6939839d1d59fc453c168bdab"
+  },
+  "bridge": {
+    "title": "Treading The Unknown",
+    "page": "https://opengameart.org/content/treading-the-unknown-rpg-orchestral-essentials",
+    "use": "Bell Bridge and Lantern Grove",
+    "start": 20.09703125,
+    "end": 110.5611875,
+    "sourceSha256": "a4fe1d72886f893777d5432772a712690ad35ad6d8055814d7c50fd2535926f5"
+  },
+  "mine": {
+    "title": "Heated Lands",
+    "page": "https://opengameart.org/content/heated-lands-rpg-orchestral-essentials-dungeon-music",
+    "use": "Copper Lift",
+    "start": 21.710375,
+    "end": 110.3128125,
+    "sourceSha256": "cbb4951b29531e7aa11e95eb02580c7c8d613f26f040ef7fea82361aea0e091e"
+  },
+  "bough": {
+    "title": "A Tale of Peace",
+    "page": "https://opengameart.org/content/a-tale-of-peace-rpg-orchestral-essentials-peace-music",
+    "use": "Underbough and ferry office",
+    "start": 5.26096875,
+    "end": 108.92315625,
+    "sourceSha256": "817af768951521d58a451b949da9ebc361d2d5f2ba51d99d73e2e5c3187ed84c"
+  },
+  "vault": {
+    "title": "A Bitter Hope",
+    "page": "https://opengameart.org/content/a-bitter-hope-rpg-orchestral-essentials-dungeon-music",
+    "use": "The Lower Gate and Station Nine",
+    "start": 19.80965625,
+    "end": 88.22646875,
+    "sourceSha256": "0bf1dda5c19f27022b062f2f32b2d173b1699e86ceec66081843b25729b195b3"
+  },
+  "rill": {
+    "title": "Market on the Sea",
+    "page": "https://opengameart.org/content/market-on-the-sea-rpg-orchestral-essentials-village-music",
+    "use": "Rillport",
+    "start": 5.50884375,
+    "end": 75.50534375,
+    "sourceSha256": "8c7b6db9dd571cb1ec6eea6c7b035f2c0541c37d95d10f868bc38fe87eff6d8d"
+  },
+  "salt": {
+    "title": "Cold Sanctuary",
+    "page": "https://opengameart.org/content/cold-sanctuary-rpg-orchestral-essentials-dungeon-music",
+    "use": "The Salt Walk and the gauge house",
+    "start": 4.416375,
+    "end": 63.83384375,
+    "sourceSha256": "d0147808b54ee4c28baff6ddabc9de27687dae11477d099c2ba75e47dcde8eca"
+  },
+  "abbey": {
+    "title": "Morning Frost",
+    "page": "https://opengameart.org/content/morning-frost-rpg-orchestral-essentials-village-music",
+    "use": "Cantor Abbey and the cloister",
+    "start": 15.85865625,
+    "end": 79.8665625,
+    "sourceSha256": "bdf2b81d9cdfcbd9487b090a65c86e6a9a7ef563856f854b07dc428f3d448bb7"
+  },
+  "sky": {
+    "title": "Visions of Freedom",
+    "page": "https://opengameart.org/content/visions-of-freedom-rpg-orchestral-essentials-sad-music",
+    "use": "Skyglass summit and darkroom",
+    "start": 8.649375,
+    "end": 125.64740625,
+    "sourceSha256": "0233e6fc2e033c19347a09f875c8c47afefc190e00f03d54423ecfdae72c1453"
+  },
+  "hall": {
+    "title": "Midnight Creeping",
+    "page": "https://opengameart.org/content/midnight-creeping-rpg-orchestral-essentials-stealth-music",
+    "use": "Orison night office",
+    "start": 10.42590625,
+    "end": 87.14521875,
+    "sourceSha256": "ae489a05ff23667790209a95129caf9ef46c9bee64bac87f143aac50aa190514"
+  },
+  "spire": {
+    "title": "Land of Misdeeds",
+    "page": "https://opengameart.org/content/land-of-misdeeds-rpg-orchestral-essentials-evil-music",
+    "use": "The Spindle and gear train",
+    "start": 4.49240625,
+    "end": 83.7980625,
+    "sourceSha256": "8bcabf55616e64659ebf1fa644019d312d258e700e94f34a21e49b381fe4cd0c"
+  },
+  "engine": {
+    "title": "Encounter of Misdeeds",
+    "page": "https://opengameart.org/content/encounter-of-misdeeds-rpg-orchestral-essentials-villain-music",
+    "use": "The governor chamber",
+    "start": 11.35315625,
+    "end": 70.6656875,
+    "sourceSha256": "cdfb2f2ab479f0db1fcc3079ef586eae0094c4dbce9ad153724a0e345f77532f"
+  },
+  "fight": {
+    "title": "A Fight in the Fields",
+    "page": "https://opengameart.org/content/a-fight-in-the-fields-rpg-orchestral-essentials-combat-music",
+    "use": "Travel encounters",
+    "start": 7.057375,
+    "end": 110.24021875,
+    "sourceSha256": "b11ba1ced19c3a7cc448124868f92829cd58cb6b49f3ff97197a561efc4c579f"
+  },
+  "boss": {
+    "title": "A Slave To No One",
+    "page": "https://opengameart.org/content/a-slave-to-no-one-rpg-orchestral-essentials-boss-music",
+    "use": "Bell Keeper through Choir Warden",
+    "start": 18.193375,
+    "end": 180.85159375,
+    "sourceSha256": "d49620b18c3c9af864339d08c935152beeee06d70973ba3cc7990d14477246d7"
+  },
+  "final": {
+    "title": "Showdown of Misdeeds",
+    "page": "https://opengameart.org/content/showdown-of-misdeeds-rpg-orchestral-essentials-boss-music",
+    "use": "Breakwater, Toll Clerk and Crown Warden",
+    "start": 13.49796875,
+    "end": 117.5234375,
+    "sourceSha256": "3a38ae3a0c5a672302424ac26215517239a2fdef0a6f664b21d7250536ed3d5c"
+  },
+  "win": {
+    "title": "Can't Stop Winning",
+    "page": "https://opengameart.org/content/cant-stop-winning-rpg-orchestral-essentials-battle-victory-music",
+    "use": "Battle won",
+    "start": 7.3991875,
+    "end": 62.26253125,
+    "sourceSha256": "412d7ca93c2532ae1cd1af6a9aa33af8da2b096d1b5b2cebcb702158b54f1def"
+  },
+  "loss": {
+    "title": "The Fallen",
+    "page": "https://opengameart.org/content/the-fallen-rpg-orchestral-essentials-defeated-music",
+    "use": "Battle lost",
+    "start": 7.20025,
+    "end": 43.74953125,
+    "sourceSha256": "d90a8facc55581aaa0eb41f762748c3139d9f19512daf282e552c48f3c960b92"
+  },
+  "end": {
+    "title": "Wipe Away Those Tears",
+    "page": "https://opengameart.org/content/wipe-away-those-tears-rpg-orchestral-essentials-sad-happy-music",
+    "use": "Chapter close",
+    "start": 8.31096875,
+    "end": 107.103625,
+    "sourceSha256": "7235e434d4fa93859c1a15e01b95b33e8a190a3498ab67fa64d5bce13143c955"
+  }
+}

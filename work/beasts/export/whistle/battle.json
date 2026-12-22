@@ -1,0 +1,73 @@
+{
+  "image": "battle.png",
+  "width": 640,
+  "height": 640,
+  "cell": [
+    320,
+    320
+  ],
+  "columns": 2,
+  "rows": 2,
+  "pivot": [
+    160,
+    160
+  ],
+  "frames": [
+    {
+      "name": "idle",
+      "file": "battle/idle.png",
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 15,
+        "y": 45,
+        "w": 290,
+        "h": 230
+      }
+    },
+    {
+      "name": "windup",
+      "file": "battle/windup.png",
+      "x": 320,
+      "y": 0,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 64,
+        "y": 44,
+        "w": 193,
+        "h": 233
+      }
+    },
+    {
+      "name": "action",
+      "file": "battle/action.png",
+      "x": 0,
+      "y": 320,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 23,
+        "y": 62,
+        "w": 275,
+        "h": 197
+      }
+    },
+    {
+      "name": "hurt",
+      "file": "battle/hurt.png",
+      "x": 320,
+      "y": 320,
+      "w": 320,
+      "h": 320,
+      "art": {
+        "x": 45,
+        "y": 38,
+        "w": 231,
+        "h": 244
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "background": "room-rail.png",
+  "w": 1672,
+  "h": 941,
+  "actors": [
+    {
+      "id": "conductor",
+      "src": "../beasts/export/conductor/field/idle.png",
+      "left": 715,
+      "top": 371,
+      "w": 110,
+      "h": 146,
+      "foot": [
+        770,
+        517
+      ]
+    },
+    {
+      "id": "ray",
+      "src": "../beasts/export/ray/field/patrol.png",
+      "left": 1211,
+      "top": 451,
+      "w": 174,
+      "h": 144,
+      "foot": [
+        1298,
+        592
+      ]
+    },
+    {
+      "id": "pip",
+      "src": "cast/pip.png",
+      "left": 808,
+      "top": 661,
+      "w": 57,
+      "h": 105,
+      "foot": [
+        836,
+        766
+      ]
+    }
+  ]
+}
