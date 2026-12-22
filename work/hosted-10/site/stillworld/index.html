@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>STILLWORLD — The Road Home | Magnusoft</title>
+<meta name="theme-color" content="#03173a">
+<meta name="description" content="The war ended. The machine never stopped. Follow Venn and seven companions through a 16-chapter desktop RPG to find out what happened to Larkwell.">
+<link rel="canonical" href="https://builtbymagnus.com/stillworld/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://builtbymagnus.com/stillworld/">
+<meta property="og:site_name" content="Magnusoft">
+<meta property="og:title" content="STILLWORLD — The Road Home">
+<meta property="og:description" content="The war ended. The machine never stopped. Larkwell’s bell strikes six and Venn’s hometown vanishes.">
+<meta property="og:image" content="https://builtbymagnus.com/stillworld/stillworld/connected/stillworld-the-road-home.jpg">
+<meta property="og:image:secure_url" content="https://builtbymagnus.com/stillworld/stillworld/connected/stillworld-the-road-home.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Venn holds a glowing copper wire beside the Preservation Machine beneath Larkwell. The war ended. The machine never stopped.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="STILLWORLD — The Road Home">
+<meta name="twitter:description" content="The war ended. The machine never stopped.">
+<meta name="twitter:image" content="https://builtbymagnus.com/stillworld/stillworld/connected/stillworld-the-road-home.jpg">
+<meta name="twitter:image:alt" content="Venn listens to the copper wire beside the mechanical heart hidden under Larkwell.">
+<link rel="icon" href="stillworld/Pip.webp">
+<link rel="preload" href="stillworld/connected/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="stillworld/connected/coast.webp" as="image">
+<link rel="preload" href="stillworld/connected/trim.webp" as="image">
+<link rel="stylesheet" href="stillworld/connected/page.css?v=10">
+<script defer src="stillworld/connected/page.js?v=10"></script>
+<script defer src="stillworld/connected/lighting.js?v=10"></script>
+</head>
+<body>
+<div class="book" id="home">
+<a class="skip" href="#story">Skip to the story</a>
+<header>
+  <a href="#home" class="brand"><span class="letter" aria-hidden="true"></span><span>Magnusoft</span></a>
+  <nav id="links" aria-label="Main"><a href="#story">Story</a><a href="#gameplay">Gameplay</a><a href="#travelers">Travelers</a></nav>
+  <button id="sound" aria-pressed="false">Sound off</button>
+  <button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="links"><i class="icon"></i></button>
+</header>
+<main>
+  <section class="prologue" aria-labelledby="title">
+    <div class="art coast"><img src="stillworld/connected/coast.webp" width="1510" height="1041" fetchpriority="high" alt="A field gun rusts in the poppies above an enormous mechanical heart. Water spills from the coast into its brass vault."></div>
+    <h1 id="title"><img src="stillworld/logo.png" width="1086" height="195" alt="Stillworld"><span>The Road Home</span></h1>
+    <div class="premise">
+      <h2>The war ended.<br>The machine <br class="wide">never stopped.</h2>
+      <p>During the War of Severance, engineers built the Preservation Machine to hold whole streets in a single moment until the shelling stopped.</p>
+      <p>Generations later, Larkwell’s bell strikes six. Venn’s hometown vanishes.</p>
+      <div class="actions">
+        <a class="plate desktop" href="STILLWORLD-First-Light.html?v=d215e70703b0">Play now</a>
+        <a class="small-only plate" href="#door">Play on desktop</a>
+      </div>
+    </div>
+    <canvas class="thread" aria-hidden="true"></canvas>
+  </section>
+  <section id="story" aria-label="Bell Bridge">
+    <div class="art bridge"><img src="stillworld/connected/bridge.webp" width="1881" height="836" alt="Venn holds a length of copper wire as the sun sets behind Bell Bridge."></div>
+    <div class="answer">
+      <blockquote>“My father’s missing.<br>Last night he answered me<br>down a piece of copper wire.”</blockquote>
+      <p class="byline">— Venn</p>
+    </div>
+  </section>
+  <section id="gameplay" aria-labelledby="road">
+    <div class="section-title"><h2 id="road">On the road</h2><p>16 chapters <span>·</span> Desktop RPG</p></div>
+    <div class="player" aria-label="Gameplay footage" role="group">
+      <div class="screen">
+        <button id="picture" aria-label="Play gameplay from Rillport">
+          <video muted playsinline preload="none" aria-label="Walking through the fish market to the packet boat" src="stillworld/connected/rillport.mp4" poster="stillworld/connected/rillport.jpg" hidden></video>
+          <video muted playsinline preload="none" aria-label="Sailing into a roaming Glass Ray on the open sea" src="stillworld/connected/sea.mp4" poster="stillworld/connected/sea.jpg" hidden></video>
+          <video muted playsinline preload="none" aria-label="Venn, Sable and Pip fighting the Glass Ray on deck" src="stillworld/connected/ray.mp4" poster="stillworld/connected/ray.jpg"></video>
+        </button>
+        <button id="expand" aria-label="View gameplay full screen"><i class="icon"></i></button>
+      </div>
+      <div class="transport">
+        <button id="roll" aria-label="Play gameplay from Rillport"><i class="icon play"></i></button>
+        <div class="stops" aria-label="Choose a scene" role="group">
+          <button aria-pressed="false">Rillport</button>
+          <button aria-pressed="false">Open sea</button>
+          <button aria-pressed="true">Glass Ray</button>
+        </div>
+      </div>
+      <p id="video-error" role="status" hidden>This browser couldn’t play the clip. <a>Open the video</a></p>
+    </div>
+  </section>
+  <section id="travelers" aria-labelledby="table">
+    <div class="art supper"><img src="stillworld/connected/supper.webp" width="1774" height="887" loading="lazy" alt="All eight travelers share tea, soup and a joke in the ship’s galley at dusk."></div>
+    <h2 id="table">Eight at the table.</h2>
+    <div class="names" role="group" aria-label="Hear from a traveler">
+      <button aria-pressed="false">Venn</button>
+      <button aria-pressed="false">Sable</button>
+      <button aria-pressed="false">Morrow</button>
+      <button aria-pressed="true">Pip</button>
+      <button aria-pressed="false">Orrik</button>
+      <button aria-pressed="false">Vesper</button>
+      <button aria-pressed="false">Noll</button>
+      <button aria-pressed="false">Hush</button>
+    </div>
+    <p aria-live="polite" aria-atomic="true" id="remark"><span class="sr">Pip. </span>“At Redpost you post yourself a letter and run home. You win if you beat the post.”</p>
+    <canvas class="thread" aria-hidden="true"></canvas>
+  </section>
+  <section id="door" aria-labelledby="knocks">
+    <div class="art cottage">
+      <img src="stillworld/connected/door.webp" width="1750" height="899" loading="lazy" alt="A cheerful light still shines through the kitchen window beside a blue door.">
+      <button id="knocker" aria-label="Knock twice on the blue door"><span></span></button>
+    </div>
+    <div class="invitation">
+      <p class="address">Number Eight, Mill Lane, Larkwell</p>
+      <h2 id="knocks">Two knocks<br>mean come home.</h2>
+      <div class="actions">
+        <a class="plate desktop" href="STILLWORLD-First-Light.html?v=d215e70703b0">Play now</a>
+        <a class="desktop" href="STILLWORLD-First-Light.zip?v=d215e70703b0" download><i class="icon download"></i><span>Download for desktop</span></a>
+        <button class="small-only plate" id="copy">Copy desktop link</button>
+      </div>
+      <p class="requirements">Keyboard required. Saves in your browser.</p>
+      <p id="copy-status" role="status"></p>
+    </div>
+  </section>
+</main>
+<footer><button aria-label="Magnusoft credits" class="brand" id="imprint"><span class="letter" aria-hidden="true"></span>Magnusoft</button></footer>
+</div>
+<audio id="music" loop src="stillworld/score.mp3" preload="none"></audio>
+<audio id="bell" src="stillworld/connected/bell.mp3" preload="none"></audio>
+<dialog id="credits" aria-labelledby="credits-title">
+  <button class="dismiss" aria-label="Close credits"><i class="icon"></i></button>
+  <h2 id="credits-title">Magnusoft</h2>
+  <p>STILLWORLD — The Road Home<br>By Magnus VonRobotsson</p>
+  <p>Music by Jonathan Shaw<br><a href="https://opengameart.org/content/a-dream-of-first-flight-rpg-orchestral-essentials-title-music">A Dream of First Flight</a> · Loop edit · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+  <p><a href="stillworld/connected/newsreader-license.txt">Newsreader</a> · <a href="stillworld/connected/phosphor-license.txt">Phosphor Icons</a></p>
+  <button id="motion" aria-pressed="true">Motion on</button>
+</dialog>
+</body>
+</html>
